@@ -30,6 +30,9 @@ class CodeGen {
     "withAllowAndTypes",
     "withAllowOrTypes",
     "withAllowViewBounds",
+    "withAllowProcedureSyntax",
+    "withAllowDoWhile",
+    "withAllowCaseClassWithoutParameterList",
   )
 
   private val methodNames: Seq[String] = classOf[Dialect].getMethods
