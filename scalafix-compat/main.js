@@ -1442,10 +1442,10 @@ function $m_jl_System$SystemProperties$() {
 }
 /** @constructor */
 function $c_jl_UnicodeData$() {
-  this.Bz = null;
+  this.BA = null;
   this.R0 = null;
   $n_jl_UnicodeData$ = this;
-  this.Bz = $constArrSDiffs_I(161, "8l]]]]]]]]L]]]]]4]]]]]]]]]]]]]]L]]]]zLi]]_{]]z^_^|ya]n]]]]]]]]]l]^]]|]Of]]]]]]]]]]]]]]]]]]]]]]]]]0q`{byaOd]]]]]]]]]]]]]]]]]]]]]]]]]0paz`7s]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]Gz");
+  this.BA = $constArrSDiffs_I(161, "8l]]]]]]]]L]]]]]4]]]]]]]]]]]]]]L]]]]zLi]]_{]]z^_^|ya]n]]]]]]]]]l]^]]|]Of]]]]]]]]]]]]]]]]]]]]]]]]]0q`{byaOd]]]]]]]]]]]]]]]]]]]]]]]]]0paz`7s]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]Gz");
   this.R0 = $constArrUDiffs_I(2891, "D4u4_@_4|7^80003f3H0004u3y3t4i3|4^3z3o8m3d4s100004]300004`3m80003w3H0004v3j<j3f2Lu3eL^30t3f10|70^23|60^G]7|9]@^:|8^7|A^7|;]8^;|9^7|L^?|@^:|9^?|7^4`4y7^8`?y4_4|7^4{7_4|23|2<^7^4{?]9]7;^G|9^7|8^>|=]13^8@`3z8003<_3H0014]8000L]3H0008t?f1@t8001Gf3H000DtKf4t3f4t23h8008D]3H0004]58x?`4t4c6|80008a3H0003{<s3f3|@x7c100004t300003f;|4^3|4^9^6|1O|4^14^4=]7|7]8^<|2O^@|7u4f;|8^6|68^60|47x3gD^8w6L^1G|<2|4^4G|8a4qGg54s3y3i8y7{3c4c3N]1Fk5o2o5k6o5k6o5k1w10b3;x@b@p7e1<mHf;|8_3{8a9g1:o3u4e;j3O|4^1:^1B]6]J`18l?j:^1|<<p3j6^Jg4i3g:]={:_6s3g>]1|8a17y<t7f4p1Ge4m3r6^1|3J^1N]1;w8b;6^19|3x1Hf17y44^13{8u3y;i3y8c4q7h2J^6]7{6_11{6_9{6_>]3w8u1Ke4b34^;w8u3e4b1;xDb30s3gGx4m7mHcO|53|4_1:]1>]8g5sJ]J]2<_1z6J^4_2{9_;{10_={6_6z7^>]9|1:^6o7n18l3i4^1N^4_5u4bOx8b7x8b2Gx4bKx4b3x<b?x9c9_;{=w:e5u:e6z6x12e1u@b7x4b>^5w8f17y8r7nHn3{3h4p3k3w:c8_1u4bGx@b7x8b2Gx4bKx4b7x4b7x4b7x8c3w6e;{5wBc5w:c6]3w>c1wLb?x4b3xLf19z5|>^2o3e1:c8_1u4b13x4b;x4b2Gx4bKx4b7x4bCx9c9_;{Aw6c8_1u6e5{3w8b3x1Lb:^5w8f18l4_3cLb6^:];w6c4_5u4bOx8b7x8b2Gx4bKx4b7x4bCx9c9_3{4_3{=w:e5u:e5{3wLc6]4_1u@b7x4b>^5w8f18p3f4cGr1:c1|3x4bGx<b;x4b?x<b7x4b3x4b7x<b7x<b;x<b1?xBe7{4_5u>e9u6e9{3w8b3xJe1u1Hf18_<nG{4_3aFc4_;{1|Ox4b;x4b2Kx4b1Ox9c9]<_=u6c9w6c:]3wNc5w4b;x8b3x8b:^5w8f17tLu3pLn3f6^4_6m3jOx4b;x4b2Kx4b17x4bCx9c9_3{4_Au6c4_5u6e7{2]3wNe5uHb7x4b:^5w8f17t4b:`1u1Bc8_5z13x4b;x4b54^7|6`;{=w6e9u6e:z7t3a@b>`2`Kw>^5w8f18_14n3fGx6c4_5u4b27x<b2Ox4b13x4b3x8bKx<c3wBe;{9w6c1w6eMuHf17t:e6m3e1@b62^1|:^Iw@w3hG|4_J]2]4o3n18l7e4Db7x4b3x4bCx4b2Ox4b3x4b1:^1|:^F]6]5|3x8bCx4a3y4cF]2]3w4f17t8b?x40b4t;y1La3y4a;g8sGj18_18n3g4s3g4s3g5l>p7zOx4b4?xBc1H_3{>]4o3k7|F^19w6c4=w4yOg4sGa4y7yDa?y7e4Db5>`7{@_3{B]6_1{:_7{5|4a18lGjJ`7{5|B^9|6`9z:`Iz>^=|1F^4_7{8_G{1|6`2^19|;{2s7b4G|4^3|D^3|8_5<s80003i3H0003{<`193x4b?x8bKx4b3x4b?x8b53x4b?x8b43x4b?x8bKx4b3x4b?x8b1Kx4b73x4b?x8b8;x8c<o100013p300014]1;r<b20t17aH^:G|8_G{8q3n2=@t3y3j24d3v39n6g<b9<p;o;xOxLb2:^6]4_3u14b2>^6_4m7e14b2:^5w1@b1Cx4b;x6c5w1@b6@^:_3{L_O{4_5{1<o;i4q<_4h6x8f17tHh17rHuGy4a?k<g3s4`17tHb4;|4^6CxLb20000F^200005|4:^1|3xDb8Gx18b3Kx6c<_?{8_9uBe7{4_E{;w@y3a<u7n17y3Gx8bCx1<b5?x@b37xHf100018_300003r<y47f2N^8_7{1w8u7j6F`3{4_3{Iw4c6_3{4_7{10_G{6]Ow8c4`17tHf17tHuKi4qGe8c1H^5|6]1>]9w66c@_1z5L^6_3{D_3{4_C{4_2]3zOx<f18lLa17g14s13y7e6c8_1z3J`3{@_7{6_3{6]5|8a17y5@^6_3{8_;{4_3{:_7u10u?j4B`O{10_7{2]3w<uCn17t<b<a17y3G|Hq7g13{L^5;|8^<tOe10c<o3k1D_3{K|A]7]E^6|4`3{7|3xD_8005@_3H007K{8001D_3H0003{80048_3H004D_4N]1F]1<xBG^10|<7^O|10^G{8^G|8_O|10^O|10^G{8^G|8_O{4^3|4^3|4^3|5_7]K|10^1G{8_10^O|10^O|10^O|C{4_7|@_4u3d4v;d;{4_7|@_4u;d?{8_7|?|4x;dO|Dw;b8_;{4_7|@_4u7b4i1<aDaHa9b6u4e8^3t4e3x10r7`Cy4i15c6w?|8^<^4z7_1<^3|3|4^17q4aCm4m17x80003v3H0003y8hHk<z80006k3H0004d18k<z6g80004a3H001Cy<w43c1Lc1D^?|4^;|1?w1Ly7b4x?b4x8c6|8^7|<^4w3b4x200007z200003eDxGb4x3b4x3b4x3b20000@x200004b7]<^4`?z4w7c7|8uDf7]<w3z4`7c4w3l@001O|3H0020]3H0020]<u7e@^4n7a@vD`Cz8`?z4`7z4`7z4`Kz4`3Kz8`7z4`3z4`3Kz11@`10v?d2?z8`Lw7c:3z4`3Gz34`4OzH`8Ca34y1;a2Dh7@n@0038]3H0038]3H0037l2HnFKz4`13z4`6Gz10`=Kz4`O0v1Fs3Hn5?zDz7`3Ly17a20`OOz@<z2G`7Ly?a40y7a108`5Oz2D`7zH`4Ka8y3Oa4y=3b60^60|;]8^9]J|=]<^;]8000D_3H0007z=]<;^4wHc?a<x6|Du?p4j7g4G{4_3{D_3{8b6OxLa4q3e1Ib7]2Gx14bKx4bKx4bKx4bKx4bKx4bKx4bKx4bKx6c3No9b>x=c6w5b6x13y4a7y4a5b6x9b7uO`Ci4q17y8a?y4a3z4`1Da7y<{N{3i48y37a4y;3a1@yJGa38y1?a@i4i<a3e4^4b5h17d8vN|5_7]4c3k13y@_8i3mDu7k;w4^4p4a7a4b:Gx8c200008r200007f8^4l3n;8p3i<^3xDb5;x4b;Gx4y7l@n17f40t4?a1@b20t3Ka4h18n3Gl10n3l1Ln3Ol18n4Kl1Ln17OfIH0t7Of2B2C|4^4>Kx<y6Ka14b4O|Hq7j11?|4q;j20a17y7x2A^5Ha7_<n5kN]8o3i4z8003?`3H000:_5|8Hb17y8oGe10x2Kf14t8c1G^8|8007G`3H0003{11]C|17`4t8d?`4y?^8|2C]A]7]A]1O]=^:{E^6|4_3{5^B|80030a3H000<{7`80003|3H0007{4`N^1|=^6|>^1|2N`7{8_2q?g3w<hHn7{4_3aHb6@p?e12e5z6:`1M{6]1w10u7n17tHc27|Hp;j4p3j:^2`17y3B^B]<o7j2N^1<_2]3u1<u3j3Cx>c<_1z5L^6_7{@_7{8_6]4m1Ce4a4b17t@u7jF^1{4^14a17yCx4b56^H_7{8_7{5w14b>^1|12^4_1u8f17t8u?j1O|4^Ht;f6`3{4_1z6:^1|6^9|:^5|F^2|>x30b7|4q7j1>`3{8_6m7j3|:a1{3w18bGx8bGx8bGx14bKx4bKx4_5<v80003f3H000?{80014_3H0004t7b@_:0`4>`7{4_7{4_6m3m3{3w8f17tHb1;D?x1@b2Kx@b63x@p7OO|HOOp1=Gx8b=7x4H_K{1@_C{Db6^1|18q3i1Cx4bCx4b3x4b7x4b7x4b=@s23b20b1==n7c1Of7Ox8b6GxLy3a40b1@r4_;g20oL{7_3eHc20o3y8`8|1O_8{7_?|<^;e4u?y5_G_<^3x4b;d4u4_3{7e@bCx4b@Kx8m3m4u<_3{<z7`4^3|3y4a7n18l8^;|7f38q4`3{4b3y4a3d38p4a3z4`4z7_4z7`7j17|4^5C|8^3Kx<bGx8bGx8bGx8b;x<w7|4_4^3{7c4y3z@`7a18m<i7a8b1?x4b37x4b2;x4b7x4b1Kx8b1Gx48b?;xDu;e@h5Cr<y13k6D^@n23l8n;a4y1Ca<y3a5Ly5Cg3w@8b3Cx<b63x1Lc4b3;r@b40c?r14b2@b3x10b3sDb4J^AwDb3Gx4u3j4?x@b10p3oCs58^50^50`9Gx8f17tH^4?|@_4?{@b4Ox10b6?x1<u3f1;|4^1K|4^K|4^7|4_1;{4_1K{4_K{4_7{8<b16Kx14b2Gx18bOx80030a3H0004]80008]3H000;y80004a3H0057y80004a3H0013y8DbGx8b3x4b5?x4b7x<b3x8b2Kx4u3pOw2Lt7lKw3Kx10h13r60b2;x4b7xDhCw2HcGr<u3j37xDu3e80b6Ox@h7w8c1Or8h5Gw6^9w6c5wFc=|?x4b;x4b3Cx8c;w@c4b13rLu13eLb3Dc8j3j3Dc;r40b10t3f3@^7w@hDjKe14b6Gx<uKj2Gx8hOw2;xDhOw27xLu?e1@hKr:0b93x6L^6;|1D_6;{LhGw4B^=w10f17t14Hh3Kr4b57x6c6k3i8b7x9<c;|3Dc17w3x10b2H^1<b@jCe2Hb28^@o?e4Hb2DcKr2@b2Kx16e3{4_1z6F^1F]4oKe@h2?{18z6|6^5|3x14c6]8_1z5F`;{@_5{8o7u4eAk1w18m3m8b33xLf17tJc9|4B^D_3{F]7w4f18l?j6`5z3x10b4<^4o7j3x16c8_1z62`;{14_2]3z@p?k@o5m3{2`17y4p3j4p;e4h2?r1<b27x4b36`;{<_7{2_3{6]2oIk1|:^1w7HbKx4b3x4b?x4b1Kx4b18p3eHb5N^4_;{F]7wDf17tJc8_5u4bOx8b7x8b2Gx4bKx4b7x4bCx4c7|6`7{4_=u:e5u:e6]3u8b3xJe1uDbF`5u8cKw<cCwA<b6F`;{10_5{6]8_2{6|<pCn18l7e4u4k6|7x3Hb62`;{H_3{4_?{8_1{7|8p3j3x10f17tDHb5N`;{=w:e?{8_1{8o2KjB^5w48b62`;{10_7{4_1{6]2o;j3x1<f17tHu1Ce2<b5>^4_3{4_7{F_4z7p3eHf17t6Hb3;x:c<_7{@_3{>]3w@f18_8j<a3fKxG4b5B`;{14_1{8o3e<@^40^40d18_13r1@bOx8b3x8bOx4b7x4b32`Eu6e5u:c6_4{9_1z6`1{4o;e14f17t8HbOx8b4N`;{=w:c8_>{7o3j6`1u3<b6^15|50^:]@_1z6^>oOk3w10b6^H_7{9|5J^1D_1{8o;j4pCe1Db93xLu17eNHb13x4b4F`3{Iw6cH_2z7pCe18f18_2;r<u7j3Gx:c2Ew6e3{L_3{8_3{5w94bKx4b7x4b4J^Ew>c1w6c5w6c:]6]2]7|6^1w10f17tHbGx4b7x4b42`Au6c5w6e7{4_2z6xLf17t16Hb2>^8_6m7eNc5|6`1z1Cx4b4:`7{Aw>e7{2_3{4o1Cn17t:Hb3x1Lh2DnO{@_23a1Du3j3C7x<Hg=Ks4uCe1<bH?x:9@b<4p7e1Db460h20s6|D^1Kw?E8b28Kx11G4b273xLb3Kx4f17t@u7j9Kx4f17tHb3Gx8cDo3e18b60^LoDa?e@q4a3a18f17t4hKr4b2CxDb2;x2F0^40^40f2Lj?e<Db9;xBc1|6`6IuNc={1Cy80a8q3i4_3w1>e5u1HbGNOx10b4JGx58b13x12LLa?y4aKy4a7y4b14;x1Lb3x3Db;x8b3x1Hb?x10b1A?x90@b=;xDb1Cx<b13xLb17x8y3g6]2o3u?mB;@c5Gw8c2Kw14y>?a7@yNGa18y4Ka8y7?i7{<s;iHeOs10s7gLs3Gg@s7Ca2Dy87g<s3a?8h2?r1@h2?r1@y:Ka14h33r@L^38^37|38^K{4_27|38^37|3|4^7|8^3|8^7|8^?|4^10^?{4_3{4_K{4_1;|38^37|7|4^?|8^O|4^K|4_37|7|4^?|4^C|4^3|<^K|4_37|38^37|38^37|38^37|38^37|38^37|38^3?{8^34u3f34t3fG|34u3f34t3fG|34u3f34t3fG|34u3f34t3fG|34u3f34t3fH|6|8f68p1OOg6Ls?g68sOg4s1Gg4s7yCe1LcCw4c1Kw4:0_18`3z2?{H_G{JFcIw6c21w:cIw6c5w6cAw8000Da3H007Gy46c1w>0b5Cx<cK{Ky8f17t@b4t3a180b3H^3w24b5@^@`17tDw3c1J0b3;|4_@`17t2LHbKx4b?x4b7x4b1Kx4bHCx8h13xKw54^48^48a>]2];{3y@f17t@u7e324h7<n3l<l3n?r9@h5Dn3l1KrH8b?x4b3;x4b7x4b3x8b3x4b17x4b?x4b3x4b3xHb3x@b3x4b3x4b3x4b;x4b7x4b3x8b3x4b3x4b3x4b3x4b3x4b7x4b3x8b?x4bKx4b?x4b?x4b3x4b17x4b23xDb;x4bCx4b23x6@v7d11Hy5?a@y<?a1@y1Ka8y1Ka4y1Ka4y4Ca18h1Dn@004<]3@0038]@000H]3@0038]@000H]3@0038]4?a70y3Ca1Dy5?a@y13aLy7a1HyGaC8yO;|D^2JOa@y23a<y1Ca<y>Ka@y;KaHy1?a@y3a1Ly1?a@y6Oa10y17aHy4Oa10y3Ga8y7a9Hy1:?a1@y1Ga8y1Ca<y13aLy5Ga4yKa10y1Ga@y13aLy13aLyB;a4y6Ka4Df17t40Hb56KOx40b@77xHbKGx8bF@7x1HbM63x<3Lb23Gx5L8bC9;xDb@;Ox2FL:4m3m3Hm;Om@0cMOw7N20o7OOGk8o7OOGk");
 }
 $p = $c_jl_UnicodeData$.prototype = new $h_O();
@@ -1498,15 +1498,15 @@ $p.a3L = (function(cp) {
   return (((cp >>> 0) < 161) ? (((((32 | cp) - 97) | 0) >>> 0) <= 25) : ((62 & (1 << this.pA(cp))) !== 0));
 });
 $p.PK = (function(cp) {
-  var data = (((cp >>> 0) < 161) ? this.Bz.a[cp] : this.pA(cp));
+  var data = (((cp >>> 0) < 161) ? this.BA.a[cp] : this.pA(cp));
   return (((1086 & (1 << data)) | ((-2147483648) & data)) !== 0);
 });
 $p.PJ = (function(cp) {
-  var data = (((cp >>> 0) < 161) ? this.Bz.a[cp] : this.pA(cp));
+  var data = (((cp >>> 0) < 161) ? this.BA.a[cp] : this.pA(cp));
   return (((8456062 & (1 << data)) | ((-1073741568) & data)) !== 0);
 });
 $p.lq = (function(cp) {
-  return (31 & (((cp >>> 0) < 161) ? this.Bz.a[cp] : this.pA(cp)));
+  return (31 & (((cp >>> 0) < 161) ? this.BA.a[cp] : this.pA(cp)));
 });
 var $d_jl_UnicodeData$ = new $TypeData().i($c_jl_UnicodeData$, "java.lang.UnicodeData$", ({
   mc: 1
@@ -1706,7 +1706,7 @@ $p.a53 = (function(source, count) {
   var intCount = ((count >>> 5) | 0);
   var andCount = (31 & count);
   if ((intCount >= source.bW)) {
-    return ((source.bv < 0) ? $m_Ljava_math_BigInteger$().BB : $m_Ljava_math_BigInteger$().lB);
+    return ((source.bv < 0) ? $m_Ljava_math_BigInteger$().BC : $m_Ljava_math_BigInteger$().lB);
   } else {
     var resLength = ((source.bW - intCount) | 0);
     var resDigits = new $ac_I(((1 + resLength) | 0));
@@ -2452,7 +2452,7 @@ $p.s2 = (function(op1, op2) {
       var x1___1 = op1Sign;
       var x1___2 = ((op1Len >= op2Len) ? $p_Ljava_math_Elementary$__add__AI__I__AI__I__AI(this, op1.bk, op1Len, op2.bk, op2Len) : $p_Ljava_math_Elementary$__add__AI__I__AI__I__AI(this, op2.bk, op2Len, op1.bk, op1Len));
     } else {
-      var cmp = ((op1Len !== op2Len) ? ((op1Len > op2Len) ? 1 : (-1)) : this.AM(op1.bk, op2.bk, op1Len));
+      var cmp = ((op1Len !== op2Len) ? ((op1Len > op2Len) ? 1 : (-1)) : this.AN(op1.bk, op2.bk, op1Len));
       if ((cmp === 0)) {
         return $m_Ljava_math_BigInteger$().lB;
       }
@@ -2471,7 +2471,7 @@ $p.s2 = (function(op1, op2) {
     return res$3;
   }
 });
-$p.AM = (function(a, b, size) {
+$p.AN = (function(a, b, size) {
   var i = ((size - 1) | 0);
   while (((i >= 0) && (a.a[i] === b.a[i]))) {
     i = ((i - 1) | 0);
@@ -2533,7 +2533,7 @@ $p.IP = (function(op1, op2) {
     var hi$4 = ((((x$2_$_hi - x$3_$_hi) | 0) - (((lo$2 >>> 0) > (x$2_$_lo >>> 0)) | 0)) | 0);
     return $x_1.iv(lo$2, hi$4);
   } else {
-    var cmp = ((op1Len !== op2Len) ? ((op1Len > op2Len) ? 1 : (-1)) : $m_Ljava_math_Elementary$().AM(op1.bk, op2.bk, op1Len));
+    var cmp = ((op1Len !== op2Len) ? ((op1Len > op2Len) ? 1 : (-1)) : $m_Ljava_math_Elementary$().AN(op1.bk, op2.bk, op1Len));
     if ((((op1Sign ^ op2Sign) | cmp) === 0)) {
       return $m_Ljava_math_BigInteger$().lB;
     }
@@ -4120,7 +4120,7 @@ function $p_ju_regex_PatternCompiler__compileEscape__T($thiz) {
     case 112:
     case 80: {
       var cls = $p_ju_regex_PatternCompiler__parsePredefinedCharacterClass__C__ju_regex_PatternCompiler$CompiledCharClass($thiz, dispatchChar);
-      var x1$2 = cls.BJ;
+      var x1$2 = cls.BK;
       switch (x1$2) {
         case 0: {
           return (("\\p{" + cls.jg) + "}");
@@ -4149,7 +4149,7 @@ function $p_ju_regex_PatternCompiler__compileEscape__T($thiz) {
         $p_ju_regex_PatternCompiler__parseError__T__E($thiz, "\\b{g} is not supported");
       } else if (((320 & $thiz.dj) !== 0)) {
         $thiz.a8 = ((1 + $thiz.a8) | 0);
-        var w = (((256 & $thiz.dj) !== 0) ? $m_ju_regex_PatternCompiler$().BI : $m_ju_regex_PatternCompiler$().BH).jg;
+        var w = (((256 & $thiz.dj) !== 0) ? $m_ju_regex_PatternCompiler$().BJ : $m_ju_regex_PatternCompiler$().BI).jg;
         return (((((((("(?:(?<=[" + w) + "])(?![") + w) + "])|(?<![") + w) + "])(?=[") + w) + "]))");
       } else {
         $thiz.a8 = ((1 + $thiz.a8) | 0);
@@ -4160,7 +4160,7 @@ function $p_ju_regex_PatternCompiler__compileEscape__T($thiz) {
     case 66: {
       if (((320 & $thiz.dj) !== 0)) {
         $thiz.a8 = ((1 + $thiz.a8) | 0);
-        var w$2 = (((256 & $thiz.dj) !== 0) ? $m_ju_regex_PatternCompiler$().BI : $m_ju_regex_PatternCompiler$().BH).jg;
+        var w$2 = (((256 & $thiz.dj) !== 0) ? $m_ju_regex_PatternCompiler$().BJ : $m_ju_regex_PatternCompiler$().BI).jg;
         return (((((((("(?:(?<=[" + w$2) + "])(?=[") + w$2) + "])|(?<![") + w$2) + "])(?![") + w$2) + "]))");
       } else {
         $thiz.a8 = ((1 + $thiz.a8) | 0);
@@ -4449,7 +4449,7 @@ function $p_ju_regex_PatternCompiler__parsePredefinedCharacterClass__C__ju_regex
     }
     case 119:
     case 87: {
-      var positive = (((256 & $thiz.dj) !== 0) ? $m_ju_regex_PatternCompiler$().BI : $m_ju_regex_PatternCompiler$().BH);
+      var positive = (((256 & $thiz.dj) !== 0) ? $m_ju_regex_PatternCompiler$().BJ : $m_ju_regex_PatternCompiler$().BI);
       break;
     }
     case 112:
@@ -4731,8 +4731,8 @@ function $p_ju_regex_PatternCompiler__processRangeOrSingleCodePoint$1__I__I__T__
     }
     var cpEnd = $f_T__codePointAt__I__I(pattern$3, $thiz.a8);
     if (((cpEnd === 91) || (cpEnd === 93))) {
-      builder$1.Hz(startCodePoint);
-      builder$1.Hz(45);
+      builder$1.HA(startCodePoint);
+      builder$1.HA(45);
     } else {
       $thiz.a8 = (($thiz.a8 + ((cpEnd >= 65536) ? 2 : 1)) | 0);
       var endCodePoint = ((cpEnd === 92) ? $p_ju_regex_PatternCompiler__parseSingleCodePointEscape__I($thiz) : cpEnd);
@@ -4742,21 +4742,21 @@ function $p_ju_regex_PatternCompiler__processRangeOrSingleCodePoint$1__I__I__T__
       builder$1.a7n(startCodePoint, endCodePoint);
     }
   } else {
-    builder$1.Hz(startCodePoint);
+    builder$1.HA(startCodePoint);
   }
 }
 /** @constructor */
 function $c_ju_regex_PatternCompiler(pattern, flags) {
   this.g0 = null;
   this.dj = 0;
-  this.BG = false;
+  this.BH = false;
   this.a8 = 0;
   this.iw = 0;
   this.ix = null;
   this.sX = null;
   this.g0 = pattern;
   this.dj = flags;
-  this.BG = false;
+  this.BH = false;
   this.a8 = 0;
   this.iw = 0;
   this.ix = [0];
@@ -4783,13 +4783,13 @@ $p.a9s = (function() {
     var jsPattern = $p_ju_regex_PatternCompiler__literal__T__T(this, this.g0);
   } else {
     if ((this.g0.substring(this.a8, ((2 + this.a8) | 0)) === "\\G")) {
-      this.BG = true;
+      this.BH = true;
       this.a8 = ((2 + this.a8) | 0);
     }
     var jsPattern = this.sr(false);
   }
   var jsFlags = (((66 & this.dj) === 66) ? "usi" : "us");
-  return new $c_ju_regex_Pattern(this.g0, this.dj, jsPattern, jsFlags, this.BG, (((this.ix.length | 0) - 1) | 0), this.ix, this.sX);
+  return new $c_ju_regex_Pattern(this.g0, this.dj, jsPattern, jsFlags, this.BH, (((this.ix.length | 0) - 1) | 0), this.ix, this.sX);
 });
 $p.sr = (function(insideGroup) {
   var pattern = this.g0;
@@ -4808,7 +4808,7 @@ $p.sr = (function(insideGroup) {
           break;
         }
         case 124: {
-          if ((this.BG && (!insideGroup))) {
+          if ((this.BH && (!insideGroup))) {
             $p_ju_regex_PatternCompiler__parseError__T__E(this, "\\G is not supported when there is an alternative at the top level");
           }
           this.a8 = ((1 + this.a8) | 0);
@@ -5050,8 +5050,8 @@ function $c_ju_regex_PatternCompiler$() {
   this.RE = null;
   this.RG = null;
   this.RI = null;
-  this.BH = null;
   this.BI = null;
+  this.BJ = null;
   this.Jx = null;
   this.RL = null;
   this.mO = 0;
@@ -5068,8 +5068,8 @@ function $c_ju_regex_PatternCompiler$() {
   this.RE = new $c_ju_regex_PatternCompiler$CompiledCharClass(2, "\t-\r ");
   this.RG = new $c_ju_regex_PatternCompiler$CompiledCharClass(0, "White_Space");
   this.RI = new $c_ju_regex_PatternCompiler$CompiledCharClass(2, "\n-\r\u0085\u2028\u2029");
-  this.BH = new $c_ju_regex_PatternCompiler$CompiledCharClass(2, "a-zA-Z_0-9");
-  this.BI = new $c_ju_regex_PatternCompiler$CompiledCharClass(2, "\\p{Alphabetic}\\p{Mn}\\p{Me}\\p{Mc}\\p{Nd}\\p{Pc}\\p{Join_Control}");
+  this.BI = new $c_ju_regex_PatternCompiler$CompiledCharClass(2, "a-zA-Z_0-9");
+  this.BJ = new $c_ju_regex_PatternCompiler$CompiledCharClass(2, "\\p{Alphabetic}\\p{Mn}\\p{Me}\\p{Mc}\\p{Nd}\\p{Pc}\\p{Join_Control}");
   var r = ({});
   var value = new $c_ju_regex_PatternCompiler$CompiledCharClass(2, "a-z");
   r.Lower = value;
@@ -5215,7 +5215,7 @@ $p.adT = (function() {
   this.eQ = "";
 });
 $p.a7m = (function(cls) {
-  var x1 = cls.BJ;
+  var x1 = cls.BK;
   switch (x1) {
     case 0: {
       this.eQ = ((this.eQ + ("\\p{" + cls.jg)) + "}");
@@ -5242,11 +5242,11 @@ $p.a7o = (function(str, start, end) {
   var i = start;
   while ((i !== end)) {
     var codePoint = $f_T__codePointAt__I__I(str, i);
-    this.Hz(codePoint);
+    this.HA(codePoint);
     i = ((i + ((codePoint >= 65536) ? 2 : 1)) | 0);
   }
 });
-$p.Hz = (function(codePoint) {
+$p.HA = (function(codePoint) {
   var s = $p_ju_regex_PatternCompiler$CharacterClassBuilder__literalCodePoint__I__T(this, codePoint);
   if ((((-1024) & codePoint) === 56320)) {
     this.eQ = (("" + s) + this.eQ);
@@ -5292,7 +5292,7 @@ var $d_ju_regex_PatternCompiler$CharacterClassBuilder = new $TypeData().i($c_ju_
 }));
 function $p_ju_regex_PatternCompiler$CompiledCharClass__negated$lzycompute__ju_regex_PatternCompiler$CompiledCharClass($thiz) {
   if ((!$thiz.JC)) {
-    $thiz.JD = new $c_ju_regex_PatternCompiler$CompiledCharClass((1 ^ $thiz.BJ), $thiz.jg);
+    $thiz.JD = new $c_ju_regex_PatternCompiler$CompiledCharClass((1 ^ $thiz.BK), $thiz.jg);
     $thiz.JC = true;
   }
   return $thiz.JD;
@@ -5300,10 +5300,10 @@ function $p_ju_regex_PatternCompiler$CompiledCharClass__negated$lzycompute__ju_r
 /** @constructor */
 function $c_ju_regex_PatternCompiler$CompiledCharClass(kind, data) {
   this.JD = null;
-  this.BJ = 0;
+  this.BK = 0;
   this.jg = null;
   this.JC = false;
-  this.BJ = kind;
+  this.BK = kind;
   this.jg = data;
 }
 $p = $c_ju_regex_PatternCompiler$CompiledCharClass.prototype = new $h_O();
@@ -5798,7 +5798,7 @@ function $ps_sc_ArrayOps$__boxed$1__I__O__s_math_Ordering__O(len$1, \u03b4this$2
       var a$2 = dest;
     }
     $m_ju_Arrays$().sD(a$2, ord$1);
-    return $m_s_Array$().a9H(a$2, len$1, $m_s_reflect_ClassTag$().HD($objectGetClass(\u03b4this$2).O.Q()));
+    return $m_s_Array$().a9H(a$2, len$1, $m_s_reflect_ClassTag$().HE($objectGetClass(\u03b4this$2).O.Q()));
   }
 }
 /** @constructor */
@@ -5813,7 +5813,7 @@ $p.constructor = $c_sc_ArrayOps$;
 function $h_sc_ArrayOps$() {
 }
 $h_sc_ArrayOps$.prototype = $p;
-$p.Bm = (function(this$, from, until) {
+$p.Bn = (function(this$, from, until) {
   var lo = ((from > 0) ? from : 0);
   var b = $m_jl_reflect_Array$().ep(this$);
   var hi = ((until < b) ? until : b);
@@ -5840,21 +5840,21 @@ $p.Bm = (function(this$, from, until) {
       throw new $c_s_MatchError(this$);
     }
   } else {
-    return $m_s_reflect_ClassTag$().HD($objectGetClass(this$).O.Q()).al(0);
+    return $m_s_reflect_ClassTag$().HE($objectGetClass(this$).O.Q()).al(0);
   }
 });
 $p.ae6 = (function(this$) {
   if (($m_jl_reflect_Array$().ep(this$) === 0)) {
     throw $ct_jl_UnsupportedOperationException__T__(new $c_jl_UnsupportedOperationException(), "tail of empty array");
   } else {
-    return $m_sc_ArrayOps$().Bm(this$, 1, $m_jl_reflect_Array$().ep(this$));
+    return $m_sc_ArrayOps$().Bn(this$, 1, $m_jl_reflect_Array$().ep(this$));
   }
 });
 $p.aa1 = (function(this$, n) {
-  return $m_sc_ArrayOps$().Bm(this$, n, $m_jl_reflect_Array$().ep(this$));
+  return $m_sc_ArrayOps$().Bn(this$, n, $m_jl_reflect_Array$().ep(this$));
 });
 $p.aa8 = (function(this$, n) {
-  return $m_sc_ArrayOps$().Bm(this$, 0, (($m_jl_reflect_Array$().ep(this$) - ((n > 0) ? n : 0)) | 0));
+  return $m_sc_ArrayOps$().Bn(this$, 0, (($m_jl_reflect_Array$().ep(this$) - ((n > 0) ? n : 0)) | 0));
 });
 $p.adR = (function(this$, ord) {
   var len = $m_jl_reflect_Array$().ep(this$);
@@ -6538,7 +6538,7 @@ $p.n = (function() {
 });
 $p.aaO = (function() {
   var sb = $ct_scm_StringBuilder__(new $c_scm_StringBuilder());
-  this.AW(sb, "", "");
+  this.AX(sb, "", "");
   return sb.cH.aR;
 });
 $p.dn = (function() {
@@ -6663,7 +6663,7 @@ $p.Om = (function(parent, ordinal, value) {
   }
   throw new $c_s_MatchError(this);
 });
-$p.AT = (function(ordinal) {
+$p.AU = (function(ordinal) {
   if ($m_sci_TreeSeqMap$Ordering$Zero$().l(this)) {
     return $m_sci_TreeSeqMap$Ordering$Zero$();
   } else if ((this instanceof $c_sci_TreeSeqMap$Ordering$Tip)) {
@@ -6673,7 +6673,7 @@ $p.AT = (function(ordinal) {
     var m = this.kY;
     var l = this.k8;
     var r = this.hr;
-    return ((!$f_scg_BitOperations$Int__hasMatch__I__I__I__Z($m_scg_BitOperations$Int$(), ordinal, p, m)) ? this : ($f_scg_BitOperations$Int__zero__I__I__Z($m_scg_BitOperations$Int$(), ordinal, m) ? $m_sci_TreeSeqMap$Ordering$().a4S(p, m, l.AT(ordinal), r) : $m_sci_TreeSeqMap$Ordering$().a4S(p, m, l, r.AT(ordinal))));
+    return ((!$f_scg_BitOperations$Int__hasMatch__I__I__I__Z($m_scg_BitOperations$Int$(), ordinal, p, m)) ? this : ($f_scg_BitOperations$Int__zero__I__I__Z($m_scg_BitOperations$Int$(), ordinal, m) ? $m_sci_TreeSeqMap$Ordering$().a4S(p, m, l.AU(ordinal), r) : $m_sci_TreeSeqMap$Ordering$().a4S(p, m, l, r.AU(ordinal))));
   } else {
     throw new $c_s_MatchError(this);
   }
@@ -7107,7 +7107,7 @@ $p.kC = (function() {
         var a$20 = $m_sci_VectorStatics$().n7;
         var p$13 = this.bD.a[4];
         var prefix5 = ((p$13 !== null) ? p$13 : a$20);
-        var a$21 = $m_sci_VectorStatics$().Cc;
+        var a$21 = $m_sci_VectorStatics$().Cd;
         var p$14 = this.bD.a[5];
         if ((p$14 !== null)) {
           var $x_8 = p$14;
@@ -7153,14 +7153,14 @@ function $c_sci_VectorStatics$() {
   this.fa = null;
   this.hs = null;
   this.n7 = null;
-  this.Cc = null;
+  this.Cd = null;
   $n_sci_VectorStatics$ = this;
   this.Kr = new $ac_O(0);
   this.dr = new ($d_O.r().r().C)(0);
   this.fa = new ($d_O.r().r().r().C)(0);
   this.hs = new ($d_O.r().r().r().r().C)(0);
   this.n7 = new ($d_O.r().r().r().r().r().C)(0);
-  this.Cc = new ($d_O.r().r().r().r().r().r().C)(0);
+  this.Cd = new ($d_O.r().r().r().r().r().r().C)(0);
 }
 $p = $c_sci_VectorStatics$.prototype = new $h_O();
 $p.constructor = $c_sci_VectorStatics$;
@@ -7291,7 +7291,7 @@ $p.constructor = $c_scm_HashMap$Node;
 function $h_scm_HashMap$Node() {
 }
 $h_scm_HashMap$Node.prototype = $p;
-$p.AU = (function(k, h) {
+$p.AV = (function(k, h) {
   var _$this = this;
   while (true) {
     if (((h === _$this.hg) && $m_sr_BoxesRunTime$().aL(k, _$this.iH))) {
@@ -7471,7 +7471,7 @@ function $f_s_math_ScalaNumericAnyConversions__unifiedPrimitiveEquals__O__Z($thi
     return (((x$1_$_lo ^ x6_$_lo) | (x$1_$_hi ^ x6_$_hi)) === 0);
   } else if ($isFloat(x)) {
     var x7 = Math.fround(x);
-    return ($thiz.AV() === x7);
+    return ($thiz.AW() === x7);
   } else if (((typeof x) === "number")) {
     var x8 = (+x);
     return ($thiz.nK() === x8);
@@ -7588,7 +7588,7 @@ function $c_s_meta_dialects_package$() {
   this.KY = null;
   this.nv = null;
   this.hw = null;
-  this.Da = null;
+  this.Db = null;
   this.KU = null;
   this.YN = null;
   this.YO = null;
@@ -7608,19 +7608,19 @@ function $c_s_meta_dialects_package$() {
   this.yf = $ct_s_meta_Dialect__Z__Z__Z__Z__Z__Z__Z__Z__Z__Z__Z__Z__Z__Z__Z__Z__Z__Z__Z__Z__T__(new $c_s_meta_Dialect(), false, true, true, false, false, false, true, false, false, true, false, false, false, false, false, false, false, false, true, true, "");
   this.m5 = this.yf.aeG(false).af1(true);
   this.KY = this.m5.J2(true);
-  this.YJ = this.m5.Bw(true);
-  this.YL = this.KY.Bw(true);
+  this.YJ = this.m5.Bx(true);
+  this.YL = this.KY.Bx(true);
   this.nv = this.m5.a62(true).aeY(true);
   this.hw = this.nv.a5Y(true).J2(true).aeU(true).af4(true);
-  this.Da = this.hw.QN(true).QR(true).QP(true).QO(true).QQ(true).a60(true).a5X(true).a5Z(true);
+  this.Db = this.hw.QN(true).QR(true).QP(true).QO(true).QQ(true).a60(true).a5X(true).a5Z(true);
   this.KU = this.nv.QN(true).QR(true).QP(true).QO(true).QQ(true).a60(true).a5X(true);
   this.YN = this.yf.J3(true);
   this.YO = this.m5.J3(true);
   this.YP = this.nv.J3(true);
   this.KZ = this.nv.J2(true);
-  this.YK = this.nv.Bw(true);
-  this.YM = this.KZ.Bw(true);
-  this.KV = this.hw.aeE(true).aeH(true).QQ(true).aeN(true).a5Y(true).Bw(true).J2(true).a62(true).af3(true).af6(true).afb(false).aeQ(true).aeP(true).QP(true).af0(true).a61(true).aeV(true).aeO(true).aeI(true).aeM(true).aeR(true).aeZ(true).af8(false).aeF(true).aeS(true).afa(true).aeK(true).af5(true).aeW(true).aeT(true).af7(true).QO(true).aeJ(true).aeD(true).QN(true).QR(true).aeX(false).aeL(false).af2(true).afc(true).a5Z(true);
+  this.YK = this.nv.Bx(true);
+  this.YM = this.KZ.Bx(true);
+  this.KV = this.hw.aeE(true).aeH(true).QQ(true).aeN(true).a5Y(true).Bx(true).J2(true).a62(true).af3(true).af6(true).afb(false).aeQ(true).aeP(true).QP(true).af0(true).a61(true).aeV(true).aeO(true).aeI(true).aeM(true).aeR(true).aeZ(true).af8(false).aeF(true).aeS(true).afa(true).aeK(true).af5(true).aeW(true).aeT(true).af7(true).QO(true).aeJ(true).aeD(true).QN(true).QR(true).aeX(false).aeL(false).af2(true).afc(true).a5Z(true);
   this.KW = this.KV;
   this.KX = this.KW;
   this.la = this.KX;
@@ -7694,7 +7694,7 @@ function $c_s_meta_internal_Scaladoc$TagType$() {
   this.YR = null;
   this.YS = null;
   $n_s_meta_internal_Scaladoc$TagType$ = this;
-  this.YR = $m_sci_Seq$().HI($ct_sjsr_WrappedVarArgs__sjs_js_Array__(new $c_sjsr_WrappedVarArgs(), [$m_s_meta_internal_Scaladoc$TagType$Ctor$(), $m_s_meta_internal_Scaladoc$TagType$Return$(), $m_s_meta_internal_Scaladoc$TagType$Throws$(), $m_s_meta_internal_Scaladoc$TagType$Param$(), $m_s_meta_internal_Scaladoc$TagType$TypeParam$(), $m_s_meta_internal_Scaladoc$TagType$See$(), $m_s_meta_internal_Scaladoc$TagType$Note$(), $m_s_meta_internal_Scaladoc$TagType$Example$(), $m_s_meta_internal_Scaladoc$TagType$UseCase$(), $m_s_meta_internal_Scaladoc$TagType$Group$(), $m_s_meta_internal_Scaladoc$TagType$GroupName$(), $m_s_meta_internal_Scaladoc$TagType$GroupDesc$(), $m_s_meta_internal_Scaladoc$TagType$GroupPriority$(), $m_s_meta_internal_Scaladoc$TagType$Define$(), $m_s_meta_internal_Scaladoc$TagType$Author$(), $m_s_meta_internal_Scaladoc$TagType$Version$(), $m_s_meta_internal_Scaladoc$TagType$Since$(), $m_s_meta_internal_Scaladoc$TagType$Todo$(), $m_s_meta_internal_Scaladoc$TagType$Deprecated$(), $m_s_meta_internal_Scaladoc$TagType$Migration$(), $m_s_meta_internal_Scaladoc$TagType$InheritDoc$(), $m_s_meta_internal_Scaladoc$TagType$Documentable$()]));
+  this.YR = $m_sci_Seq$().Au($ct_sjsr_WrappedVarArgs__sjs_js_Array__(new $c_sjsr_WrappedVarArgs(), [$m_s_meta_internal_Scaladoc$TagType$Ctor$(), $m_s_meta_internal_Scaladoc$TagType$Return$(), $m_s_meta_internal_Scaladoc$TagType$Throws$(), $m_s_meta_internal_Scaladoc$TagType$Param$(), $m_s_meta_internal_Scaladoc$TagType$TypeParam$(), $m_s_meta_internal_Scaladoc$TagType$See$(), $m_s_meta_internal_Scaladoc$TagType$Note$(), $m_s_meta_internal_Scaladoc$TagType$Example$(), $m_s_meta_internal_Scaladoc$TagType$UseCase$(), $m_s_meta_internal_Scaladoc$TagType$Group$(), $m_s_meta_internal_Scaladoc$TagType$GroupName$(), $m_s_meta_internal_Scaladoc$TagType$GroupDesc$(), $m_s_meta_internal_Scaladoc$TagType$GroupPriority$(), $m_s_meta_internal_Scaladoc$TagType$Define$(), $m_s_meta_internal_Scaladoc$TagType$Author$(), $m_s_meta_internal_Scaladoc$TagType$Version$(), $m_s_meta_internal_Scaladoc$TagType$Since$(), $m_s_meta_internal_Scaladoc$TagType$Todo$(), $m_s_meta_internal_Scaladoc$TagType$Deprecated$(), $m_s_meta_internal_Scaladoc$TagType$Migration$(), $m_s_meta_internal_Scaladoc$TagType$InheritDoc$(), $m_s_meta_internal_Scaladoc$TagType$Documentable$()]));
   this.YS = this.YR.bw(new $c_sjsr_AnonFunction1_$$Lambda$412915ce24663401f4bc24349a746e1dbd693dc1(((x$2) => $ct_T2__O__O__(new $c_T2(), x$2.a5r(), x$2)))).lx($m_s_$less$colon$less$().gS);
 }
 $p = $c_s_meta_internal_Scaladoc$TagType$.prototype = new $h_O();
@@ -7831,7 +7831,7 @@ $p.aaP = (function(input, stack) {
   return $f_sc_IterableOnceOps__mkString__T__T__T__T($x_1, "", " / ", "");
 });
 $p.a3l = (function(input, index) {
-  return $m_s_meta_internal_fastparse_internal_Util$().B8($m_s_Predef$().sR(input.h9(index, ((10 + index) | 0))), false);
+  return $m_s_meta_internal_fastparse_internal_Util$().B9($m_s_Predef$().sR(input.h9(index, ((10 + index) | 0))), false);
 });
 var $d_s_meta_internal_fastparse_Parsed$Failure$ = new $TypeData().i($c_s_meta_internal_fastparse_Parsed$Failure$, "scala.meta.internal.fastparse.Parsed$Failure$", ({
   yw: 1
@@ -7970,7 +7970,7 @@ $p.bn = (function(startPos) {
   this.e = startPos;
   return this;
 });
-$p.fO = (function(index, cut) {
+$p.fP = (function(index, cut) {
   this.e = index;
   this.f = cut;
   return this;
@@ -8009,10 +8009,10 @@ var $d_s_meta_internal_fastparse_internal_Lazy = new $TypeData().i($c_s_meta_int
   yD: 1
 }));
 function $p_s_meta_internal_fastparse_internal_RepImpls$__end$3__I__I__I__Z__I__s_meta_internal_fastparse_ParsingRun__s_meta_internal_fastparse_Implicits$Repeater__O__s_meta_internal_fastparse_ParsingRun($thiz, successIndex, index, count, endCut, actualMin$2, ctx$8, repeater$8, acc$3) {
-  return ((count < actualMin$2) ? ctx$8.fO(index, endCut) : ctx$8.e6(repeater$8.Q3(acc$3), successIndex, endCut));
+  return ((count < actualMin$2) ? ctx$8.fP(index, endCut) : ctx$8.e6(repeater$8.Q3(acc$3), successIndex, endCut));
 }
 function $p_s_meta_internal_fastparse_internal_RepImpls$__end$4__I__I__I__Z__I__s_meta_internal_fastparse_ParsingRun__s_meta_internal_fastparse_Implicits$Repeater__O__s_meta_internal_fastparse_ParsingRun($thiz, successIndex, index, count, endCut, min$7, ctx$9, repeater$9, acc$4) {
-  return ((count < min$7) ? ctx$9.fO(index, endCut) : ctx$9.e6(repeater$9.Q3(acc$4), successIndex, endCut));
+  return ((count < min$7) ? ctx$9.fP(index, endCut) : ctx$9.e6(repeater$9.Q3(acc$4), successIndex, endCut));
 }
 /** @constructor */
 function $c_s_meta_internal_fastparse_internal_RepImpls$() {
@@ -8128,7 +8128,7 @@ $p.acc = (function(data) {
     return new $ac_I(new Int32Array(jsElems));
   }
 });
-$p.B8 = (function(s, unicode) {
+$p.B9 = (function(s, unicode) {
   var sb = $ct_scm_StringBuilder__(new $c_scm_StringBuilder());
   sb.cI(34);
   var i = 0;
@@ -9078,7 +9078,7 @@ function $p_s_meta_internal_parsers_ScaladocParser$__labelParser__s_meta_interna
     var parsedAgg$macro$26 = evidence$12.w;
     elem$1 = (!(!(elem$1 | evidence$12.f)));
     if ((!evidence$12.h)) {
-      var res$1 = (evidence$12.f ? evidence$12 : ((count$macro$20 < 1) ? evidence$12.fO(startIndex$macro$19, elem$1) : evidence$12.e6((void 0), startIndex$macro$19, elem$1)));
+      var res$1 = (evidence$12.f ? evidence$12 : ((count$macro$20 < 1) ? evidence$12.fP(startIndex$macro$19, elem$1) : evidence$12.e6((void 0), startIndex$macro$19, elem$1)));
       if (evidence$12.F) {
         var $x_3 = startIndex$macro$19;
         var $x_2 = new $c_sjsr_AnonFunction0_$$Lambda$2bf0f8dc580d6edeb2d6a336c52a1bab3049702d(((parsedMsg$macro$24) => (() => ($m_s_meta_internal_fastparse_internal_Util$().aM(parsedMsg$macro$24.aG) + ".rep(1)")))(parsedMsg$macro$24));
@@ -9417,7 +9417,7 @@ function $p_s_meta_internal_parsers_ScaladocParser$__tableDelim__s_meta_internal
         if ((!evidence$16.h)) {
           if ((!evidence$16.f)) {
             if ((count$macro$31 < 1)) {
-              evidence$16.fO(startIndex$macro$30, elem$1);
+              evidence$16.fP(startIndex$macro$30, elem$1);
             } else {
               evidence$16.e6((void 0), startIndex$macro$30, elem$1);
             }
@@ -10022,7 +10022,7 @@ function $p_s_meta_internal_parsers_ScaladocParser$__mdCodeBlockFence__s_meta_in
     var parsedAgg$macro$11 = evidence$25.w;
     elem$1 = (!(!(elem$1 | evidence$25.f)));
     if ((!evidence$25.h)) {
-      var res$1 = (evidence$25.f ? evidence$25 : ((count$macro$5 < 3) ? evidence$25.fO(startIndex$macro$4, elem$1) : evidence$25.e6((void 0), startIndex$macro$4, elem$1)));
+      var res$1 = (evidence$25.f ? evidence$25 : ((count$macro$5 < 3) ? evidence$25.fP(startIndex$macro$4, elem$1) : evidence$25.e6((void 0), startIndex$macro$4, elem$1)));
       if (evidence$25.F) {
         var $x_3 = startIndex$macro$4;
         var $x_2 = new $c_sjsr_AnonFunction0_$$Lambda$2bf0f8dc580d6edeb2d6a336c52a1bab3049702d(((parsedMsg$macro$9) => (() => ($m_s_meta_internal_fastparse_internal_Util$().aM(parsedMsg$macro$9.aG) + ".rep(3)")))(parsedMsg$macro$9));
@@ -10090,7 +10090,7 @@ function $p_s_meta_internal_parsers_ScaladocParser$__mdCodeBlockFence__s_meta_in
       if ((!evidence$25.h)) {
         if ((!evidence$25.f)) {
           if ((count$macro$16 < 3)) {
-            evidence$25.fO(startIndex$macro$15, elem$3);
+            evidence$25.fP(startIndex$macro$15, elem$3);
           } else {
             evidence$25.e6((void 0), startIndex$macro$15, elem$3);
           }
@@ -10345,7 +10345,7 @@ function $p_s_meta_internal_parsers_ScaladocParser$__headingParser__s_meta_inter
                   evidence$27.bb();
                 }
                 if (evidence$27.F) {
-                  evidence$27.bi(index$1, new $c_sjsr_AnonFunction0_$$Lambda$2bf0f8dc580d6edeb2d6a336c52a1bab3049702d(((s1) => (() => $m_s_meta_internal_fastparse_internal_Util$().B8($m_s_Predef$().sR(s1), false)))(successValue)));
+                  evidence$27.bi(index$1, new $c_sjsr_AnonFunction0_$$Lambda$2bf0f8dc580d6edeb2d6a336c52a1bab3049702d(((s1) => (() => $m_s_meta_internal_fastparse_internal_Util$().B9($m_s_Predef$().sR(s1), false)))(successValue)));
                 }
                 var rhsAggregate$macro$12 = evidence$27.w;
                 var rhsMsg$macro$13 = evidence$27.C;
@@ -10690,7 +10690,7 @@ function $p_s_meta_internal_parsers_ScaladocParser$__textParser__I__s_meta_inter
               lastAgg = parsedAgg;
               continue;
             }
-            var res$2 = (sepCut ? evidence$30.fO(beforeSepIndex, endCut) : $p_s_meta_internal_fastparse_internal_RepImpls$__end$4__I__I__I__Z__I__s_meta_internal_fastparse_ParsingRun__s_meta_internal_fastparse_Implicits$Repeater__O__s_meta_internal_fastparse_ParsingRun(this$6, beforeSepIndex, beforeSepIndex, nextCount, endCut, 1, evidence$30, repeater, acc));
+            var res$2 = (sepCut ? evidence$30.fP(beforeSepIndex, endCut) : $p_s_meta_internal_fastparse_internal_RepImpls$__end$4__I__I__I__Z__I__s_meta_internal_fastparse_ParsingRun__s_meta_internal_fastparse_Implicits$Repeater__O__s_meta_internal_fastparse_ParsingRun(this$6, beforeSepIndex, beforeSepIndex, nextCount, endCut, 1, evidence$30, repeater, acc));
             if (verboseFailures) {
               var startIndex$3 = startIndex$1;
               var $x_3 = new $c_sjsr_AnonFunction0_$$Lambda$2bf0f8dc580d6edeb2d6a336c52a1bab3049702d(((parsedMsg) => (() => ($m_s_meta_internal_fastparse_internal_Util$().aM(parsedMsg.aG) + ".rep(1)")))(parsedMsg));
@@ -11042,7 +11042,7 @@ function $p_s_meta_internal_parsers_ScaladocParser$__listBlockParser__I__s_meta_
               lastAgg = parsedAgg;
               continue;
             }
-            var res$2 = (sepCut ? evidence$33.fO(beforeSepIndex, endCut) : $p_s_meta_internal_fastparse_internal_RepImpls$__end$4__I__I__I__Z__I__s_meta_internal_fastparse_ParsingRun__s_meta_internal_fastparse_Implicits$Repeater__O__s_meta_internal_fastparse_ParsingRun(this$5, beforeSepIndex, beforeSepIndex, nextCount, endCut, 1, evidence$33, repeater, acc));
+            var res$2 = (sepCut ? evidence$33.fP(beforeSepIndex, endCut) : $p_s_meta_internal_fastparse_internal_RepImpls$__end$4__I__I__I__Z__I__s_meta_internal_fastparse_ParsingRun__s_meta_internal_fastparse_Implicits$Repeater__O__s_meta_internal_fastparse_ParsingRun(this$5, beforeSepIndex, beforeSepIndex, nextCount, endCut, 1, evidence$33, repeater, acc));
             if (verboseFailures) {
               var startIndex$3 = startIndex$1;
               var $x_3 = new $c_sjsr_AnonFunction0_$$Lambda$2bf0f8dc580d6edeb2d6a336c52a1bab3049702d(((parsedMsg) => (() => ($m_s_meta_internal_fastparse_internal_Util$().aM(parsedMsg.aG) + ".rep(1)")))(parsedMsg));
@@ -11901,7 +11901,7 @@ function $p_s_meta_internal_parsers_ScaladocParser$__code$1__s_meta_internal_fas
           sepMsg = temp$sepMsg$2;
           lastAgg = parsedAgg;
         } else {
-          var res$2 = (sepCut ? evidence$24$1.fO(beforeSepIndex, endCut) : $p_s_meta_internal_fastparse_internal_RepImpls$__end$4__I__I__I__Z__I__s_meta_internal_fastparse_ParsingRun__s_meta_internal_fastparse_Implicits$Repeater__O__s_meta_internal_fastparse_ParsingRun(this$4, beforeSepIndex, beforeSepIndex, nextCount, endCut, 1, evidence$24$1, repeater, acc));
+          var res$2 = (sepCut ? evidence$24$1.fP(beforeSepIndex, endCut) : $p_s_meta_internal_fastparse_internal_RepImpls$__end$4__I__I__I__Z__I__s_meta_internal_fastparse_ParsingRun__s_meta_internal_fastparse_Implicits$Repeater__O__s_meta_internal_fastparse_ParsingRun(this$4, beforeSepIndex, beforeSepIndex, nextCount, endCut, 1, evidence$24$1, repeater, acc));
           if (verboseFailures) {
             var startIndex$2 = startIndex;
             var $x_3 = new $c_sjsr_AnonFunction0_$$Lambda$2bf0f8dc580d6edeb2d6a336c52a1bab3049702d(((parsedMsg) => (() => ($m_s_meta_internal_fastparse_internal_Util$().aM(parsedMsg.aG) + ".rep(1)")))(parsedMsg));
@@ -12213,7 +12213,7 @@ function $p_s_meta_internal_parsers_ScaladocParser$__info$1__s_meta_internal_fas
               lastAgg = parsedAgg;
             } else {
               if (sepCut) {
-                evidence$26$1.fO(beforeSepIndex, endCut);
+                evidence$26$1.fP(beforeSepIndex, endCut);
               } else {
                 $p_s_meta_internal_fastparse_internal_RepImpls$__end$4__I__I__I__Z__I__s_meta_internal_fastparse_ParsingRun__s_meta_internal_fastparse_Implicits$Repeater__O__s_meta_internal_fastparse_ParsingRun(this$8, beforeSepIndex, beforeSepIndex, nextCount, endCut, 0, evidence$26$1, repeater, acc);
               }
@@ -12317,7 +12317,7 @@ function $p_s_meta_internal_parsers_ScaladocParser$__codeEnd$1__s_meta_internal_
           evidence$26$1.bb();
         }
         if (evidence$26$1.F) {
-          evidence$26$1.bi(index, new $c_sjsr_AnonFunction0_$$Lambda$2bf0f8dc580d6edeb2d6a336c52a1bab3049702d(((s1) => (() => $m_s_meta_internal_fastparse_internal_Util$().B8($m_s_Predef$().sR(s1), false)))(s1)));
+          evidence$26$1.bi(index, new $c_sjsr_AnonFunction0_$$Lambda$2bf0f8dc580d6edeb2d6a336c52a1bab3049702d(((s1) => (() => $m_s_meta_internal_fastparse_internal_Util$().B9($m_s_Predef$().sR(s1), false)))(s1)));
         }
         var parsedMsg$macro$9 = evidence$26$1.C;
         var parsedAgg$macro$11 = evidence$26$1.w;
@@ -12325,7 +12325,7 @@ function $p_s_meta_internal_parsers_ScaladocParser$__codeEnd$1__s_meta_internal_
         if ((!evidence$26$1.h)) {
           if ((!evidence$26$1.f)) {
             if ((count$macro$5 < fence$1.length)) {
-              evidence$26$1.fO(startIndex$macro$4, elem$1);
+              evidence$26$1.fP(startIndex$macro$4, elem$1);
             } else {
               evidence$26$1.e6((void 0), startIndex$macro$4, elem$1);
             }
@@ -12740,7 +12740,7 @@ function $p_s_meta_internal_parsers_ScaladocParser$__lines$1__s_meta_internal_fa
               lastAgg = parsedAgg;
             } else {
               if (sepCut) {
-                evidence$26$1.fO(beforeSepIndex, endCut);
+                evidence$26$1.fP(beforeSepIndex, endCut);
               } else {
                 $p_s_meta_internal_fastparse_internal_RepImpls$__end$4__I__I__I__Z__I__s_meta_internal_fastparse_ParsingRun__s_meta_internal_fastparse_Implicits$Repeater__O__s_meta_internal_fastparse_ParsingRun(this$8, beforeSepIndex, beforeSepIndex, nextCount, endCut, 1, evidence$26$1, repeater, acc);
               }
@@ -12922,7 +12922,7 @@ function $p_s_meta_internal_parsers_ScaladocParser$__title$1__s_meta_internal_fa
       evidence$27$1.bb();
     }
     if (evidence$27$1.F) {
-      evidence$27$1.bi(index, new $c_sjsr_AnonFunction0_$$Lambda$2bf0f8dc580d6edeb2d6a336c52a1bab3049702d(((delim$1) => (() => $m_s_meta_internal_fastparse_internal_Util$().B8($m_s_Predef$().sR(delim$1), false)))(delim$1)));
+      evidence$27$1.bi(index, new $c_sjsr_AnonFunction0_$$Lambda$2bf0f8dc580d6edeb2d6a336c52a1bab3049702d(((delim$1) => (() => $m_s_meta_internal_fastparse_internal_Util$().B9($m_s_Predef$().sR(delim$1), false)))(delim$1)));
     }
     evidence$27$1.az = oldNoCut;
     var msg = evidence$27$1.C;
@@ -12963,7 +12963,7 @@ function $p_s_meta_internal_parsers_ScaladocParser$__title$1__s_meta_internal_fa
     var parsedAgg$macro$26 = evidence$27$1.w;
     elem$1 = (!(!(elem$1 | evidence$27$1.f)));
     if ((!evidence$27$1.h)) {
-      var res$2 = (evidence$27$1.f ? evidence$27$1 : ((count$macro$20 < 1) ? evidence$27$1.fO(startIndex$macro$19, elem$1) : evidence$27$1.e6((void 0), startIndex$macro$19, elem$1)));
+      var res$2 = (evidence$27$1.f ? evidence$27$1 : ((count$macro$20 < 1) ? evidence$27$1.fP(startIndex$macro$19, elem$1) : evidence$27$1.e6((void 0), startIndex$macro$19, elem$1)));
       if (evidence$27$1.F) {
         var $x_3 = startIndex$macro$19;
         var $x_2 = new $c_sjsr_AnonFunction0_$$Lambda$2bf0f8dc580d6edeb2d6a336c52a1bab3049702d(((parsedMsg$macro$24) => (() => ($m_s_meta_internal_fastparse_internal_Util$().aM(parsedMsg$macro$24.aG) + ".rep(1)")))(parsedMsg$macro$24));
@@ -13107,7 +13107,7 @@ function $p_s_meta_internal_parsers_ScaladocParser$__anchor$1__s_meta_internal_f
       var parsedAgg$macro$26 = evidence$28$1.w;
       elem$1 = (!(!(elem$1 | evidence$28$1.f)));
       if ((!evidence$28$1.h)) {
-        var res$1 = (evidence$28$1.f ? evidence$28$1 : ((count$macro$20 < 1) ? evidence$28$1.fO(startIndex$macro$19, elem$1) : evidence$28$1.e6((void 0), startIndex$macro$19, elem$1)));
+        var res$1 = (evidence$28$1.f ? evidence$28$1 : ((count$macro$20 < 1) ? evidence$28$1.fP(startIndex$macro$19, elem$1) : evidence$28$1.e6((void 0), startIndex$macro$19, elem$1)));
         if (evidence$28$1.F) {
           var $x_3 = startIndex$macro$19;
           var $x_2 = new $c_sjsr_AnonFunction0_$$Lambda$2bf0f8dc580d6edeb2d6a336c52a1bab3049702d(((parsedMsg$macro$24) => (() => ($m_s_meta_internal_fastparse_internal_Util$().aM(parsedMsg$macro$24.aG) + ".rep(1)")))(parsedMsg$macro$24));
@@ -13204,7 +13204,7 @@ function $p_s_meta_internal_parsers_ScaladocParser$__anchor$1__s_meta_internal_f
           lastAgg = parsedAgg;
           continue;
         }
-        var res$2$1 = (sepCut ? evidence$28$1.fO(beforeSepIndex, endCut) : $p_s_meta_internal_fastparse_internal_RepImpls$__end$4__I__I__I__Z__I__s_meta_internal_fastparse_ParsingRun__s_meta_internal_fastparse_Implicits$Repeater__O__s_meta_internal_fastparse_ParsingRun(this$4, beforeSepIndex, beforeSepIndex, nextCount, endCut, 1, evidence$28$1, repeater, acc));
+        var res$2$1 = (sepCut ? evidence$28$1.fP(beforeSepIndex, endCut) : $p_s_meta_internal_fastparse_internal_RepImpls$__end$4__I__I__I__Z__I__s_meta_internal_fastparse_ParsingRun__s_meta_internal_fastparse_Implicits$Repeater__O__s_meta_internal_fastparse_ParsingRun(this$4, beforeSepIndex, beforeSepIndex, nextCount, endCut, 1, evidence$28$1, repeater, acc));
         if (verboseFailures) {
           var startIndex$3 = startIndex$1;
           var $x_6 = new $c_sjsr_AnonFunction0_$$Lambda$2bf0f8dc580d6edeb2d6a336c52a1bab3049702d(((parsedMsg) => (() => ($m_s_meta_internal_fastparse_internal_Util$().aM(parsedMsg.aG) + ".rep(1)")))(parsedMsg));
@@ -14129,7 +14129,7 @@ function $p_s_meta_internal_parsers_ScaladocParser$__labelInline$1__s_meta_inter
         var parsedAgg$macro$26 = evidence$32$1.w;
         elem$1 = (!(!(elem$1 | evidence$32$1.f)));
         if ((!evidence$32$1.h)) {
-          var res$1 = (evidence$32$1.f ? evidence$32$1 : ((count$macro$20 < 1) ? evidence$32$1.fO(startIndex$macro$19, elem$1) : evidence$32$1.e6((void 0), startIndex$macro$19, elem$1)));
+          var res$1 = (evidence$32$1.f ? evidence$32$1 : ((count$macro$20 < 1) ? evidence$32$1.fP(startIndex$macro$19, elem$1) : evidence$32$1.e6((void 0), startIndex$macro$19, elem$1)));
           if (evidence$32$1.F) {
             var $x_3 = startIndex$macro$19;
             var $x_2 = new $c_sjsr_AnonFunction0_$$Lambda$2bf0f8dc580d6edeb2d6a336c52a1bab3049702d(((parsedMsg$macro$24) => (() => ($m_s_meta_internal_fastparse_internal_Util$().aM(parsedMsg$macro$24.aG) + ".rep(1)")))(parsedMsg$macro$24));
@@ -14505,7 +14505,7 @@ function $p_s_meta_internal_parsers_ScaladocParser$__sep$2__s_meta_internal_fast
         evidence$33$1.bb();
       }
       if (evidence$33$1.F) {
-        evidence$33$1.bi(index, new $c_sjsr_AnonFunction0_$$Lambda$2bf0f8dc580d6edeb2d6a336c52a1bab3049702d((() => $m_s_meta_internal_fastparse_internal_Util$().B8($m_s_Predef$().sR(prefix$1), false))));
+        evidence$33$1.bi(index, new $c_sjsr_AnonFunction0_$$Lambda$2bf0f8dc580d6edeb2d6a336c52a1bab3049702d((() => $m_s_meta_internal_fastparse_internal_Util$().B9($m_s_Predef$().sR(prefix$1), false))));
       }
       var rhsAggregate$macro$22 = evidence$33$1.w;
       var rhsMsg$macro$23 = evidence$33$1.C;
@@ -14860,7 +14860,7 @@ function $p_s_meta_internal_parsers_ScaladocParser$__row$1__s_meta_internal_fast
     var parsedAgg$macro$26 = evidence$35$1.w;
     elem$1 = (!(!(elem$1 | evidence$35$1.f)));
     if ((!evidence$35$1.h)) {
-      var res = (evidence$35$1.f ? evidence$35$1 : ((count$macro$20 < 1) ? evidence$35$1.fO(startIndex$macro$19, elem$1) : evidence$35$1.e6($m_sci_Seq$().lp(acc$macro$18), startIndex$macro$19, elem$1)));
+      var res = (evidence$35$1.f ? evidence$35$1 : ((count$macro$20 < 1) ? evidence$35$1.fP(startIndex$macro$19, elem$1) : evidence$35$1.e6($m_sci_Seq$().lp(acc$macro$18), startIndex$macro$19, elem$1)));
       if (evidence$35$1.F) {
         var $x_3 = startIndex$macro$19;
         var $x_2 = new $c_sjsr_AnonFunction0_$$Lambda$2bf0f8dc580d6edeb2d6a336c52a1bab3049702d(((parsedMsg$macro$24) => (() => ($m_s_meta_internal_fastparse_internal_Util$().aM(parsedMsg$macro$24.aG) + ".rep(1)")))(parsedMsg$macro$24));
@@ -15428,7 +15428,7 @@ function $p_s_meta_internal_parsers_ScaladocParser$__table$1__s_meta_internal_fa
           lastAgg = parsedAgg;
           continue;
         }
-        var res$2 = (sepCut ? evidence$35$1.fO(beforeSepIndex, endCut) : $p_s_meta_internal_fastparse_internal_RepImpls$__end$4__I__I__I__Z__I__s_meta_internal_fastparse_ParsingRun__s_meta_internal_fastparse_Implicits$Repeater__O__s_meta_internal_fastparse_ParsingRun(this$4, beforeSepIndex, beforeSepIndex, nextCount, endCut, 2, evidence$35$1, repeater, acc));
+        var res$2 = (sepCut ? evidence$35$1.fP(beforeSepIndex, endCut) : $p_s_meta_internal_fastparse_internal_RepImpls$__end$4__I__I__I__Z__I__s_meta_internal_fastparse_ParsingRun__s_meta_internal_fastparse_Implicits$Repeater__O__s_meta_internal_fastparse_ParsingRun(this$4, beforeSepIndex, beforeSepIndex, nextCount, endCut, 2, evidence$35$1, repeater, acc));
         if (verboseFailures) {
           var startIndex$2 = startIndex;
           var $x_3 = new $c_sjsr_AnonFunction0_$$Lambda$2bf0f8dc580d6edeb2d6a336c52a1bab3049702d(((parsedMsg) => (() => ($m_s_meta_internal_fastparse_internal_Util$().aM(parsedMsg.aG) + ".rep(2)")))(parsedMsg));
@@ -15841,7 +15841,7 @@ function $p_s_meta_internal_parsers_ScaladocParser$__paraSep$1__s_meta_internal_
     var parsedAgg$macro$26 = evidence$38$1.w;
     elem$1 = (!(!(elem$1 | evidence$38$1.f)));
     if ((!evidence$38$1.h)) {
-      var res$1 = (evidence$38$1.f ? evidence$38$1 : ((count$macro$20 < 1) ? evidence$38$1.fO(startIndex$macro$19, elem$1) : evidence$38$1.e6((void 0), startIndex$macro$19, elem$1)));
+      var res$1 = (evidence$38$1.f ? evidence$38$1 : ((count$macro$20 < 1) ? evidence$38$1.fP(startIndex$macro$19, elem$1) : evidence$38$1.e6((void 0), startIndex$macro$19, elem$1)));
       if (evidence$38$1.F) {
         var $x_3 = startIndex$macro$19;
         var $x_2 = new $c_sjsr_AnonFunction0_$$Lambda$2bf0f8dc580d6edeb2d6a336c52a1bab3049702d(((parsedMsg$macro$24) => (() => ($m_s_meta_internal_fastparse_internal_Util$().aM(parsedMsg$macro$24.aG) + ".rep(1)")))(parsedMsg$macro$24));
@@ -15906,7 +15906,7 @@ function $p_s_meta_internal_parsers_ScaladocParser$__paraParser$1__s_meta_intern
     var parsedAgg$macro$11 = evidence$38$1.w;
     elem$1 = (!(!(elem$1 | evidence$38$1.f)));
     if ((!evidence$38$1.h)) {
-      var res = (evidence$38$1.f ? evidence$38$1 : ((count$macro$5 < 1) ? evidence$38$1.fO(startIndex$macro$4, elem$1) : evidence$38$1.e6($m_sci_Seq$().lp(acc$macro$3), startIndex$macro$4, elem$1)));
+      var res = (evidence$38$1.f ? evidence$38$1 : ((count$macro$5 < 1) ? evidence$38$1.fP(startIndex$macro$4, elem$1) : evidence$38$1.e6($m_sci_Seq$().lp(acc$macro$3), startIndex$macro$4, elem$1)));
       if (evidence$38$1.F) {
         var $x_3 = startIndex$macro$4;
         var $x_2 = new $c_sjsr_AnonFunction0_$$Lambda$2bf0f8dc580d6edeb2d6a336c52a1bab3049702d(((parsedMsg$macro$9) => (() => ($m_s_meta_internal_fastparse_internal_Util$().aM(parsedMsg$macro$9.aG) + ".rep(1)")))(parsedMsg$macro$9));
@@ -16051,7 +16051,7 @@ function $p_s_meta_internal_parsers_ScaladocParser$__docParser$1__s_meta_interna
             var parse0 = evidence$38$1;
             break;
           } else {
-            var res$3 = (sepCut ? evidence$38$1.fO(beforeSepIndex, endCut) : $p_s_meta_internal_fastparse_internal_RepImpls$__end$3__I__I__I__Z__I__s_meta_internal_fastparse_ParsingRun__s_meta_internal_fastparse_Implicits$Repeater__O__s_meta_internal_fastparse_ParsingRun(this$4, beforeSepIndex, beforeSepIndex, nextCount, endCut, 0, evidence$38$1, repeater, acc));
+            var res$3 = (sepCut ? evidence$38$1.fP(beforeSepIndex, endCut) : $p_s_meta_internal_fastparse_internal_RepImpls$__end$3__I__I__I__Z__I__s_meta_internal_fastparse_ParsingRun__s_meta_internal_fastparse_Implicits$Repeater__O__s_meta_internal_fastparse_ParsingRun(this$4, beforeSepIndex, beforeSepIndex, nextCount, endCut, 0, evidence$38$1, repeater, acc));
             if (verboseFailures) {
               var startIndex$3 = startIndex$1;
               var $x_3 = new $c_sjsr_AnonFunction0_$$Lambda$2bf0f8dc580d6edeb2d6a336c52a1bab3049702d(((parsedMsg) => (() => ($m_s_meta_internal_fastparse_internal_Util$().aM(parsedMsg.aG) + ".rep(0)")))(parsedMsg));
@@ -16120,10 +16120,10 @@ function $m_s_meta_internal_parsers_ScaladocParser$() {
   return $n_s_meta_internal_parsers_ScaladocParser$;
 }
 function $p_s_meta_internal_parsers_ScalametaParser__AllowedName__s_meta_internal_parsers_ScalametaParser$AllowedName$($thiz) {
-  if (($thiz.DB === null)) {
+  if (($thiz.DC === null)) {
     $p_s_meta_internal_parsers_ScalametaParser__AllowedName$lzycompute$1__V($thiz);
   }
-  return $thiz.DB;
+  return $thiz.DC;
 }
 function $p_s_meta_internal_parsers_ScalametaParser__parseSourceImpl__s_meta_Source($thiz) {
   return ($thiz.ar.d7() ? $thiz.a5f() : $thiz.a5f());
@@ -16480,12 +16480,12 @@ function $p_s_meta_internal_parsers_ScalametaParser__simpleExprRest__s_meta_Term
     if (canApply) {
       if ($thiz.ar.bm) {
         if (new $c_s_meta_classifiers_Api$XtensionClassifiable($m_s_meta_classifiers_package$(), $thiz.b.k.o, null).v($m_s_meta_tokens_Token$LF$sharedClassifier$())) {
-          var prev = $thiz.b.AP();
+          var prev = $thiz.b.AQ();
           if ((prev >= 0)) {
             var forked = $thiz.b.bz();
             $thiz.b.A();
             var x0 = $thiz.b.k.o;
-            if ((!((new $c_s_meta_classifiers_Api$XtensionClassifiable($m_s_meta_classifiers_package$(), x0, null).v($m_s_meta_tokens_Token$LeftBrace$sharedClassifier$()) || new $c_s_meta_classifiers_Api$XtensionClassifiable($m_s_meta_classifiers_package$(), x0, null).v($m_s_meta_tokens_Token$LeftParen$sharedClassifier$())) && ($thiz.b.AP() > prev)))) {
+            if ((!((new $c_s_meta_classifiers_Api$XtensionClassifiable($m_s_meta_classifiers_package$(), x0, null).v($m_s_meta_tokens_Token$LeftBrace$sharedClassifier$()) || new $c_s_meta_classifiers_Api$XtensionClassifiable($m_s_meta_classifiers_package$(), x0, null).v($m_s_meta_tokens_Token$LeftParen$sharedClassifier$())) && ($thiz.b.AQ() > prev)))) {
               $thiz.b = forked;
             }
           }
@@ -16541,14 +16541,14 @@ function $p_s_meta_internal_parsers_ScalametaParser__simpleExprRest__s_meta_Term
         var $x_2;
         if ((x1$3 !== null)) {
           var args = x1$3.av();
-          if (x1$3.Hw()) {
+          if (x1$3.Hx()) {
             var $x_2 = $m_s_meta_Term$ApplyUsing$().a8w(t, args);
             break matchEnd7;
           }
         }
         if ((x1$3 !== null)) {
           var args$2 = x1$3.av();
-          if ((!x1$3.Hw())) {
+          if ((!x1$3.Hx())) {
             var $x_2 = $m_s_meta_Term$Apply$().OF(t, args$2);
             break matchEnd7;
           }
@@ -16605,7 +16605,7 @@ function $p_s_meta_internal_parsers_ScalametaParser__argumentExprsOrPrefixExpr__
     return $thiz.a4D(false);
   } else {
     var lpPos = $thiz.J().ay();
-    var args = $thiz.Bi($thiz.sc(location));
+    var args = $thiz.Bj($thiz.sc(location));
     var x1 = $thiz.b.k.o;
     if (((x1 instanceof $c_s_meta_tokens_Token$Dot) || ((x1 instanceof $c_s_meta_tokens_Token$LeftBracket) || ((x1 instanceof $c_s_meta_tokens_Token$LeftParen) || ((x1 instanceof $c_s_meta_tokens_Token$LeftBrace) || ((x1 instanceof $c_s_meta_tokens_Token$Underscore) || false)))))) {
       var this$8 = $p_s_meta_internal_parsers_ScalametaParser__findRep$1__sci_List__s_Option($thiz, args);
@@ -16775,7 +16775,7 @@ function $p_s_meta_internal_parsers_ScalametaParser__privateModifier__s_meta_Mod
       var start$3 = $thiz.J();
       var end$2 = $thiz.J();
       var name = $thiz.R(start$3.ay(), ($thiz.b.A(), $m_s_meta_Name$Anonymous$().fI()), end$2.a0());
-      var x0$1 = new $c_s_meta_internal_trees_InternalTreeXtensions$XtensionOriginTree($m_s_meta_Tree$(), $m_s_meta_Term$This$().Au(name)).bE($f_s_meta_internal_trees_InternalTree__origin__s_meta_internal_trees_Origin(name));
+      var x0$1 = new $c_s_meta_internal_trees_InternalTreeXtensions$XtensionOriginTree($m_s_meta_Tree$(), $m_s_meta_Term$This$().Av(name)).bE($f_s_meta_internal_trees_InternalTree__origin__s_meta_internal_trees_Origin(name));
     } else {
       var tree$1 = $thiz.gh();
       var evidence$31 = new $c_s_meta_internal_parsers_ScalametaParser$$anon$78($thiz);
@@ -16808,7 +16808,7 @@ function $p_s_meta_internal_parsers_ScalametaParser__protectedModifier__s_meta_M
       var start$3 = $thiz.J();
       var end$2 = $thiz.J();
       var name = $thiz.R(start$3.ay(), ($thiz.b.A(), $m_s_meta_Name$Anonymous$().fI()), end$2.a0());
-      var x0$1 = new $c_s_meta_internal_trees_InternalTreeXtensions$XtensionOriginTree($m_s_meta_Tree$(), $m_s_meta_Term$This$().Au(name)).bE($f_s_meta_internal_trees_InternalTree__origin__s_meta_internal_trees_Origin(name));
+      var x0$1 = new $c_s_meta_internal_trees_InternalTreeXtensions$XtensionOriginTree($m_s_meta_Tree$(), $m_s_meta_Term$This$().Av(name)).bE($f_s_meta_internal_trees_InternalTree__origin__s_meta_internal_trees_Origin(name));
     } else {
       var tree$1 = $thiz.gh();
       var evidence$31 = new $c_s_meta_internal_parsers_ScalametaParser$$anon$78($thiz);
@@ -16908,7 +16908,7 @@ function $p_s_meta_internal_parsers_ScalametaParser__modifier__Z__s_meta_Mod($th
   } else if ((x1 instanceof $c_s_meta_tokens_Token$KwImplicit)) {
     try {
       var pos$3 = $thiz.b.k.bU;
-      var $x_5 = $thiz.R(pos$3, $m_s_meta_Mod$Implicit$().Ay(), pos$3);
+      var $x_5 = $thiz.R(pos$3, $m_s_meta_Mod$Implicit$().Az(), pos$3);
     } finally {
       $thiz.b.A();
     }
@@ -16952,7 +16952,7 @@ function $p_s_meta_internal_parsers_ScalametaParser__modifier__Z__s_meta_Mod($th
     } else {
       if ((x1$2$1 !== null)) {
         var this$33 = $thiz.aU.aY().dm.O7();
-        var $x_10 = (this$33.Ez.fr.bO && (this$33.EA === x1$2$1));
+        var $x_10 = (this$33.EA.fr.bO && (this$33.EB === x1$2$1));
       } else {
         var $x_10 = false;
       }
@@ -16966,7 +16966,7 @@ function $p_s_meta_internal_parsers_ScalametaParser__modifier__Z__s_meta_Mod($th
         var mod = $x_11;
       } else {
         if ((x1$2$1 !== null)) {
-          var this$35 = $thiz.aU.aY().dm.Hs();
+          var this$35 = $thiz.aU.aY().dm.Ht();
           if ((this$35.ys.fr.bQ && (this$35.yt === x1$2$1))) {
             var $x_12 = (!isLocal);
           } else {
@@ -16986,7 +16986,7 @@ function $p_s_meta_internal_parsers_ScalametaParser__modifier__Z__s_meta_Mod($th
         } else {
           if ((x1$2$1 !== null)) {
             var this$37 = $thiz.aU.aY().dm.O8();
-            var $x_14 = (this$37.EB.fr.bZ && (this$37.EC === x1$2$1));
+            var $x_14 = (this$37.EC.fr.bZ && (this$37.ED === x1$2$1));
           } else {
             var $x_14 = false;
           }
@@ -17001,7 +17001,7 @@ function $p_s_meta_internal_parsers_ScalametaParser__modifier__Z__s_meta_Mod($th
           } else {
             if ((x1$2$1 !== null)) {
               var this$39 = $thiz.aU.aY().dm.O9();
-              var $x_16 = (this$39.ED.fr.bB && (this$39.EE === x1$2$1));
+              var $x_16 = (this$39.EE.fr.bB && (this$39.EF === x1$2$1));
             } else {
               var $x_16 = false;
             }
@@ -17131,7 +17131,7 @@ function $p_s_meta_internal_parsers_ScalametaParser__givenDecl__sci_List__s_meta
     var start$4 = new $c_s_meta_internal_parsers_TreePos(decltype);
     var start$5 = start$4.dA;
     var end$1 = $thiz.J();
-    var $x_1 = $x_2.a7V(mods, sigName, sigTparams, sigUparamss, $thiz.R(start$5, $m_s_meta_Template$().HG($m_sci_Nil$(), inits, slf, stats), end$1.a0()));
+    var $x_1 = $x_2.a7V(mods, sigName, sigTparams, sigUparamss, $thiz.R(start$5, $m_s_meta_Template$().HH($m_sci_Nil$(), inits, slf, stats), end$1.a0()));
   } else {
     if ((!$is_s_meta_Term$Name(sigName))) {
       $f_s_meta_internal_parsers_Reporter__syntaxError__T__s_meta_inputs_Position__E($thiz.a2(), "abstract givens cannot be annonymous", $f_s_meta_internal_trees_InternalTree__pos__s_meta_inputs_Position(sigName));
@@ -17185,88 +17185,88 @@ function $p_s_meta_internal_parsers_ScalametaParser__selfOpt__s_Option($thiz) {
   return new $c_s_Some($thiz.R(start$3, $m_s_meta_Self$().a1P(name, decltpe), end$1.a0()));
 }
 function $p_s_meta_internal_parsers_ScalametaParser__AutoPos$lzycompute$1__V($thiz) {
-  if (($thiz.DC === null)) {
-    $thiz.DC = new $c_s_meta_internal_parsers_ScalametaParser$AutoPos$($thiz);
+  if (($thiz.DD === null)) {
+    $thiz.DD = new $c_s_meta_internal_parsers_ScalametaParser$AutoPos$($thiz);
   }
 }
 function $p_s_meta_internal_parsers_ScalametaParser__StartPosPrev$lzycompute$1__V($thiz) {
-  if (($thiz.DL === null)) {
-    $thiz.DL = new $c_s_meta_internal_parsers_ScalametaParser$StartPosPrev$($thiz);
+  if (($thiz.DM === null)) {
+    $thiz.DM = new $c_s_meta_internal_parsers_ScalametaParser$StartPosPrev$($thiz);
   }
 }
 function $p_s_meta_internal_parsers_ScalametaParser__EndPosPreOutdent$lzycompute$1__V($thiz) {
-  if (($thiz.DD === null)) {
-    $thiz.DD = new $c_s_meta_internal_parsers_ScalametaParser$EndPosPreOutdent$($thiz);
+  if (($thiz.DE === null)) {
+    $thiz.DE = new $c_s_meta_internal_parsers_ScalametaParser$EndPosPreOutdent$($thiz);
   }
 }
 function $p_s_meta_internal_parsers_ScalametaParser__MacroSplicedIdent$lzycompute$1__V($thiz) {
-  if (($thiz.DF === null)) {
-    $thiz.DF = new $c_s_meta_internal_parsers_ScalametaParser$MacroSplicedIdent$($thiz);
+  if (($thiz.DG === null)) {
+    $thiz.DG = new $c_s_meta_internal_parsers_ScalametaParser$MacroSplicedIdent$($thiz);
   }
 }
 function $p_s_meta_internal_parsers_ScalametaParser__MacroQuotedIdent$lzycompute$1__V($thiz) {
-  if (($thiz.DE === null)) {
-    $thiz.DE = new $c_s_meta_internal_parsers_ScalametaParser$MacroQuotedIdent$($thiz);
+  if (($thiz.DF === null)) {
+    $thiz.DF = new $c_s_meta_internal_parsers_ScalametaParser$MacroQuotedIdent$($thiz);
   }
 }
 function $p_s_meta_internal_parsers_ScalametaParser__AllowedName$lzycompute$1__V($thiz) {
-  if (($thiz.DB === null)) {
-    $thiz.DB = new $c_s_meta_internal_parsers_ScalametaParser$AllowedName$($thiz);
+  if (($thiz.DC === null)) {
+    $thiz.DC = new $c_s_meta_internal_parsers_ScalametaParser$AllowedName$($thiz);
   }
 }
 function $p_s_meta_internal_parsers_ScalametaParser__termInfixContext$lzycompute$1__V($thiz) {
-  if (($thiz.DR === null)) {
-    $thiz.DR = new $c_s_meta_internal_parsers_ScalametaParser$termInfixContext$($thiz);
+  if (($thiz.DS === null)) {
+    $thiz.DS = new $c_s_meta_internal_parsers_ScalametaParser$termInfixContext$($thiz);
   }
 }
 function $p_s_meta_internal_parsers_ScalametaParser__patInfixContext$lzycompute$1__V($thiz) {
-  if (($thiz.DP === null)) {
-    $thiz.DP = new $c_s_meta_internal_parsers_ScalametaParser$patInfixContext$($thiz);
+  if (($thiz.DQ === null)) {
+    $thiz.DQ = new $c_s_meta_internal_parsers_ScalametaParser$patInfixContext$($thiz);
   }
 }
 function $p_s_meta_internal_parsers_ScalametaParser__TypeInfixContext$lzycompute$1__V($thiz) {
-  if (($thiz.DM === null)) {
-    $thiz.DM = new $c_s_meta_internal_parsers_ScalametaParser$TypeInfixContext$($thiz);
+  if (($thiz.DN === null)) {
+    $thiz.DN = new $c_s_meta_internal_parsers_ScalametaParser$TypeInfixContext$($thiz);
   }
 }
 function $p_s_meta_internal_parsers_ScalametaParser__outPattern$lzycompute$1__V($thiz) {
-  if (($thiz.DO === null)) {
-    $thiz.DO = new $c_s_meta_internal_parsers_ScalametaParser$outPattern$($thiz);
+  if (($thiz.DP === null)) {
+    $thiz.DP = new $c_s_meta_internal_parsers_ScalametaParser$outPattern$($thiz);
   }
 }
 function $p_s_meta_internal_parsers_ScalametaParser__seqOK$lzycompute$1__V($thiz) {
-  if (($thiz.DQ === null)) {
-    $thiz.DQ = new $c_s_meta_internal_parsers_ScalametaParser$seqOK$($thiz);
+  if (($thiz.DR === null)) {
+    $thiz.DR = new $c_s_meta_internal_parsers_ScalametaParser$seqOK$($thiz);
   }
 }
 function $p_s_meta_internal_parsers_ScalametaParser__noSeq$lzycompute$1__V($thiz) {
-  if (($thiz.DN === null)) {
-    $thiz.DN = new $c_s_meta_internal_parsers_ScalametaParser$noSeq$($thiz);
+  if (($thiz.DO === null)) {
+    $thiz.DO = new $c_s_meta_internal_parsers_ScalametaParser$noSeq$($thiz);
   }
 }
 function $p_s_meta_internal_parsers_ScalametaParser__OwnedByTrait$lzycompute$1__V($thiz) {
-  if (($thiz.DK === null)) {
-    $thiz.DK = new $c_s_meta_internal_parsers_ScalametaParser$OwnedByTrait$($thiz);
+  if (($thiz.DL === null)) {
+    $thiz.DL = new $c_s_meta_internal_parsers_ScalametaParser$OwnedByTrait$($thiz);
   }
 }
 function $p_s_meta_internal_parsers_ScalametaParser__OwnedByCaseClass$lzycompute$1__V($thiz) {
-  if (($thiz.DG === null)) {
-    $thiz.DG = new $c_s_meta_internal_parsers_ScalametaParser$OwnedByCaseClass$($thiz);
+  if (($thiz.DH === null)) {
+    $thiz.DH = new $c_s_meta_internal_parsers_ScalametaParser$OwnedByCaseClass$($thiz);
   }
 }
 function $p_s_meta_internal_parsers_ScalametaParser__OwnedByClass$lzycompute$1__V($thiz) {
-  if (($thiz.DH === null)) {
-    $thiz.DH = new $c_s_meta_internal_parsers_ScalametaParser$OwnedByClass$($thiz);
+  if (($thiz.DI === null)) {
+    $thiz.DI = new $c_s_meta_internal_parsers_ScalametaParser$OwnedByClass$($thiz);
   }
 }
 function $p_s_meta_internal_parsers_ScalametaParser__OwnedByEnum$lzycompute$1__V($thiz) {
-  if (($thiz.DI === null)) {
-    $thiz.DI = new $c_s_meta_internal_parsers_ScalametaParser$OwnedByEnum$($thiz);
+  if (($thiz.DJ === null)) {
+    $thiz.DJ = new $c_s_meta_internal_parsers_ScalametaParser$OwnedByEnum$($thiz);
   }
 }
 function $p_s_meta_internal_parsers_ScalametaParser__OwnedByObject$lzycompute$1__V($thiz) {
-  if (($thiz.DJ === null)) {
-    $thiz.DJ = new $c_s_meta_internal_parsers_ScalametaParser$OwnedByObject$($thiz);
+  if (($thiz.DK === null)) {
+    $thiz.DK = new $c_s_meta_internal_parsers_ScalametaParser$OwnedByObject$($thiz);
   }
 }
 function $p_s_meta_internal_parsers_ScalametaParser__isNextEOL$1__s_meta_tokens_Token__Z($thiz, t) {
@@ -17396,8 +17396,8 @@ function $p_s_meta_internal_parsers_ScalametaParser__getThis$1__s_meta_Name__Z__
   var start = new $c_s_meta_internal_parsers_TreePos(name);
   var start$1 = start.dA;
   var end = $thiz.J();
-  var thisp = $thiz.R(start$1, $m_s_meta_Term$This$().Au(name), end.a0());
-  return (thisOK$1 ? ($p_s_meta_internal_parsers_ScalametaParser__stop$1__Z($thiz) ? thisp : $thiz.Bj(thisp)) : ($thiz.a6(new $c_s_meta_internal_parsers_ScalametaParser$$anon$32($thiz)), $thiz.Bj(thisp)));
+  var thisp = $thiz.R(start$1, $m_s_meta_Term$This$().Av(name), end.a0());
+  return (thisOK$1 ? ($p_s_meta_internal_parsers_ScalametaParser__stop$1__Z($thiz) ? thisp : $thiz.Bk(thisp)) : ($thiz.a6(new $c_s_meta_internal_parsers_ScalametaParser$$anon$32($thiz)), $thiz.Bk(thisp)));
 }
 function $p_s_meta_internal_parsers_ScalametaParser__getSuper$1__s_meta_Name__Z__s_meta_Term$Ref($thiz, name, startsAtBofIfUnquote$1) {
   var start = new $c_s_meta_internal_parsers_TreePos(name);
@@ -17411,8 +17411,8 @@ function $p_s_meta_internal_parsers_ScalametaParser__getSuper$1__s_meta_Name__Z_
     var start$2 = new $c_s_meta_internal_parsers_TreePos(name);
     var start$3 = start$2.dA;
     var end$1 = $thiz.J();
-    var ref = $thiz.R(start$3, $m_s_meta_Term$Select$().Av(superp, $thiz.gh()), end$1.a0());
-    return ($p_s_meta_internal_parsers_ScalametaParser__stop$1__Z($thiz) ? ref : $thiz.Bj(ref));
+    var ref = $thiz.R(start$3, $m_s_meta_Term$Select$().Aw(superp, $thiz.gh()), end$1.a0());
+    return ($p_s_meta_internal_parsers_ScalametaParser__stop$1__Z($thiz) ? ref : $thiz.Bk(ref));
   }
 }
 function $p_s_meta_internal_parsers_ScalametaParser__getAnonQual$1__s_meta_Name($thiz) {
@@ -17492,7 +17492,7 @@ function $p_s_meta_internal_parsers_ScalametaParser__loop$6__s_meta_Term__Z__s_m
         }
         var start = new $c_s_meta_internal_parsers_TreePos(finQual);
         var end = new $c_s_meta_internal_parsers_TreePos(op);
-        return $thiz.R(start.dA, $m_s_meta_Term$Select$().Av(finQual, op), end.p6);
+        return $thiz.R(start.dA, $m_s_meta_Term$Select$().Aw(finQual, op), end.p6);
       }
     }
   }
@@ -17538,10 +17538,10 @@ function $p_s_meta_internal_parsers_ScalametaParser__checkRep$1__sci_List__V($th
   }
 }
 function $p_s_meta_internal_parsers_ScalametaParser__blockWithStats$1__Z__s_meta_Term$Block($thiz, allowRepeated$5) {
-  return $m_s_meta_Term$Block$().nE($thiz.AH(allowRepeated$5));
+  return $m_s_meta_Term$Block$().nE($thiz.AI(allowRepeated$5));
 }
 function $p_s_meta_internal_parsers_ScalametaParser__parseStatSeq$1__I__s_meta_Term($thiz, start$1) {
-  var x1 = $thiz.AH(false);
+  var x1 = $thiz.AI(false);
   if ((x1 !== null)) {
     if ((x1.cW(1) === 0)) {
       var q = $f_sc_LinearSeqOps__apply__I__O(x1, 0);
@@ -17702,7 +17702,7 @@ function $p_s_meta_internal_parsers_ScalametaParser__appendMod$1__s_meta_Mod__sc
       if (new $c_s_meta_classifiers_Api$XtensionClassifiable($m_s_meta_classifiers_package$(), mod, null).v($m_s_meta_Mod$Protected$sharedClassifier$())) {
         var evidence$6 = new $c_s_reflect_ClassTag$GenericClassTag($d_s_meta_Mod$Private.l());
         var classifier = $m_s_meta_Mod$Private$sharedClassifier$();
-        var this$11 = $m_s_meta_internal_trees_package$XtensionTreesMods$().fK(mods$2, evidence$6, classifier);
+        var this$11 = $m_s_meta_internal_trees_package$XtensionTreesMods$().fL(mods$2, evidence$6, classifier);
         if ((!this$11.g())) {
           var x0$2 = this$11.B();
           var errorMsg = $m_s_meta_internal_parsers_Messages$().jB(x0$2, mod);
@@ -17717,7 +17717,7 @@ function $p_s_meta_internal_parsers_ScalametaParser__appendMod$1__s_meta_Mod__sc
       } else if (new $c_s_meta_classifiers_Api$XtensionClassifiable($m_s_meta_classifiers_package$(), mod, null).v($m_s_meta_Mod$Private$sharedClassifier$())) {
         var evidence$6$1 = new $c_s_reflect_ClassTag$GenericClassTag($d_s_meta_Mod$Protected.l());
         var classifier$1 = $m_s_meta_Mod$Protected$sharedClassifier$();
-        var this$19 = $m_s_meta_internal_trees_package$XtensionTreesMods$().fK(mods$2, evidence$6$1, classifier$1);
+        var this$19 = $m_s_meta_internal_trees_package$XtensionTreesMods$().fL(mods$2, evidence$6$1, classifier$1);
         if ((!this$19.g())) {
           var x0$3 = this$19.B();
           var errorMsg$1 = $m_s_meta_internal_parsers_Messages$().jB(x0$3, mod);
@@ -18013,7 +18013,7 @@ function $p_s_meta_internal_parsers_ScalametaParser__warnProcedureDeprecation$1_
 function $p_s_meta_internal_parsers_ScalametaParser__aliasType$1__sci_List__s_meta_Type$Name__sci_List__s_meta_Defn$Type($thiz, mods$7, name$13, tparams$1) {
   var start = $thiz.J();
   var end = $thiz.J();
-  var emptyBounds = $thiz.R(start.ay(), $m_s_meta_Type$Bounds$().HE($m_s_None$(), $m_s_None$()), end.a0());
+  var emptyBounds = $thiz.R(start.ay(), $m_s_meta_Type$Bounds$().HF($m_s_None$(), $m_s_None$()), end.a0());
   return $m_s_meta_Defn$Type$().OB(mods$7, name$13, tparams$1, $thiz.QE(), emptyBounds);
 }
 function $p_s_meta_internal_parsers_ScalametaParser__abstractType$1__sci_List__s_meta_Type$Name__sci_List__s_meta_Stat$WithMods($thiz, mods$7, name$13, tparams$1) {
@@ -18040,7 +18040,7 @@ function $p_s_meta_internal_parsers_ScalametaParser__tpe$1__s_meta_Type$Singleto
   var $x_1 = $m_s_meta_Term$This$();
   var start$1 = $thiz.J();
   var end$1 = $thiz.J();
-  var t = $thiz.R($x_2, $x_1.Au($thiz.R(start$1.ay(), ($thiz.a6(new $c_s_meta_internal_parsers_ScalametaParser$$anon$132($thiz)), $m_s_meta_Name$Anonymous$().fI()), end$1.a0())), end.a0());
+  var t = $thiz.R($x_2, $x_1.Av($thiz.R(start$1.ay(), ($thiz.a6(new $c_s_meta_internal_parsers_ScalametaParser$$anon$132($thiz)), $m_s_meta_Name$Anonymous$().fI()), end$1.a0())), end.a0());
   return new $c_s_meta_internal_trees_InternalTreeXtensions$XtensionOriginTree($m_s_meta_Tree$(), $m_s_meta_Type$Singleton$().a1Z(t)).bE($f_s_meta_internal_trees_InternalTree__origin__s_meta_internal_trees_Origin(t));
 }
 function $p_s_meta_internal_parsers_ScalametaParser__isPendingArglist$1__Z__Z($thiz, allowBraces$1) {
@@ -18049,13 +18049,13 @@ function $p_s_meta_internal_parsers_ScalametaParser__isPendingArglist$1__Z__Z($t
 function $p_s_meta_internal_parsers_ScalametaParser__newlineOpt$1__Z__O($thiz, allowBraces$1) {
   if ($thiz.ar.bm) {
     if (new $c_s_meta_classifiers_Api$XtensionClassifiable($m_s_meta_classifiers_package$(), $thiz.b.k.o, null).v($m_s_meta_tokens_Token$LF$sharedClassifier$())) {
-      var prev = $thiz.b.AP();
+      var prev = $thiz.b.AQ();
       if ((prev >= 0)) {
         var forked = $thiz.b.bz();
         $thiz.b.A();
         var x0 = $thiz.b.k.o;
         if ((new $c_s_meta_classifiers_Api$XtensionClassifiable($m_s_meta_classifiers_package$(), x0, null).v($m_s_meta_tokens_Token$LeftBrace$sharedClassifier$()) || new $c_s_meta_classifiers_Api$XtensionClassifiable($m_s_meta_classifiers_package$(), x0, null).v($m_s_meta_tokens_Token$LeftParen$sharedClassifier$()))) {
-          var ok = ($thiz.b.AP() > prev);
+          var ok = ($thiz.b.AQ() > prev);
         } else {
           var ok = false;
         }
@@ -18168,7 +18168,7 @@ function $p_s_meta_internal_parsers_ScalametaParser__bracelessPackageStats$1__F1
             $thiz.b.A();
           }
           $thiz.a6(new $c_s_meta_internal_parsers_ScalametaParser$$anon$8($thiz));
-          buf$5.b8($thiz.R(startPos, $x_2.Aw(qid, body), end.a0()));
+          buf$5.b8($thiz.R(startPos, $x_2.Ax(qid, body), end.a0()));
           $thiz.pf();
         } else if ($thiz.If(x1$2)) {
           $thiz.b.A();
@@ -18189,25 +18189,25 @@ function $p_s_meta_internal_parsers_ScalametaParser__bracelessPackageStats$1__F1
             $thiz.b.h8();
             $thiz.a6(new $c_s_meta_internal_parsers_ScalametaParser$$anon$10($thiz));
           }
-          buf$5.b8($thiz.R(startPos, $x_3.Aw(qid, body$2), end$1.a0()));
+          buf$5.b8($thiz.R(startPos, $x_3.Ax(qid, body$2), end$1.a0()));
           $thiz.pf();
         } else {
           f = new $c_sjsr_AnonFunction1_$$Lambda$412915ce24663401f4bc24349a746e1dbd693dc1(((f$1, startPos, qid) => ((x$2$1) => {
             var $x_4 = $m_sci_Nil$();
             var end$2 = $thiz.J();
-            return f$1.M($x_4.d($ct_sjsr_WrappedVarArgs__sjs_js_Array__(new $c_sjsr_WrappedVarArgs(), [$thiz.R(startPos, $m_s_meta_Pkg$().Aw(qid, x$2$1), end$2.a0())])));
+            return f$1.M($x_4.d($ct_sjsr_WrappedVarArgs__sjs_js_Array__(new $c_sjsr_WrappedVarArgs(), [$thiz.R(startPos, $m_s_meta_Pkg$().Ax(qid, x$2$1), end$2.a0())])));
           }))(f, startPos, qid));
         }
       } else if ((x1 instanceof $c_s_meta_tokens_Token$LeftBrace)) {
         $thiz.b.A();
-        $thiz.Bn(buf$5, statpf$3, "illegal start of definition", new $c_s_meta_internal_parsers_ScalametaParser$$anon$157($thiz));
+        $thiz.Bo(buf$5, statpf$3, "illegal start of definition", new $c_s_meta_internal_parsers_ScalametaParser$$anon$157($thiz));
         if (new $c_s_meta_classifiers_Api$XtensionClassifiable($m_s_meta_classifiers_package$(), $thiz.b.k.o, null).v($m_s_meta_tokens_Token$LF$sharedClassifier$())) {
           $thiz.b.A();
         }
         $thiz.a6(new $c_s_meta_internal_parsers_ScalametaParser$$anon$8($thiz));
         return f.M(buf$5.bl());
       } else {
-        $thiz.Bn(buf$5, statpf$3, "illegal start of definition", new $c_s_meta_internal_parsers_ScalametaParser$$anon$158($thiz));
+        $thiz.Bo(buf$5, statpf$3, "illegal start of definition", new $c_s_meta_internal_parsers_ScalametaParser$$anon$158($thiz));
         return f.M(buf$5.bl());
       }
     }
@@ -18215,37 +18215,37 @@ function $p_s_meta_internal_parsers_ScalametaParser__bracelessPackageStats$1__F1
 }
 /** @constructor */
 function $c_s_meta_internal_parsers_ScalametaParser(input, dialect) {
-  this.DC = null;
-  this.DL = null;
   this.DD = null;
-  this.Ln = null;
-  this.DF = null;
-  this.DE = null;
-  this.DB = null;
-  this.DR = null;
-  this.DP = null;
   this.DM = null;
-  this.DO = null;
+  this.DE = null;
+  this.Ln = null;
+  this.DG = null;
+  this.DF = null;
+  this.DC = null;
+  this.DS = null;
   this.DQ = null;
   this.DN = null;
-  this.DK = null;
-  this.DG = null;
+  this.DP = null;
+  this.DR = null;
+  this.DO = null;
+  this.DL = null;
   this.DH = null;
   this.DI = null;
   this.DJ = null;
+  this.DK = null;
   this.Lm = null;
   this.ar = null;
   this.aU = null;
   this.b = null;
   this.yl = null;
-  this.DS = null;
+  this.DT = null;
   this.Ll = false;
   this.Lm = input;
   this.ar = dialect;
   this.aU = $m_s_meta_internal_parsers_ScannerTokens$().a8S(input, dialect);
   this.b = $m_s_meta_internal_parsers_LazyTokenIterator$().a8T(this.aU, dialect);
   this.yl = new $c_s_meta_internal_parsers_ScalametaParser$$anonfun$3(this);
-  this.DS = new $c_s_meta_internal_parsers_ScalametaParser$$anonfun$4(this);
+  this.DT = new $c_s_meta_internal_parsers_ScalametaParser$$anonfun$4(this);
 }
 $p = $c_s_meta_internal_parsers_ScalametaParser.prototype = new $h_O();
 $p.constructor = $c_s_meta_internal_parsers_ScalametaParser;
@@ -18254,100 +18254,100 @@ function $h_s_meta_internal_parsers_ScalametaParser() {
 }
 $h_s_meta_internal_parsers_ScalametaParser.prototype = $p;
 $p.J = (function() {
-  if ((this.DC === null)) {
-    $p_s_meta_internal_parsers_ScalametaParser__AutoPos$lzycompute$1__V(this);
-  }
-  return this.DC;
-});
-$p.Ak = (function() {
-  if ((this.DL === null)) {
-    $p_s_meta_internal_parsers_ScalametaParser__StartPosPrev$lzycompute$1__V(this);
-  }
-  return this.DL;
-});
-$p.a6Q = (function() {
   if ((this.DD === null)) {
-    $p_s_meta_internal_parsers_ScalametaParser__EndPosPreOutdent$lzycompute$1__V(this);
+    $p_s_meta_internal_parsers_ScalametaParser__AutoPos$lzycompute$1__V(this);
   }
   return this.DD;
 });
-$p.a4U = (function() {
-  if ((this.DF === null)) {
-    $p_s_meta_internal_parsers_ScalametaParser__MacroSplicedIdent$lzycompute$1__V(this);
-  }
-  return this.DF;
-});
-$p.Qd = (function() {
-  if ((this.DE === null)) {
-    $p_s_meta_internal_parsers_ScalametaParser__MacroQuotedIdent$lzycompute$1__V(this);
-  }
-  return this.DE;
-});
-$p.ae9 = (function() {
-  if ((this.DR === null)) {
-    $p_s_meta_internal_parsers_ScalametaParser__termInfixContext$lzycompute$1__V(this);
-  }
-  return this.DR;
-});
-$p.a4z = (function() {
-  if ((this.DP === null)) {
-    $p_s_meta_internal_parsers_ScalametaParser__patInfixContext$lzycompute$1__V(this);
-  }
-  return this.DP;
-});
-$p.adp = (function() {
+$p.Ak = (function() {
   if ((this.DM === null)) {
-    $p_s_meta_internal_parsers_ScalametaParser__TypeInfixContext$lzycompute$1__V(this);
+    $p_s_meta_internal_parsers_ScalametaParser__StartPosPrev$lzycompute$1__V(this);
   }
   return this.DM;
 });
-$p.gu = (function() {
-  if ((this.DO === null)) {
-    $p_s_meta_internal_parsers_ScalametaParser__outPattern$lzycompute$1__V(this);
+$p.a6Q = (function() {
+  if ((this.DE === null)) {
+    $p_s_meta_internal_parsers_ScalametaParser__EndPosPreOutdent$lzycompute$1__V(this);
   }
-  return this.DO;
+  return this.DE;
 });
-$p.a4Z = (function() {
-  if ((this.DQ === null)) {
-    $p_s_meta_internal_parsers_ScalametaParser__seqOK$lzycompute$1__V(this);
-  }
-  return this.DQ;
-});
-$p.mw = (function() {
-  if ((this.DN === null)) {
-    $p_s_meta_internal_parsers_ScalametaParser__noSeq$lzycompute$1__V(this);
-  }
-  return this.DN;
-});
-$p.Oc = (function() {
-  if ((this.DK === null)) {
-    $p_s_meta_internal_parsers_ScalametaParser__OwnedByTrait$lzycompute$1__V(this);
-  }
-  return this.DK;
-});
-$p.Oa = (function() {
+$p.a4U = (function() {
   if ((this.DG === null)) {
-    $p_s_meta_internal_parsers_ScalametaParser__OwnedByCaseClass$lzycompute$1__V(this);
+    $p_s_meta_internal_parsers_ScalametaParser__MacroSplicedIdent$lzycompute$1__V(this);
   }
   return this.DG;
 });
-$p.Ob = (function() {
+$p.Qd = (function() {
+  if ((this.DF === null)) {
+    $p_s_meta_internal_parsers_ScalametaParser__MacroQuotedIdent$lzycompute$1__V(this);
+  }
+  return this.DF;
+});
+$p.ae9 = (function() {
+  if ((this.DS === null)) {
+    $p_s_meta_internal_parsers_ScalametaParser__termInfixContext$lzycompute$1__V(this);
+  }
+  return this.DS;
+});
+$p.a4z = (function() {
+  if ((this.DQ === null)) {
+    $p_s_meta_internal_parsers_ScalametaParser__patInfixContext$lzycompute$1__V(this);
+  }
+  return this.DQ;
+});
+$p.adp = (function() {
+  if ((this.DN === null)) {
+    $p_s_meta_internal_parsers_ScalametaParser__TypeInfixContext$lzycompute$1__V(this);
+  }
+  return this.DN;
+});
+$p.gu = (function() {
+  if ((this.DP === null)) {
+    $p_s_meta_internal_parsers_ScalametaParser__outPattern$lzycompute$1__V(this);
+  }
+  return this.DP;
+});
+$p.a4Z = (function() {
+  if ((this.DR === null)) {
+    $p_s_meta_internal_parsers_ScalametaParser__seqOK$lzycompute$1__V(this);
+  }
+  return this.DR;
+});
+$p.mw = (function() {
+  if ((this.DO === null)) {
+    $p_s_meta_internal_parsers_ScalametaParser__noSeq$lzycompute$1__V(this);
+  }
+  return this.DO;
+});
+$p.Oc = (function() {
+  if ((this.DL === null)) {
+    $p_s_meta_internal_parsers_ScalametaParser__OwnedByTrait$lzycompute$1__V(this);
+  }
+  return this.DL;
+});
+$p.Oa = (function() {
   if ((this.DH === null)) {
-    $p_s_meta_internal_parsers_ScalametaParser__OwnedByClass$lzycompute$1__V(this);
+    $p_s_meta_internal_parsers_ScalametaParser__OwnedByCaseClass$lzycompute$1__V(this);
   }
   return this.DH;
 });
-$p.Ht = (function() {
+$p.Ob = (function() {
   if ((this.DI === null)) {
-    $p_s_meta_internal_parsers_ScalametaParser__OwnedByEnum$lzycompute$1__V(this);
+    $p_s_meta_internal_parsers_ScalametaParser__OwnedByClass$lzycompute$1__V(this);
   }
   return this.DI;
 });
-$p.a1k = (function() {
+$p.Hu = (function() {
   if ((this.DJ === null)) {
-    $p_s_meta_internal_parsers_ScalametaParser__OwnedByObject$lzycompute$1__V(this);
+    $p_s_meta_internal_parsers_ScalametaParser__OwnedByEnum$lzycompute$1__V(this);
   }
   return this.DJ;
+});
+$p.a1k = (function() {
+  if ((this.DK === null)) {
+    $p_s_meta_internal_parsers_ScalametaParser__OwnedByObject$lzycompute$1__V(this);
+  }
+  return this.DK;
 });
 $p.acT = (function() {
   this.a6(new $c_s_meta_internal_parsers_ScalametaParser$$anon$1(this));
@@ -18449,12 +18449,12 @@ $p.Al = (function() {
   }
 });
 $p.pf = (function() {
-  if ((!new $c_s_meta_classifiers_Api$XtensionClassifiable($m_s_meta_classifiers_package$(), this.b.k.o, null).v(new $c_s_meta_internal_parsers_ScannerTokens$Classifiers$StatSeqEnd$$anon$17(this.aU.aY().Hv())))) {
+  if ((!new $c_s_meta_classifiers_Api$XtensionClassifiable($m_s_meta_classifiers_package$(), this.b.k.o, null).v(new $c_s_meta_internal_parsers_ScannerTokens$Classifiers$StatSeqEnd$$anon$17(this.aU.aY().Hw())))) {
     this.Al();
   }
 });
 $p.gM = (function(mods, errorMsg, classifier, tag) {
-  var this$2 = $m_s_meta_internal_trees_package$XtensionTreesMods$().fK(mods, tag, classifier);
+  var this$2 = $m_s_meta_internal_trees_package$XtensionTreesMods$().fL(mods, tag, classifier);
   if ((!this$2.g())) {
     var x0 = this$2.B();
     $f_s_meta_internal_parsers_Reporter__syntaxError__T__s_meta_inputs_Position__E(this.a2(), errorMsg, $f_s_meta_internal_trees_InternalTree__pos__s_meta_inputs_Position(x0));
@@ -18486,7 +18486,7 @@ $p.Qy = (function(v) {
 });
 $p.a4r = (function(mods, errorMsg, evidence$7, evidence$8, classifier) {
   if (new $c_s_meta_classifiers_Api$XtensionClassifiable($m_s_meta_classifiers_package$(), this.b.k.o, null).eq(evidence$8)) {
-    var this$4 = $m_s_meta_internal_trees_package$XtensionTreesMods$().fK(mods, evidence$7, classifier);
+    var this$4 = $m_s_meta_internal_trees_package$XtensionTreesMods$().fL(mods, evidence$7, classifier);
     if ((!this$4.g())) {
       var x0 = this$4.B();
       $f_s_meta_internal_parsers_Reporter__syntaxError__T__s_meta_inputs_Position__E(this.a2(), errorMsg, $f_s_meta_internal_trees_InternalTree__pos__s_meta_inputs_Position(x0));
@@ -18542,7 +18542,7 @@ $p.a3V = (function() {
     return false;
   }
 });
-$p.AR = (function(ell, evidence$11) {
+$p.AS = (function(ell, evidence$11) {
   var start = this.J();
   var end = this.J();
   var $x_1 = start.ay();
@@ -18644,7 +18644,7 @@ $p.It = (function(lpPos, body) {
     var $x_1;
     if ($m_sci_Nil$().l(body)) {
       var end = this.J();
-      var $x_1 = this.R(lpPos, $m_s_meta_Lit$Unit$().Ax(), end.a0());
+      var $x_1 = this.R(lpPos, $m_s_meta_Lit$Unit$().Ay(), end.a0());
       break matchEnd7;
     }
     if ((body instanceof $c_sci_$colon$colon)) {
@@ -18863,15 +18863,15 @@ $p.su = (function(thisOK) {
       return name;
     } else {
       var x1$2 = this.b.k.o;
-      return ((x1$2 instanceof $c_s_meta_tokens_Token$KwThis) ? $p_s_meta_internal_parsers_ScalametaParser__getThis$1__s_meta_Name__Z__s_meta_Term$Ref(this, $p_s_meta_internal_parsers_ScalametaParser__getQual$1__s_meta_Term$Name__s_meta_Name(this, name), thisOK) : ((x1$2 instanceof $c_s_meta_tokens_Token$KwSuper) ? $p_s_meta_internal_parsers_ScalametaParser__getSuper$1__s_meta_Name__Z__s_meta_Term$Ref(this, $p_s_meta_internal_parsers_ScalametaParser__getQual$1__s_meta_Term$Name__s_meta_Name(this, name), startsAtBofIfUnquote) : this.Bj($m_s_meta_internal_parsers_ScalametaParser$ImplicitTree$().mj(name, new $c_s_meta_internal_parsers_ScalametaParser$$anon$35(this)))));
+      return ((x1$2 instanceof $c_s_meta_tokens_Token$KwThis) ? $p_s_meta_internal_parsers_ScalametaParser__getThis$1__s_meta_Name__Z__s_meta_Term$Ref(this, $p_s_meta_internal_parsers_ScalametaParser__getQual$1__s_meta_Term$Name__s_meta_Name(this, name), thisOK) : ((x1$2 instanceof $c_s_meta_tokens_Token$KwSuper) ? $p_s_meta_internal_parsers_ScalametaParser__getSuper$1__s_meta_Name__Z__s_meta_Term$Ref(this, $p_s_meta_internal_parsers_ScalametaParser__getQual$1__s_meta_Term$Name__s_meta_Name(this, name), startsAtBofIfUnquote) : this.Bk($m_s_meta_internal_parsers_ScalametaParser$ImplicitTree$().mj(name, new $c_s_meta_internal_parsers_ScalametaParser$$anon$35(this)))));
     }
   }
 });
 $p.a4Y = (function(t, startPos) {
   var end = this.J();
-  return this.R(startPos, $m_s_meta_Term$Select$().Av(t, this.gh()), end.a0());
+  return this.R(startPos, $m_s_meta_Term$Select$().Aw(t, this.gh()), end.a0());
 });
-$p.Bj = (function(t) {
+$p.Bk = (function(t) {
   while (true) {
     var t$1 = t;
     var t1 = this.a4Y(t$1, new $c_s_meta_internal_parsers_TreePos(t$1).dA);
@@ -18920,7 +18920,7 @@ $p.PZ = (function() {
     this.b.A();
   }
   if (cond) {
-    return this.Bj(name);
+    return this.Bk(name);
   } else {
     return name;
   }
@@ -19274,7 +19274,7 @@ $p.QI = (function() {
     var start = this.J();
     var end = this.J();
     var qual = this.R(start.ay(), (this.b.A(), $m_s_meta_Name$Anonymous$().fI()), end.a0());
-    return new $c_s_meta_internal_trees_InternalTreeXtensions$XtensionOriginTree($m_s_meta_Tree$(), $m_s_meta_Term$This$().Au(qual)).bE($f_s_meta_internal_trees_InternalTree__origin__s_meta_internal_trees_Origin(qual));
+    return new $c_s_meta_internal_trees_InternalTreeXtensions$XtensionOriginTree($m_s_meta_Tree$(), $m_s_meta_Term$This$().Av(qual)).bE($f_s_meta_internal_trees_InternalTree__origin__s_meta_internal_trees_Origin(qual));
   }
   $f_s_meta_internal_parsers_Reporter__syntaxError__T__s_meta_inputs_Position__E(this.a2(), "error in interpolated string: identifier, `this' or block expected", this.b.k.o.a4());
 });
@@ -19283,7 +19283,7 @@ $p.a3E = (function(inlineMods) {
   var start$1 = start.ay();
   var end = this.J();
   var x1 = this.R(start$1, this.PX(false, 0), end.a0());
-  return ($is_s_meta_Term$Match(x1) ? (x1.Bl(inlineMods), x1) : $f_s_meta_internal_parsers_Reporter__syntaxError__T__s_meta_inputs_Position__E(this.a2(), "`inline` must be followed by an `if` or a `match`", $f_s_meta_internal_trees_InternalTree__pos__s_meta_inputs_Position(x1)));
+  return ($is_s_meta_Term$Match(x1) ? (x1.Bm(inlineMods), x1) : $f_s_meta_internal_parsers_Reporter__syntaxError__T__s_meta_inputs_Position__E(this.a2(), "`inline` must be followed by an `if` or a `match`", $f_s_meta_internal_trees_InternalTree__pos__s_meta_inputs_Position(x1)));
 });
 $p.a4g = (function(t) {
   var evidence$3 = $m_s_meta_tokens_Token$Indentation$Indent$sharedClassifier$();
@@ -19379,7 +19379,7 @@ $p.Pp = (function(mods) {
       var $x_2 = $m_s_meta_Term$If$();
       var start = this.J();
       var end = this.J();
-      return $x_2.OI(cond$3, thenp, this.R(start.ay(), $m_s_meta_Lit$Unit$().Ax(), end.a0()), mods);
+      return $x_2.OI(cond$3, thenp, this.R(start.ay(), $m_s_meta_Lit$Unit$().Ay(), end.a0()), mods);
     }
   }
 });
@@ -19647,7 +19647,7 @@ $p.eO = (function(location, allowRepeated) {
         this.b.A();
       }
       if (cond$6) {
-        var body$4 = this.AS();
+        var body$4 = this.AT();
         if (new $c_s_meta_classifiers_Api$XtensionClassifiable($m_s_meta_classifiers_package$(), this.b.k.o, null).v($m_s_meta_tokens_Token$LF$sharedClassifier$())) {
           this.b.A();
         }
@@ -19659,7 +19659,7 @@ $p.eO = (function(location, allowRepeated) {
         var x2$2 = null;
         try {
           this.b.A();
-          var body$5 = this.AS();
+          var body$5 = this.AT();
           if (new $c_s_meta_classifiers_Api$XtensionClassifiable($m_s_meta_classifiers_package$(), this.b.k.o, null).v($m_s_meta_tokens_Token$LF$sharedClassifier$())) {
             this.b.A();
           }
@@ -19683,7 +19683,7 @@ $p.eO = (function(location, allowRepeated) {
             x2$2 = x1$6;
             if (this.ar.bm) {
               this.b = forked$1;
-              var enums = this.AS();
+              var enums = this.AT();
               break matchEnd8$2;
             }
           }
@@ -19704,7 +19704,7 @@ $p.eO = (function(location, allowRepeated) {
           this.b.A();
         }
         if (cond$7) {
-          var body$6 = this.AS();
+          var body$6 = this.AT();
           if ((new $c_s_meta_classifiers_Api$XtensionClassifiable($m_s_meta_classifiers_package$(), this.b.k.o, null).v($m_s_meta_tokens_Token$LF$sharedClassifier$()) || new $c_s_meta_classifiers_Api$XtensionClassifiable($m_s_meta_classifiers_package$(), this.b.k.o, null).v($m_s_meta_tokens_Token$LFLF$sharedClassifier$()))) {
             this.b.A();
           }
@@ -19719,7 +19719,7 @@ $p.eO = (function(location, allowRepeated) {
           }
           var enums = body$6;
         } else {
-          var enums = this.AS();
+          var enums = this.AT();
         }
       }
       if ((new $c_s_meta_classifiers_Api$XtensionClassifiable($m_s_meta_classifiers_package$(), this.b.k.o, null).v($m_s_meta_tokens_Token$LF$sharedClassifier$()) || new $c_s_meta_classifiers_Api$XtensionClassifiable($m_s_meta_classifiers_package$(), this.b.k.o, null).v($m_s_meta_tokens_Token$LFLF$sharedClassifier$()))) {
@@ -19758,7 +19758,7 @@ $p.eO = (function(location, allowRepeated) {
         var $x_7 = $m_s_meta_Term$Return$();
         var start$1 = this.J();
         var end$1 = this.J();
-        var $x_1 = $x_7.a1U(this.R(start$1.ay(), $m_s_meta_Lit$Unit$().Ax(), end$1.a0()));
+        var $x_1 = $x_7.a1U(this.R(start$1.ay(), $m_s_meta_Lit$Unit$().Ay(), end$1.a0()));
         break matchEnd24;
       }
     }
@@ -19949,7 +19949,7 @@ $p.a3B = (function(location) {
     var paramTpt = $m_s_None$();
   }
   var end = this.J();
-  var param = this.R(implicitPos, $m_s_meta_Term$Param$().lk($m_sci_Nil$().d($ct_sjsr_WrappedVarArgs__sjs_js_Array__(new $c_sjsr_WrappedVarArgs(), [this.R(implicitPos, $m_s_meta_Mod$Implicit$().Ay(), implicitPos)])), paramName, paramTpt, $m_s_None$()), end.a0());
+  var param = this.R(implicitPos, $m_s_meta_Term$Param$().lk($m_sci_Nil$().d($ct_sjsr_WrappedVarArgs__sjs_js_Array__(new $c_sjsr_WrappedVarArgs(), [this.R(implicitPos, $m_s_meta_Mod$Implicit$().Az(), implicitPos)])), paramName, paramTpt, $m_s_None$()), end.a0());
   this.a6(new $c_s_meta_internal_parsers_ScalametaParser$$anon$58(this));
   var end$1 = this.J();
   return this.R(implicitPos, $m_s_meta_Term$Function$().Oy($m_sci_Nil$().d($ct_sjsr_WrappedVarArgs__sjs_js_Array__(new $c_sjsr_WrappedVarArgs(), [param])), ((location !== 1) ? this.eO(0, false) : this.mk(true, false))), end$1.a0());
@@ -20047,7 +20047,7 @@ $p.a4e = (function() {
       if ((!cond$1)) {
         this.it(new $c_s_meta_internal_parsers_ScalametaParser$$anon$7(this));
       }
-      var body$1 = this.AH(false);
+      var body$1 = this.AI(false);
       if (new $c_s_meta_classifiers_Api$XtensionClassifiable($m_s_meta_classifiers_package$(), this.b.k.o, null).v($m_s_meta_tokens_Token$LF$sharedClassifier$())) {
         this.b.A();
       }
@@ -20078,7 +20078,7 @@ $p.PQ = (function() {
       var start$2 = start$1.ay();
       var end$1 = this.J();
       var $x_2 = $m_s_meta_Term$Block$();
-      var body = this.AH(false);
+      var body = this.AI(false);
       if (new $c_s_meta_classifiers_Api$XtensionClassifiable($m_s_meta_classifiers_package$(), this.b.k.o, null).v($m_s_meta_tokens_Token$LF$sharedClassifier$())) {
         this.b.A();
       }
@@ -20119,10 +20119,10 @@ $p.a2e = (function(location) {
         break matchEnd9$1;
       }
       if ((x1$1 instanceof $c_s_meta_tokens_Token$Ellipsis)) {
-        var o13 = $m_s_meta_tokens_Token$Ellipsis$().Bs(x1$1);
+        var o13 = $m_s_meta_tokens_Token$Ellipsis$().Bt(x1$1);
         if ((!o13.g())) {
           if (((o13.B() | 0) === 2)) {
-            var body$3 = $ct_T2__O__O__(new $c_T2(), $m_sci_Nil$().d($ct_sjsr_WrappedVarArgs__sjs_js_Array__(new $c_sjsr_WrappedVarArgs(), [this.AR(x1$1, new $c_s_meta_internal_parsers_ScalametaParser$$anon$63(this))])), false);
+            var body$3 = $ct_T2__O__O__(new $c_T2(), $m_sci_Nil$().d($ct_sjsr_WrappedVarArgs__sjs_js_Array__(new $c_sjsr_WrappedVarArgs(), [this.AS(x1$1, new $c_s_meta_internal_parsers_ScalametaParser$$anon$63(this))])), false);
             break matchEnd9$1;
           }
         }
@@ -20131,7 +20131,7 @@ $p.a2e = (function(location) {
         var forked = this.b.bz();
         try {
           this.b.A();
-          var cond = new $c_s_meta_classifiers_Api$XtensionClassifiable($m_s_meta_classifiers_package$(), this.b.k.o, null).eq(new $c_s_meta_internal_parsers_ScannerTokens$Classifiers$CantStartStat$$anon$20(this.aU.aY().Hr()));
+          var cond = new $c_s_meta_classifiers_Api$XtensionClassifiable($m_s_meta_classifiers_package$(), this.b.k.o, null).eq(new $c_s_meta_internal_parsers_ScannerTokens$Classifiers$CantStartStat$$anon$20(this.aU.aY().Hs()));
         } finally {
           this.b = forked;
         }
@@ -20237,7 +20237,7 @@ $p.a2e = (function(location) {
 $p.sc = (function(location) {
   return this.a2e(location).av();
 });
-$p.Bi = (function(trees) {
+$p.Bj = (function(trees) {
   var illegalQuasis = trees.ks(new $c_s_meta_internal_parsers_ScalametaParser$$anonfun$2(this));
   var these = illegalQuasis;
   while ((!these.g())) {
@@ -20370,7 +20370,7 @@ $p.a4W = (function() {
   var end = this.J();
   return this.R(start.ay(), this.PX(false, 0), end.a0());
 });
-$p.AS = (function() {
+$p.AT = (function() {
   var buf = new $c_scm_ListBuffer();
   $p_s_meta_internal_parsers_ScalametaParser__enumeratorBuf__scm_ListBuffer__Z__Z__V(this, buf, true, true);
   while (true) {
@@ -20399,7 +20399,7 @@ $p.Qt = (function() {
   var inMatchType = false;
   var $x_1 = $m_s_meta_internal_parsers_ScalametaParser$();
   var t = $f_s_meta_internal_parsers_ScalametaParser$PatternContextSensitive__compoundType__Z__s_meta_Type(this$2, inMatchType);
-  return $x_1.Qg((this$2.DW.ar.bL ? $f_s_meta_internal_parsers_ScalametaParser$PatternContextSensitive__scala$meta$internal$parsers$ScalametaParser$PatternContextSensitive$$infixTypeRestWithPrecedence__s_meta_Type__Z__s_meta_Type(this$2, t, inMatchType) : $f_s_meta_internal_parsers_ScalametaParser$PatternContextSensitive__scala$meta$internal$parsers$ScalametaParser$PatternContextSensitive$$infixTypeRestWithMode__s_meta_Type__s_Enumeration$Value__I__F1__Z__s_meta_Type(this$2, t, $m_s_meta_internal_parsers_InfixMode$().qZ, new $c_s_meta_internal_parsers_TreePos(t).dA, new $c_sjsr_AnonFunction1_$$Lambda$412915ce24663401f4bc24349a746e1dbd693dc1(((x$2) => x$2)), inMatchType)), this$2.DW.ar);
+  return $x_1.Qg((this$2.DX.ar.bL ? $f_s_meta_internal_parsers_ScalametaParser$PatternContextSensitive__scala$meta$internal$parsers$ScalametaParser$PatternContextSensitive$$infixTypeRestWithPrecedence__s_meta_Type__Z__s_meta_Type(this$2, t, inMatchType) : $f_s_meta_internal_parsers_ScalametaParser$PatternContextSensitive__scala$meta$internal$parsers$ScalametaParser$PatternContextSensitive$$infixTypeRestWithMode__s_meta_Type__s_Enumeration$Value__I__F1__Z__s_meta_Type(this$2, t, $m_s_meta_internal_parsers_InfixMode$().qZ, new $c_s_meta_internal_parsers_TreePos(t).dA, new $c_sjsr_AnonFunction1_$$Lambda$412915ce24663401f4bc24349a746e1dbd693dc1(((x$2) => x$2)), inMatchType)), this$2.DX.ar);
 });
 $p.Qu = (function() {
   return $f_s_meta_internal_parsers_ScalametaParser$PatternContextSensitive__annotType__Z__s_meta_Type(this.gu(), (this.gu(), false));
@@ -20736,10 +20736,10 @@ $p.IA = (function(ownerIsType, ownerIsCase) {
       matchEnd7: {
         var body$3;
         if ((x1 instanceof $c_s_meta_tokens_Token$Ellipsis)) {
-          var o10 = $m_s_meta_tokens_Token$Ellipsis$().Bs(x1);
+          var o10 = $m_s_meta_tokens_Token$Ellipsis$().Bt(x1);
           if ((!o10.g())) {
             if (((o10.B() | 0) === 2)) {
-              var body$3 = $m_sci_Nil$().d($ct_sjsr_WrappedVarArgs__sjs_js_Array__(new $c_sjsr_WrappedVarArgs(), [this.AR(x1, new $c_s_meta_internal_parsers_ScalametaParser$$anon$89(this))]));
+              var body$3 = $m_sci_Nil$().d($ct_sjsr_WrappedVarArgs__sjs_js_Array__(new $c_sjsr_WrappedVarArgs(), [this.AS(x1, new $c_s_meta_internal_parsers_ScalametaParser$$anon$89(this))]));
               break matchEnd7;
             }
           }
@@ -20750,7 +20750,7 @@ $p.IA = (function(ownerIsType, ownerIsCase) {
         if ((x1 instanceof $c_s_meta_tokens_Token$KwImplicit)) {
           try {
             var pos = this.b.k.bU;
-            var $x_2 = this.R(pos, $m_s_meta_Mod$Implicit$().Ay(), pos);
+            var $x_2 = this.R(pos, $m_s_meta_Mod$Implicit$().Az(), pos);
           } finally {
             this.b.A();
           }
@@ -20875,10 +20875,10 @@ $p.IA = (function(ownerIsType, ownerIsCase) {
         matchEnd7$1: {
           var body$7;
           if ((x1$3 instanceof $c_s_meta_tokens_Token$Ellipsis)) {
-            var o10$1 = $m_s_meta_tokens_Token$Ellipsis$().Bs(x1$3);
+            var o10$1 = $m_s_meta_tokens_Token$Ellipsis$().Bt(x1$3);
             if ((!o10$1.g())) {
               if (((o10$1.B() | 0) === 2)) {
-                var body$7 = $m_sci_Nil$().d($ct_sjsr_WrappedVarArgs__sjs_js_Array__(new $c_sjsr_WrappedVarArgs(), [this.AR(x1$3, new $c_s_meta_internal_parsers_ScalametaParser$$anon$89(this))]));
+                var body$7 = $m_sci_Nil$().d($ct_sjsr_WrappedVarArgs__sjs_js_Array__(new $c_sjsr_WrappedVarArgs(), [this.AS(x1$3, new $c_s_meta_internal_parsers_ScalametaParser$$anon$89(this))]));
                 break matchEnd7$1;
               }
             }
@@ -20889,7 +20889,7 @@ $p.IA = (function(ownerIsType, ownerIsCase) {
           if ((x1$3 instanceof $c_s_meta_tokens_Token$KwImplicit)) {
             try {
               var pos$2 = this.b.k.bU;
-              var $x_7 = this.R(pos$2, $m_s_meta_Mod$Implicit$().Ay(), pos$2);
+              var $x_7 = this.R(pos$2, $m_s_meta_Mod$Implicit$().Az(), pos$2);
             } finally {
               this.b.A();
             }
@@ -21308,7 +21308,7 @@ $p.kF = (function(ownerIsType, ctxBoundsAllowed, allowUnderscore) {
           }
           throw new $c_s_MatchError(x1$2);
         }
-        buf.b8(this.R($x_1, $m_s_meta_Type$Param$Quasi$().HC(x1.b3, tree), end.a0()));
+        buf.b8(this.R($x_1, $m_s_meta_Type$Param$Quasi$().HD(x1.b3, tree), end.a0()));
         sep = false;
         continue;
       } else if (sep) {
@@ -21531,7 +21531,7 @@ $p.aes = (function(ownerIsType, ctxBoundsAllowed, allowUnderscore) {
 $p.IY = (function() {
   var start = this.J();
   var end = this.J();
-  return this.R(start.ay(), $m_s_meta_Type$Bounds$().HE(this.a2s($m_s_meta_tokens_Token$Supertype$sharedClassifier$()), this.a2s($m_s_meta_tokens_Token$Subtype$sharedClassifier$())), end.a0());
+  return this.R(start.ay(), $m_s_meta_Type$Bounds$().HF(this.a2s($m_s_meta_tokens_Token$Supertype$sharedClassifier$()), this.a2s($m_s_meta_tokens_Token$Subtype$sharedClassifier$())), end.a0());
 });
 $p.a2s = (function(evidence$27) {
   var cond = new $c_s_meta_classifiers_Api$XtensionClassifiable($m_s_meta_classifiers_package$(), this.b.k.o, null).v(evidence$27);
@@ -21611,7 +21611,7 @@ $p.HY = (function() {
         }
         throw new $c_s_MatchError(x1$2);
       }
-      buf.b8(this.R($x_1, $m_s_meta_Importer$Quasi$().HA(x1.b3, tree), end$1.a0()));
+      buf.b8(this.R($x_1, $m_s_meta_Importer$Quasi$().HB(x1.b3, tree), end$1.a0()));
       sep = false;
       continue;
     } else if (sep) {
@@ -21699,7 +21699,7 @@ $p.Ic = (function() {
         }
         throw new $c_s_MatchError(x1$2);
       }
-      buf.b8(this.R($x_1, $m_s_meta_Importer$Quasi$().HA(x1.b3, tree), end$1.a0()));
+      buf.b8(this.R($x_1, $m_s_meta_Importer$Quasi$().HB(x1.b3, tree), end$1.a0()));
       sep = false;
       continue;
     } else if (sep) {
@@ -21737,7 +21737,7 @@ $p.a3C = (function() {
         var q = o11.B().av();
         var name = o11.B().a5();
         if ($is_s_meta_internal_trees_Quasi(q)) {
-          var sid = new $c_s_meta_internal_trees_InternalTreeXtensions$XtensionOriginTree($m_s_meta_Tree$(), $m_s_meta_Term$Select$().Av(q.bh(new $c_s_meta_internal_parsers_ScalametaParser$$anon$106(this)), name)).bE($f_s_meta_internal_trees_InternalTree__origin__s_meta_internal_trees_Origin(x1));
+          var sid = new $c_s_meta_internal_trees_InternalTreeXtensions$XtensionOriginTree($m_s_meta_Tree$(), $m_s_meta_Term$Select$().Aw(q.bh(new $c_s_meta_internal_parsers_ScalametaParser$$anon$106(this)), name)).bE($f_s_meta_internal_trees_InternalTree__origin__s_meta_internal_trees_Origin(x1));
           break matchEnd7;
         }
       }
@@ -22326,10 +22326,10 @@ $p.aar = (function(mods) {
   matchEnd7: {
     var $x_1;
     if ((x1 instanceof $c_s_meta_tokens_Token$Ellipsis)) {
-      var o10 = $m_s_meta_tokens_Token$Ellipsis$().Bs(x1);
+      var o10 = $m_s_meta_tokens_Token$Ellipsis$().Bt(x1);
       if ((!o10.g())) {
         if (((o10.B() | 0) === 2)) {
-          var $x_1 = this.AR(x1, new $c_s_meta_internal_parsers_ScalametaParser$$anon$114(this));
+          var $x_1 = this.AS(x1, new $c_s_meta_internal_parsers_ScalametaParser$$anon$114(this));
           break matchEnd7;
         }
       }
@@ -22612,10 +22612,10 @@ $p.aeq = (function(mods) {
   var evidence$5 = new $c_s_reflect_ClassTag$GenericClassTag($d_s_meta_Mod$Abstract.l());
   var classifier1 = $m_s_meta_Mod$Final$sharedClassifier$();
   var classifier2 = $m_s_meta_Mod$Abstract$sharedClassifier$();
-  var this$9 = $m_s_meta_internal_trees_package$XtensionTreesMods$().fK(fullMods, evidence$5, classifier2);
+  var this$9 = $m_s_meta_internal_trees_package$XtensionTreesMods$().fL(fullMods, evidence$5, classifier2);
   if ((!this$9.g())) {
     var x0 = this$9.B();
-    var this$11 = $m_s_meta_internal_trees_package$XtensionTreesMods$().fK(fullMods, evidence$4, classifier1);
+    var this$11 = $m_s_meta_internal_trees_package$XtensionTreesMods$().fL(fullMods, evidence$4, classifier1);
     if ((!this$11.g())) {
       var x0$1 = this$11.B();
       var errorMsg = $m_s_meta_internal_parsers_Messages$().jB(x0$1, x0);
@@ -22629,10 +22629,10 @@ $p.aeq = (function(mods) {
   var evidence$5$1 = new $c_s_reflect_ClassTag$GenericClassTag($d_s_meta_Mod$Abstract.l());
   var classifier1$1 = $m_s_meta_Mod$Override$sharedClassifier$();
   var classifier2$1 = $m_s_meta_Mod$Abstract$sharedClassifier$();
-  var this$19 = $m_s_meta_internal_trees_package$XtensionTreesMods$().fK(fullMods, evidence$5$1, classifier2$1);
+  var this$19 = $m_s_meta_internal_trees_package$XtensionTreesMods$().fL(fullMods, evidence$5$1, classifier2$1);
   if ((!this$19.g())) {
     var x0$3 = this$19.B();
-    var this$21 = $m_s_meta_internal_trees_package$XtensionTreesMods$().fK(fullMods, evidence$4$1, classifier1$1);
+    var this$21 = $m_s_meta_internal_trees_package$XtensionTreesMods$().fL(fullMods, evidence$4$1, classifier1$1);
     if ((!this$21.g())) {
       var x0$4 = this$21.B();
       var errorMsg$1 = $m_s_meta_internal_parsers_Messages$().jB(x0$4, x0$3);
@@ -22646,10 +22646,10 @@ $p.aeq = (function(mods) {
   var evidence$5$2 = new $c_s_reflect_ClassTag$GenericClassTag($d_s_meta_Mod$Final.l());
   var classifier1$2 = $m_s_meta_Mod$Open$sharedClassifier$();
   var classifier2$2 = $m_s_meta_Mod$Final$sharedClassifier$();
-  var this$29 = $m_s_meta_internal_trees_package$XtensionTreesMods$().fK(mods, evidence$5$2, classifier2$2);
+  var this$29 = $m_s_meta_internal_trees_package$XtensionTreesMods$().fL(mods, evidence$5$2, classifier2$2);
   if ((!this$29.g())) {
     var x0$6 = this$29.B();
-    var this$31 = $m_s_meta_internal_trees_package$XtensionTreesMods$().fK(mods, evidence$4$2, classifier1$2);
+    var this$31 = $m_s_meta_internal_trees_package$XtensionTreesMods$().fL(mods, evidence$4$2, classifier1$2);
     if ((!this$31.g())) {
       var x0$7 = this$31.B();
       var errorMsg$2 = $m_s_meta_internal_parsers_Messages$().jB(x0$7, x0$6);
@@ -22663,10 +22663,10 @@ $p.aeq = (function(mods) {
   var evidence$5$3 = new $c_s_reflect_ClassTag$GenericClassTag($d_s_meta_Mod$Sealed.l());
   var classifier1$3 = $m_s_meta_Mod$Open$sharedClassifier$();
   var classifier2$3 = $m_s_meta_Mod$Sealed$sharedClassifier$();
-  var this$39 = $m_s_meta_internal_trees_package$XtensionTreesMods$().fK(mods, evidence$5$3, classifier2$3);
+  var this$39 = $m_s_meta_internal_trees_package$XtensionTreesMods$().fL(mods, evidence$5$3, classifier2$3);
   if ((!this$39.g())) {
     var x0$9 = this$39.B();
-    var this$41 = $m_s_meta_internal_trees_package$XtensionTreesMods$().fK(mods, evidence$4$3, classifier1$3);
+    var this$41 = $m_s_meta_internal_trees_package$XtensionTreesMods$().fL(mods, evidence$4$3, classifier1$3);
     if ((!this$41.g())) {
       var x0$10 = this$41.B();
       var errorMsg$3 = $m_s_meta_internal_parsers_Messages$().jB(x0$10, x0$9);
@@ -22676,7 +22676,7 @@ $p.aeq = (function(mods) {
       $f_s_meta_internal_parsers_Reporter__syntaxError__T__s_meta_inputs_Position__E(this.a2(), enrichedErrorMsg$3, $f_s_meta_internal_trees_InternalTree__pos__s_meta_inputs_Position(x0$10));
     }
   }
-  return this.R(start$1, $m_s_meta_Defn$Trait$().a8a(mods, traitName, this.kF(true, this.ar.bT, this.ar.bG), this.ID(this.Oc()), this.Bo(this.Oc())), end.a0());
+  return this.R(start$1, $m_s_meta_Defn$Trait$().a8a(mods, traitName, this.kF(true, this.ar.bT, this.ar.bG), this.ID(this.Oc()), this.Bp(this.Oc())), end.a0());
 });
 $p.a2w = (function(mods) {
   var start = this.j6(mods.dO());
@@ -22689,10 +22689,10 @@ $p.a2w = (function(mods) {
   var evidence$5 = new $c_s_reflect_ClassTag$GenericClassTag($d_s_meta_Mod$Sealed.l());
   var classifier1 = $m_s_meta_Mod$Final$sharedClassifier$();
   var classifier2 = $m_s_meta_Mod$Sealed$sharedClassifier$();
-  var this$8 = $m_s_meta_internal_trees_package$XtensionTreesMods$().fK(mods, evidence$5, classifier2);
+  var this$8 = $m_s_meta_internal_trees_package$XtensionTreesMods$().fL(mods, evidence$5, classifier2);
   if ((!this$8.g())) {
     var x0 = this$8.B();
-    var this$10 = $m_s_meta_internal_trees_package$XtensionTreesMods$().fK(mods, evidence$4, classifier1);
+    var this$10 = $m_s_meta_internal_trees_package$XtensionTreesMods$().fL(mods, evidence$4, classifier1);
     if ((!this$10.g())) {
       var x0$1 = this$10.B();
       var errorMsg = $m_s_meta_internal_parsers_Messages$().jB(x0$1, x0);
@@ -22706,10 +22706,10 @@ $p.a2w = (function(mods) {
   var evidence$5$1 = new $c_s_reflect_ClassTag$GenericClassTag($d_s_meta_Mod$Final.l());
   var classifier1$1 = $m_s_meta_Mod$Open$sharedClassifier$();
   var classifier2$1 = $m_s_meta_Mod$Final$sharedClassifier$();
-  var this$18 = $m_s_meta_internal_trees_package$XtensionTreesMods$().fK(mods, evidence$5$1, classifier2$1);
+  var this$18 = $m_s_meta_internal_trees_package$XtensionTreesMods$().fL(mods, evidence$5$1, classifier2$1);
   if ((!this$18.g())) {
     var x0$3 = this$18.B();
-    var this$20 = $m_s_meta_internal_trees_package$XtensionTreesMods$().fK(mods, evidence$4$1, classifier1$1);
+    var this$20 = $m_s_meta_internal_trees_package$XtensionTreesMods$().fL(mods, evidence$4$1, classifier1$1);
     if ((!this$20.g())) {
       var x0$4 = this$20.B();
       var errorMsg$1 = $m_s_meta_internal_parsers_Messages$().jB(x0$4, x0$3);
@@ -22723,10 +22723,10 @@ $p.a2w = (function(mods) {
   var evidence$5$2 = new $c_s_reflect_ClassTag$GenericClassTag($d_s_meta_Mod$Sealed.l());
   var classifier1$2 = $m_s_meta_Mod$Open$sharedClassifier$();
   var classifier2$2 = $m_s_meta_Mod$Sealed$sharedClassifier$();
-  var this$28 = $m_s_meta_internal_trees_package$XtensionTreesMods$().fK(mods, evidence$5$2, classifier2$2);
+  var this$28 = $m_s_meta_internal_trees_package$XtensionTreesMods$().fL(mods, evidence$5$2, classifier2$2);
   if ((!this$28.g())) {
     var x0$6 = this$28.B();
-    var this$30 = $m_s_meta_internal_trees_package$XtensionTreesMods$().fK(mods, evidence$4$2, classifier1$2);
+    var this$30 = $m_s_meta_internal_trees_package$XtensionTreesMods$().fL(mods, evidence$4$2, classifier1$2);
     if ((!this$30.g())) {
       var x0$7 = this$30.B();
       var errorMsg$2 = $m_s_meta_internal_parsers_Messages$().jB(x0$7, x0$6);
@@ -22740,10 +22740,10 @@ $p.a2w = (function(mods) {
   var evidence$5$3 = new $c_s_reflect_ClassTag$GenericClassTag($d_s_meta_Mod$Implicit.l());
   var classifier1$3 = $m_s_meta_Mod$Case$sharedClassifier$();
   var classifier2$3 = $m_s_meta_Mod$Implicit$sharedClassifier$();
-  var this$38 = $m_s_meta_internal_trees_package$XtensionTreesMods$().fK(mods, evidence$5$3, classifier2$3);
+  var this$38 = $m_s_meta_internal_trees_package$XtensionTreesMods$().fL(mods, evidence$5$3, classifier2$3);
   if ((!this$38.g())) {
     var x0$9 = this$38.B();
-    var this$40 = $m_s_meta_internal_trees_package$XtensionTreesMods$().fK(mods, evidence$4$3, classifier1$3);
+    var this$40 = $m_s_meta_internal_trees_package$XtensionTreesMods$().fL(mods, evidence$4$3, classifier1$3);
     if ((!this$40.g())) {
       var x0$10 = this$40.B();
       var errorMsg$3 = $m_s_meta_internal_parsers_Messages$().jB(x0$10, x0$9);
@@ -22758,7 +22758,7 @@ $p.a2w = (function(mods) {
   if ((((!this.ar.cm) && $m_s_meta_internal_trees_package$XtensionTreesMods$().pu(mods, $m_s_meta_Mod$Case$sharedClassifier$())) && ctor.dZ().g())) {
     $f_s_meta_internal_parsers_Reporter__syntaxError__T__s_meta_inputs_Position__E(this.a2(), (((("case classes must have a parameter list; try 'case class " + className) + "()' or 'case object ") + className) + "'"), this.b.k.o.a4());
   }
-  return this.R(start$1, $m_s_meta_Defn$Class$().a88(mods, className, typeParams, ctor, this.Bo(this.Ob())), end.a0());
+  return this.R(start$1, $m_s_meta_Defn$Class$().a88(mods, className, typeParams, ctor, this.Bp(this.Ob())), end.a0());
 });
 $p.aaf = (function(mods) {
   var start = this.j6(mods.dO());
@@ -22768,7 +22768,7 @@ $p.aaf = (function(mods) {
   var enumName = this.mF();
   var culprit = ("enum " + enumName);
   this.acJ(mods, $m_sci_Nil$().d($ct_sjsr_WrappedVarArgs__sjs_js_Array__(new $c_sjsr_WrappedVarArgs(), [this.Qy($m_s_meta_Mod$Private$sharedClassifier$()), this.Qy($m_s_meta_Mod$Protected$sharedClassifier$()), this.Qy($m_s_meta_Mod$Annot$sharedClassifier$())])), culprit);
-  return this.R(start$1, $m_s_meta_Defn$Enum$().a89(mods, enumName, this.kF(true, true, this.ar.bG), this.ID(this.Ht()), this.Bo(this.Ht())), end.a0());
+  return this.R(start$1, $m_s_meta_Defn$Enum$().a89(mods, enumName, this.kF(true, true, this.ar.bG), this.ID(this.Hu()), this.Bp(this.Hu())), end.a0());
 });
 $p.aae = (function(mods) {
   var start = this.j6(mods.dO());
@@ -22851,7 +22851,7 @@ $p.aag = (function(mods) {
         }
         throw new $c_s_MatchError(x1$2);
       }
-      buf.b8(this.R($x_1, $m_s_meta_Term$Name$Quasi$().HB(x1.b3, tree), end.a0()));
+      buf.b8(this.R($x_1, $m_s_meta_Term$Name$Quasi$().HC(x1.b3, tree), end.a0()));
       sep = false;
       continue;
     } else if (sep) {
@@ -22876,7 +22876,7 @@ $p.aah = (function(mods) {
   var $x_4 = $m_s_meta_Defn$EnumCase$();
   var $x_3 = this.gh();
   var $x_2 = this.kF(true, true, this.ar.bG);
-  var $x_1 = this.ID(this.Ht());
+  var $x_1 = this.ID(this.Hu());
   var evidence$3 = $m_s_meta_tokens_Token$KwExtends$sharedClassifier$();
   var cond = new $c_s_meta_classifiers_Api$XtensionClassifiable($m_s_meta_classifiers_package$(), this.b.k.o, null).v(evidence$3);
   if (cond) {
@@ -22899,10 +22899,10 @@ $p.a4o = (function(mods) {
   var evidence$5 = new $c_s_reflect_ClassTag$GenericClassTag($d_s_meta_Mod$Final.l());
   var classifier1 = $m_s_meta_Mod$Open$sharedClassifier$();
   var classifier2 = $m_s_meta_Mod$Final$sharedClassifier$();
-  var this$12 = $m_s_meta_internal_trees_package$XtensionTreesMods$().fK(mods, evidence$5, classifier2);
+  var this$12 = $m_s_meta_internal_trees_package$XtensionTreesMods$().fL(mods, evidence$5, classifier2);
   if ((!this$12.g())) {
     var x0 = this$12.B();
-    var this$14 = $m_s_meta_internal_trees_package$XtensionTreesMods$().fK(mods, evidence$4, classifier1);
+    var this$14 = $m_s_meta_internal_trees_package$XtensionTreesMods$().fL(mods, evidence$4, classifier1);
     if ((!this$14.g())) {
       var x0$1 = this$14.B();
       var errorMsg = $m_s_meta_internal_parsers_Messages$().jB(x0$1, x0);
@@ -22916,10 +22916,10 @@ $p.a4o = (function(mods) {
   var evidence$5$1 = new $c_s_reflect_ClassTag$GenericClassTag($d_s_meta_Mod$Sealed.l());
   var classifier1$1 = $m_s_meta_Mod$Open$sharedClassifier$();
   var classifier2$1 = $m_s_meta_Mod$Sealed$sharedClassifier$();
-  var this$22 = $m_s_meta_internal_trees_package$XtensionTreesMods$().fK(mods, evidence$5$1, classifier2$1);
+  var this$22 = $m_s_meta_internal_trees_package$XtensionTreesMods$().fL(mods, evidence$5$1, classifier2$1);
   if ((!this$22.g())) {
     var x0$3 = this$22.B();
-    var this$24 = $m_s_meta_internal_trees_package$XtensionTreesMods$().fK(mods, evidence$4$1, classifier1$1);
+    var this$24 = $m_s_meta_internal_trees_package$XtensionTreesMods$().fL(mods, evidence$4$1, classifier1$1);
     if ((!this$24.g())) {
       var x0$4 = this$24.B();
       var errorMsg$1 = $m_s_meta_internal_parsers_Messages$().jB(x0$4, x0$3);
@@ -22929,7 +22929,7 @@ $p.a4o = (function(mods) {
       $f_s_meta_internal_parsers_Reporter__syntaxError__T__s_meta_inputs_Position__E(this.a2(), enrichedErrorMsg$1, $f_s_meta_internal_trees_InternalTree__pos__s_meta_inputs_Position(x0$4));
     }
   }
-  return this.R(start$1, $m_s_meta_Defn$Object$().a85(mods, objectName, this.Bo(this.a1k())), end.a0());
+  return this.R(start$1, $m_s_meta_Defn$Object$().a85(mods, objectName, this.Bp(this.a1k())), end.a0());
 });
 $p.ID = (function(owner) {
   var start = this.J();
@@ -23022,7 +23022,7 @@ $p.a2G = (function() {
   if (cond) {
     this.b.A();
   }
-  return $ct_T2__O__O__(new $c_T2(), $x_1, (cond ? this.AH(false) : $m_sci_Nil$()));
+  return $ct_T2__O__O__(new $c_T2(), $x_1, (cond ? this.AI(false) : $m_sci_Nil$()));
 });
 $p.a3D = (function() {
   var start = this.J();
@@ -23327,7 +23327,7 @@ $p.a5t = (function(afterExtend, enumCaseAllowed, secondaryConstructorAllowed) {
       this.b.A();
       var $x_1 = this.QA(edefs, this.QB(afterExtend), enumCaseAllowed, secondaryConstructorAllowed);
     } else {
-      var $x_1 = $m_s_meta_Template$().HG($m_sci_Nil$(), $m_sci_Nil$(), self, body);
+      var $x_1 = $m_s_meta_Template$().HH($m_sci_Nil$(), $m_sci_Nil$(), self, body);
     }
   } else {
     var $x_1 = this.QA($m_sci_Nil$(), (new $c_s_meta_classifiers_Api$XtensionClassifiable($m_s_meta_classifiers_package$(), this.b.k.o, null).v($m_s_meta_tokens_Token$Colon$sharedClassifier$()) ? $m_sci_Nil$() : this.QB(afterExtend)), enumCaseAllowed, secondaryConstructorAllowed);
@@ -23337,7 +23337,7 @@ $p.a5t = (function(afterExtend, enumCaseAllowed, secondaryConstructorAllowed) {
 $p.aac = (function(tree) {
   return ($is_s_meta_internal_trees_Quasi(tree) ? tree : ($is_s_meta_Defn$Val(tree) ? tree : ($is_s_meta_Defn$Var(tree) ? tree : ($is_s_meta_Defn$Type(tree) ? tree : $f_s_meta_internal_parsers_Reporter__syntaxError__T__s_meta_inputs_Position__E(this.a2(), "not a valid early definition", $f_s_meta_internal_trees_InternalTree__pos__s_meta_inputs_Position(tree))))));
 });
-$p.Bo = (function(owner) {
+$p.Bp = (function(owner) {
   var start = this.J();
   var end = this.J();
   var $x_4 = start.ay();
@@ -23382,7 +23382,7 @@ $p.Bo = (function(owner) {
       if ((x1$1 === null)) {
         throw new $c_s_MatchError(x1$1);
       }
-      var $x_1 = $m_s_meta_Template$().HG($m_sci_Nil$(), $m_sci_Nil$(), x1$1.av(), x1$1.a5());
+      var $x_1 = $m_s_meta_Template$().HH($m_sci_Nil$(), $m_sci_Nil$(), x1$1.av(), x1$1.a5());
     }
   }
   return this.R($x_4, $x_1, end.a0());
@@ -23576,17 +23576,17 @@ $p.aad = (function() {
 });
 $p.pJ = (function(statpf, errorMsg, evidence$28) {
   var buf = new $c_scm_ListBuffer();
-  this.Bn(buf, statpf, errorMsg, evidence$28);
+  this.Bo(buf, statpf, errorMsg, evidence$28);
   return buf.bl();
 });
-$p.Bn = (function(stats, statpf, errorMsg, evidence$29) {
+$p.Bo = (function(stats, statpf, errorMsg, evidence$29) {
   var evidence$3 = $m_s_meta_tokens_Token$Indentation$Indent$sharedClassifier$();
   var cond = new $c_s_meta_classifiers_Api$XtensionClassifiable($m_s_meta_classifiers_package$(), this.b.k.o, null).v(evidence$3);
   if (cond) {
     this.b.A();
   }
   var statpfAdd = statpf.pF(new $c_sjsr_AnonFunction1_$$Lambda$412915ce24663401f4bc24349a746e1dbd693dc1(((x$49$2) => stats.b8(x$49$2))));
-  while ((!new $c_s_meta_classifiers_Api$XtensionClassifiable($m_s_meta_classifiers_package$(), this.b.k.o, null).v(new $c_s_meta_internal_parsers_ScannerTokens$Classifiers$StatSeqEnd$$anon$17(this.aU.aY().Hv())))) {
+  while ((!new $c_s_meta_classifiers_Api$XtensionClassifiable($m_s_meta_classifiers_package$(), this.b.k.o, null).v(new $c_s_meta_internal_parsers_ScannerTokens$Classifiers$StatSeqEnd$$anon$17(this.aU.aY().Hw())))) {
     if ((!(!statpfAdd.M(this.b.k.o)))) {
       this.pf();
     } else if (new $c_s_meta_classifiers_Api$XtensionClassifiable($m_s_meta_classifiers_package$(), this.b.k.o, null).v(new $c_s_meta_internal_parsers_ScannerTokens$Classifiers$StatSep$$anon$22(this.aU.aY().ie()))) {
@@ -23621,12 +23621,12 @@ $p.IR = (function(enumCaseAllowed, secondaryConstructorAllowed) {
     var $x_1 = $p_s_meta_internal_parsers_ScalametaParser__selfEmpty__s_meta_Self(this);
   }
   var buf = new $c_scm_ListBuffer();
-  this.Bn(buf, new $c_s_meta_internal_parsers_ScalametaParser$$anonfun$templateStat$1(this, enumCaseAllowed, secondaryConstructorAllowed), "illegal start of definition", new $c_s_meta_internal_parsers_ScalametaParser$$anon$147(this));
+  this.Bo(buf, new $c_s_meta_internal_parsers_ScalametaParser$$anonfun$templateStat$1(this, enumCaseAllowed, secondaryConstructorAllowed), "illegal start of definition", new $c_s_meta_internal_parsers_ScalametaParser$$anon$147(this));
   return $ct_T2__O__O__(new $c_T2(), $x_1, buf.bl());
 });
 $p.Q0 = (function() {
   var buf = new $c_scm_ListBuffer();
-  while ((!new $c_s_meta_classifiers_Api$XtensionClassifiable($m_s_meta_classifiers_package$(), this.b.k.o, null).v(new $c_s_meta_internal_parsers_ScannerTokens$Classifiers$StatSeqEnd$$anon$17(this.aU.aY().Hv())))) {
+  while ((!new $c_s_meta_classifiers_Api$XtensionClassifiable($m_s_meta_classifiers_package$(), this.b.k.o, null).v(new $c_s_meta_internal_parsers_ScannerTokens$Classifiers$StatSeqEnd$$anon$17(this.aU.aY().Hw())))) {
     var this$4 = this.adb();
     if ((!this$4.g())) {
       buf.b8(this$4.B());
@@ -23745,7 +23745,7 @@ $p.a4c = (function(implicitMod) {
     $f_s_meta_internal_parsers_Reporter__syntaxError__T__s_meta_inputs_Position__E(this.a2(), "is not a valid block statement", $f_s_meta_internal_trees_InternalTree__pos__s_meta_inputs_Position(x1));
   }
 });
-$p.AH = (function(allowRepeated) {
+$p.AI = (function(allowRepeated) {
   var buf = new $c_scm_ListBuffer();
   while (((!new $c_s_meta_classifiers_Api$XtensionClassifiable($m_s_meta_classifiers_package$(), this.b.k.o, null).v(new $c_s_meta_internal_parsers_ScannerTokens$Classifiers$CaseDefEnd$$anon$18(this.aU.aY().Af()))) && (!this.b.h8()))) {
     var x1 = this.b.k.o;
@@ -23758,10 +23758,10 @@ $p.AH = (function(allowRepeated) {
     } else if ((x1 instanceof $c_s_meta_tokens_Token$KwImplicit)) {
       var implicitPos = this.b.k.bU;
       this.b.A();
-      if ((new $c_s_meta_classifiers_Api$XtensionClassifiable($m_s_meta_classifiers_package$(), this.b.k.o, null).v($m_s_meta_tokens_Token$Ident$sharedClassifier$()) && new $c_s_meta_classifiers_Api$XtensionClassifiable($m_s_meta_classifiers_package$(), this.b.k.o, null).eq(new $c_s_meta_internal_parsers_ScannerTokens$Classifiers$SoftModifier$$anon$7(this.aU.aY().Hu())))) {
+      if ((new $c_s_meta_classifiers_Api$XtensionClassifiable($m_s_meta_classifiers_package$(), this.b.k.o, null).v($m_s_meta_tokens_Token$Ident$sharedClassifier$()) && new $c_s_meta_classifiers_Api$XtensionClassifiable($m_s_meta_classifiers_package$(), this.b.k.o, null).eq(new $c_s_meta_internal_parsers_ScannerTokens$Classifiers$SoftModifier$$anon$7(this.aU.aY().Hv())))) {
         buf.b8(this.a3B(1));
       } else {
-        buf.b8(this.a4c(new $c_s_Some(this.R(implicitPos, $m_s_meta_Mod$Implicit$().Ay(), implicitPos))));
+        buf.b8(this.a4c(new $c_s_Some(this.R(implicitPos, $m_s_meta_Mod$Implicit$().Az(), implicitPos))));
       }
       if ((!new $c_s_meta_classifiers_Api$XtensionClassifiable($m_s_meta_classifiers_package$(), this.b.k.o, null).v(new $c_s_meta_internal_parsers_ScannerTokens$Classifiers$CaseDefEnd$$anon$18(this.aU.aY().Af())))) {
         this.pf();
@@ -23862,12 +23862,12 @@ $p.a4u = (function(statpf) {
   if (cond) {
     this.b.A();
   }
-  return this.R(start$1, (cond ? $m_s_meta_Pkg$Object$().a86($m_sci_Nil$(), this.gh(), this.Bo(this.a1k())) : $m_s_meta_Pkg$().Aw(this.PZ(), $p_s_meta_internal_parsers_ScalametaParser__packageBody$1__s_PartialFunction__sci_List(this, statpf))), end.a0());
+  return this.R(start$1, (cond ? $m_s_meta_Pkg$Object$().a86($m_sci_Nil$(), this.gh(), this.Bp(this.a1k())) : $m_s_meta_Pkg$().Ax(this.PZ(), $p_s_meta_internal_parsers_ScalametaParser__packageBody$1__s_PartialFunction__sci_List(this, statpf))), end.a0());
 });
 $p.a5f = (function() {
   var start = this.J();
   var end = this.J();
-  return this.R(start.ay(), this.a9f((this.ar.cf ? this.yl : this.DS)), end.a0());
+  return this.R(start.ay(), this.a9f((this.ar.cf ? this.yl : this.DT)), end.a0());
 });
 $p.a9f = (function(statpf) {
   var start = this.J();
@@ -23896,12 +23896,12 @@ $p.a9f = (function(statpf) {
       var x0 = refOpt.B();
       var $x_1 = $m_sci_Nil$();
       var end$1 = this.J();
-      var bracelessPackageStatsOpt = new $c_s_Some($x_1.d($ct_sjsr_WrappedVarArgs__sjs_js_Array__(new $c_sjsr_WrappedVarArgs(), [this.R(startPos, $m_s_meta_Pkg$().Aw(x0, $p_s_meta_internal_parsers_ScalametaParser__bracelessPackageStats$1__F1__scm_ListBuffer__s_PartialFunction__sci_List(this, new $c_sjsr_AnonFunction1_$$Lambda$412915ce24663401f4bc24349a746e1dbd693dc1(((x$2$1) => x$2$1)), buf, statpf)), end$1.a0())])));
+      var bracelessPackageStatsOpt = new $c_s_Some($x_1.d($ct_sjsr_WrappedVarArgs__sjs_js_Array__(new $c_sjsr_WrappedVarArgs(), [this.R(startPos, $m_s_meta_Pkg$().Ax(x0, $p_s_meta_internal_parsers_ScalametaParser__bracelessPackageStats$1__F1__scm_ListBuffer__s_PartialFunction__sci_List(this, new $c_sjsr_AnonFunction1_$$Lambda$412915ce24663401f4bc24349a746e1dbd693dc1(((x$2$1) => x$2$1)), buf, statpf)), end$1.a0())])));
     }
   } else {
     var bracelessPackageStatsOpt = $m_s_None$();
   }
-  return this.R($x_2, $m_s_meta_Source$().a8f((bracelessPackageStatsOpt.g() ? (this.Bn(buf, statpf, "illegal start of definition", new $c_s_meta_internal_parsers_ScalametaParser$$anon$159(this)), buf.bl()) : bracelessPackageStatsOpt.B())), end.a0());
+  return this.R($x_2, $m_s_meta_Source$().a8f((bracelessPackageStatsOpt.g() ? (this.Bo(buf, statpf, "illegal start of definition", new $c_s_meta_internal_parsers_ScalametaParser$$anon$159(this)), buf.bl()) : bracelessPackageStatsOpt.B())), end.a0());
 });
 $p.Qe = (function(NameLike$module$1) {
   return (NameLike$module$1.fF ? NameLike$module$1.fG : $p_s_meta_internal_parsers_ScalametaParser__NameLike$lzycompute$1__sr_LazyRef__s_meta_internal_parsers_ScalametaParser$NameLike$1$(this, NameLike$module$1));
@@ -24164,12 +24164,12 @@ $p.Qg = (function(t, dialect) {
       } else {
         if ($is_s_meta_Type$ApplyInfix(x1)) {
           queue.gb(x1.hi());
-          queue.gb(x1.fM());
+          queue.gb(x1.fN());
           continue;
         }
         if ($is_s_meta_Type$With(x1)) {
           queue.gb(x1.hi());
-          queue.gb(x1.fM());
+          queue.gb(x1.fN());
           continue;
         }
         if ($is_s_meta_Type$Repeated(x1)) {
@@ -24220,19 +24220,19 @@ function $m_s_meta_internal_parsers_ScalametaParser$() {
   return $n_s_meta_internal_parsers_ScalametaParser$;
 }
 function $p_s_meta_internal_parsers_ScalametaParser$AllowedName$__AllowedTermName$lzycompute$1__V($thiz) {
-  if (($thiz.DT === null)) {
-    $thiz.DT = new $c_s_meta_internal_parsers_ScalametaParser$AllowedName$AllowedTermName$($thiz);
+  if (($thiz.DU === null)) {
+    $thiz.DU = new $c_s_meta_internal_parsers_ScalametaParser$AllowedName$AllowedTermName$($thiz);
   }
 }
 function $p_s_meta_internal_parsers_ScalametaParser$AllowedName$__AllowedTypeName$lzycompute$1__V($thiz) {
-  if (($thiz.DU === null)) {
-    $thiz.DU = new $c_s_meta_internal_parsers_ScalametaParser$AllowedName$AllowedTypeName$($thiz);
+  if (($thiz.DV === null)) {
+    $thiz.DV = new $c_s_meta_internal_parsers_ScalametaParser$AllowedName$AllowedTypeName$($thiz);
   }
 }
 /** @constructor */
 function $c_s_meta_internal_parsers_ScalametaParser$AllowedName$(outer) {
-  this.DT = null;
   this.DU = null;
+  this.DV = null;
 }
 $p = $c_s_meta_internal_parsers_ScalametaParser$AllowedName$.prototype = new $h_O();
 $p.constructor = $c_s_meta_internal_parsers_ScalametaParser$AllowedName$;
@@ -24241,16 +24241,16 @@ function $h_s_meta_internal_parsers_ScalametaParser$AllowedName$() {
 }
 $h_s_meta_internal_parsers_ScalametaParser$AllowedName$.prototype = $p;
 $p.a6y = (function() {
-  if ((this.DT === null)) {
+  if ((this.DU === null)) {
     $p_s_meta_internal_parsers_ScalametaParser$AllowedName$__AllowedTermName$lzycompute$1__V(this);
   }
-  return this.DT;
+  return this.DU;
 });
 $p.a6z = (function() {
-  if ((this.DU === null)) {
+  if ((this.DV === null)) {
     $p_s_meta_internal_parsers_ScalametaParser$AllowedName$__AllowedTypeName$lzycompute$1__V(this);
   }
-  return this.DU;
+  return this.DV;
 });
 var $d_s_meta_internal_parsers_ScalametaParser$AllowedName$ = new $TypeData().i($c_s_meta_internal_parsers_ScalametaParser$AllowedName$, "scala.meta.internal.parsers.ScalametaParser$AllowedName$", ({
   Bp: 1
@@ -24335,7 +24335,7 @@ $p.pE = (function(stack, curr, currEnd, op) {
   var leftAssoc = (op.g() || new $c_s_meta_internal_trees_package$XtensionTreesName(op.B()).PF());
   if ($p_s_meta_internal_parsers_ScalametaParser$InfixContext__samePrecedence$1__I__sci_List__Z(this, opPrecedence, stack)) {
     var this$3 = this.h1;
-    var op$1 = this.hh.q().Bc();
+    var op$1 = this.hh.q().Bd();
     if ((new $c_s_meta_internal_trees_package$XtensionTreesName(op$1).PF() !== leftAssoc)) {
       $f_s_meta_internal_parsers_Reporter__syntaxError__T__s_meta_inputs_Position__E(this$3.a2(), "left- and right-associative operators with same precedence may not be mixed", $f_s_meta_internal_trees_InternalTree__pos__s_meta_inputs_Position(op$1));
     }
@@ -24343,10 +24343,10 @@ $p.pE = (function(stack, curr, currEnd, op) {
   return $p_s_meta_internal_parsers_ScalametaParser$InfixContext__loop$5__O__s_meta_internal_parsers_EndPos__Z__I__sci_List__O(this, curr, currEnd, leftAssoc, opPrecedence, stack);
 });
 function $f_s_meta_internal_parsers_ScalametaParser$InfixContext$Unfinished__precedence__I($thiz) {
-  return new $c_s_meta_internal_trees_package$XtensionTreesName($thiz.Bc()).sv();
+  return new $c_s_meta_internal_trees_package$XtensionTreesName($thiz.Bd()).sv();
 }
 function $f_s_meta_internal_parsers_ScalametaParser$InfixContext$Unfinished__toString__T($thiz) {
-  return (((("[" + String($thiz.PP())) + " ") + $thiz.Bc()) + "]");
+  return (((("[" + String($thiz.PP())) + " ") + $thiz.Bd()) + "]");
 }
 function $f_s_meta_internal_parsers_ScalametaParser$MacroIdent__unapply__s_meta_tokens_Token__s_Option($thiz, token) {
   return (($thiz.a4X().ar.c1 && $f_s_meta_internal_parsers_NestedContext__isInside__Z($m_s_meta_internal_parsers_QuotedSpliceContext$())) ? $thiz.a3A(token) : $m_s_None$());
@@ -24539,7 +24539,7 @@ function $p_s_meta_internal_parsers_ScalametaParser$PatternContextSensitive__tup
       while (true) {
         var x1 = $thiz.am().b.k.o;
         if ((x1 instanceof $c_s_meta_tokens_Token$Ellipsis)) {
-          var $x_1 = $thiz.am().AR(x1, new $c_s_meta_internal_parsers_ScalametaParser$PatternContextSensitive$$anon$15($thiz));
+          var $x_1 = $thiz.am().AS(x1, new $c_s_meta_internal_parsers_ScalametaParser$PatternContextSensitive$$anon$15($thiz));
           break;
         }
         if ((x1 instanceof $c_s_meta_tokens_Token$Unquote)) {
@@ -24942,7 +24942,7 @@ function $f_s_meta_internal_parsers_ScalametaParser$PatternContextSensitive__sim
     }
     if ((rc32 && $thiz.am().ar.bK)) {
       $thiz.am().b.A();
-      var res = $m_s_meta_Type$AnonymousParam$().HF($m_s_None$());
+      var res = $m_s_meta_Type$AnonymousParam$().HG($m_s_None$());
       break matchEnd34;
     }
     if (rc32) {
@@ -24965,7 +24965,7 @@ function $f_s_meta_internal_parsers_ScalametaParser$PatternContextSensitive__sim
       if ((!o46.g())) {
         if (((o46.B() === "*") && ((!inMatchType) && $thiz.am().ar.c2))) {
           $thiz.am().b.A();
-          var res = $m_s_meta_Type$AnonymousParam$().HF($m_s_None$());
+          var res = $m_s_meta_Type$AnonymousParam$().HG($m_s_None$());
           break matchEnd34;
         }
       }
@@ -25423,7 +25423,7 @@ function $p_s_meta_internal_parsers_ScalametaParser$PatternContextSensitive__gat
   }
 }
 function $p_s_meta_internal_parsers_ScalametaParser$PatternContextSensitive__canAddBracesRefinement$1__Z__Z($thiz, wasLF$1) {
-  return (((!$thiz.am().ar.bm) || (!wasLF$1)) || ($thiz.am().b.AP() > $thiz.am().b.ad5()));
+  return (((!$thiz.am().ar.bm) || (!wasLF$1)) || ($thiz.am().b.AQ() > $thiz.am().b.ad5()));
 }
 function $p_s_meta_internal_parsers_ScalametaParser$PatternContextSensitive__wildcardType$1__s_meta_Type($thiz) {
   $thiz.am().b.A();
@@ -25431,7 +25431,7 @@ function $p_s_meta_internal_parsers_ScalametaParser$PatternContextSensitive__wil
 }
 function $p_s_meta_internal_parsers_ScalametaParser$PatternContextSensitive__anonymousParamWithVariant$1__T__I__s_meta_Type($thiz, value, startPos$4) {
   var variant = ((value.charCodeAt(0) === 43) ? $m_s_meta_Mod$Covariant$().a2c() : $m_s_meta_Mod$Contravariant$().a2b());
-  return $m_s_meta_Type$AnonymousParam$().HF(new $c_s_Some($thiz.am().R(startPos$4, variant, startPos$4)));
+  return $m_s_meta_Type$AnonymousParam$().HG(new $c_s_Some($thiz.am().R(startPos$4, variant, startPos$4)));
 }
 function $p_s_meta_internal_parsers_ScalametaParser$PatternContextSensitive__setPos$1__s_meta_Type__s_meta_Type__s_meta_Type($thiz, outerTpe, innerTpe) {
   return ((innerTpe === outerTpe) ? outerTpe : new $c_s_meta_internal_trees_InternalTreeXtensions$XtensionOriginTree($m_s_meta_Tree$(), innerTpe).bE($f_s_meta_internal_trees_InternalTree__origin__s_meta_internal_trees_Origin(outerTpe)));
@@ -25508,7 +25508,7 @@ function $p_s_meta_internal_parsers_ScalametaParser$PatternContextSensitive__loo
       }
     }
     if ($is_s_meta_Type$ApplyInfix(outerTpe)) {
-      var o49 = (((outerTpe !== null) && (outerTpe instanceof $c_s_meta_Type$ApplyInfix$TypeApplyInfixImpl)) ? new $c_s_Some(new $c_T3(outerTpe.hi(), outerTpe.my(), outerTpe.fM())) : $m_s_None$());
+      var o49 = (((outerTpe !== null) && (outerTpe instanceof $c_s_meta_Type$ApplyInfix$TypeApplyInfixImpl)) ? new $c_s_Some(new $c_T3(outerTpe.hi(), outerTpe.my(), outerTpe.fN())) : $m_s_None$());
       if ((!o49.g())) {
         var lhs = o49.B().mQ;
         var op = o49.B().lE;
@@ -25605,7 +25605,7 @@ function $p_s_meta_internal_parsers_ScalametaParser$PatternContextSensitive__loo
       }
     }
     if ($is_s_meta_Type$With(outerTpe)) {
-      var o59 = (((outerTpe !== null) && (outerTpe instanceof $c_s_meta_Type$With$TypeWithImpl)) ? new $c_s_Some($ct_T2__O__O__(new $c_T2(), outerTpe.hi(), outerTpe.fM())) : $m_s_None$());
+      var o59 = (((outerTpe !== null) && (outerTpe instanceof $c_s_meta_Type$With$TypeWithImpl)) ? new $c_s_Some($ct_T2__O__O__(new $c_T2(), outerTpe.hi(), outerTpe.fN())) : $m_s_None$());
       if ((!o59.g())) {
         var lhs$2 = o59.B().av();
         var rhs$2 = o59.B().a5();
@@ -25614,7 +25614,7 @@ function $p_s_meta_internal_parsers_ScalametaParser$PatternContextSensitive__loo
       }
     }
     if ($is_s_meta_Type$Refine(outerTpe)) {
-      var o61 = (((outerTpe !== null) && (outerTpe instanceof $c_s_meta_Type$Refine$TypeRefineImpl)) ? new $c_s_Some($ct_T2__O__O__(new $c_T2(), outerTpe.Bq(), outerTpe.bp())) : $m_s_None$());
+      var o61 = (((outerTpe !== null) && (outerTpe instanceof $c_s_meta_Type$Refine$TypeRefineImpl)) ? new $c_s_Some($ct_T2__O__O__(new $c_T2(), outerTpe.Br(), outerTpe.bp())) : $m_s_None$());
       if ((!o61.g())) {
         var tpe = o61.B().av();
         var stats = o61.B().a5();
@@ -25645,7 +25645,7 @@ function $p_s_meta_internal_parsers_ScalametaParser$PatternContextSensitive__loo
       break matchEnd36;
     }
     if ($is_s_meta_Type$AnonymousParam(outerTpe)) {
-      var $x_1 = $m_s_meta_Type$AnonymousParam$().HF(outerTpe.Bv());
+      var $x_1 = $m_s_meta_Type$AnonymousParam$().HG(outerTpe.Bw());
       break matchEnd36;
     }
     if ($is_s_meta_Type$Placeholder(outerTpe)) {
@@ -25667,22 +25667,22 @@ function $f_s_meta_internal_parsers_ScalametaParser$TemplateOwner__isTrait__Z($t
   return ($thiz === $thiz.o0().Oc());
 }
 function $f_s_meta_internal_parsers_ScalametaParser$TemplateOwner__isEnum__Z($thiz) {
-  return ($thiz === $thiz.o0().Ht());
+  return ($thiz === $thiz.o0().Hu());
 }
 function $p_s_meta_internal_parsers_ScannerTokens__Implicits$lzycompute$1__V($thiz) {
-  if (($thiz.DY === null)) {
-    $thiz.DY = new $c_s_meta_internal_parsers_ScannerTokens$Implicits$($thiz);
+  if (($thiz.DZ === null)) {
+    $thiz.DZ = new $c_s_meta_internal_parsers_ScannerTokens$Implicits$($thiz);
   }
 }
 function $p_s_meta_internal_parsers_ScannerTokens__Classifiers$lzycompute$1__V($thiz) {
-  if (($thiz.DX === null)) {
-    $thiz.DX = new $c_s_meta_internal_parsers_ScannerTokens$Classifiers$($thiz);
+  if (($thiz.DY === null)) {
+    $thiz.DY = new $c_s_meta_internal_parsers_ScannerTokens$Classifiers$($thiz);
   }
 }
 /** @constructor */
 function $c_s_meta_internal_parsers_ScannerTokens(tokens, input, dialect) {
+  this.DZ = null;
   this.DY = null;
-  this.DX = null;
   this.dV = null;
   this.le = null;
   this.Zi = null;
@@ -25712,16 +25712,16 @@ function $h_s_meta_internal_parsers_ScannerTokens() {
 }
 $h_s_meta_internal_parsers_ScannerTokens.prototype = $p;
 $p.d6 = (function() {
-  if ((this.DY === null)) {
+  if ((this.DZ === null)) {
     $p_s_meta_internal_parsers_ScannerTokens__Implicits$lzycompute$1__V(this);
   }
-  return this.DY;
+  return this.DZ;
 });
 $p.aY = (function() {
-  if ((this.DX === null)) {
+  if ((this.DY === null)) {
     $p_s_meta_internal_parsers_ScannerTokens__Classifiers$lzycompute$1__V(this);
   }
-  return this.DX;
+  return this.DY;
 });
 $p.mC = (function(token) {
   while (true) {
@@ -25786,145 +25786,145 @@ function $m_s_meta_internal_parsers_ScannerTokens$() {
   return $n_s_meta_internal_parsers_ScannerTokens$;
 }
 function $p_s_meta_internal_parsers_ScannerTokens$Classifiers$__Wildcard$lzycompute$1__V($thiz) {
-  if (($thiz.El === null)) {
-    $thiz.El = new $c_s_meta_internal_parsers_ScannerTokens$Classifiers$Wildcard$($thiz);
+  if (($thiz.Em === null)) {
+    $thiz.Em = new $c_s_meta_internal_parsers_ScannerTokens$Classifiers$Wildcard$($thiz);
   }
 }
 function $p_s_meta_internal_parsers_ScannerTokens$Classifiers$__TypeIntro$lzycompute$1__V($thiz) {
-  if (($thiz.Ek === null)) {
-    $thiz.Ek = new $c_s_meta_internal_parsers_ScannerTokens$Classifiers$TypeIntro$($thiz);
+  if (($thiz.El === null)) {
+    $thiz.El = new $c_s_meta_internal_parsers_ScannerTokens$Classifiers$TypeIntro$($thiz);
   }
 }
 function $p_s_meta_internal_parsers_ScannerTokens$Classifiers$__EndMarkerWord$lzycompute$1__V($thiz) {
-  if (($thiz.E8 === null)) {
-    $thiz.E8 = new $c_s_meta_internal_parsers_ScannerTokens$Classifiers$EndMarkerWord$($thiz);
+  if (($thiz.E9 === null)) {
+    $thiz.E9 = new $c_s_meta_internal_parsers_ScannerTokens$Classifiers$EndMarkerWord$($thiz);
   }
 }
 function $p_s_meta_internal_parsers_ScannerTokens$Classifiers$__StopScanToken$lzycompute$1__V($thiz) {
-  if (($thiz.Ei === null)) {
-    $thiz.Ei = new $c_s_meta_internal_parsers_ScannerTokens$Classifiers$StopScanToken$($thiz);
+  if (($thiz.Ej === null)) {
+    $thiz.Ej = new $c_s_meta_internal_parsers_ScannerTokens$Classifiers$StopScanToken$($thiz);
   }
 }
 function $p_s_meta_internal_parsers_ScannerTokens$Classifiers$__EndMarkerIntro$lzycompute$1__V($thiz) {
-  if (($thiz.E7 === null)) {
-    $thiz.E7 = new $c_s_meta_internal_parsers_ScannerTokens$Classifiers$EndMarkerIntro$($thiz);
+  if (($thiz.E8 === null)) {
+    $thiz.E8 = new $c_s_meta_internal_parsers_ScannerTokens$Classifiers$EndMarkerIntro$($thiz);
   }
 }
 function $p_s_meta_internal_parsers_ScannerTokens$Classifiers$__CanContinueOnNextLine$lzycompute$1__V($thiz) {
-  if (($thiz.DZ === null)) {
-    $thiz.DZ = new $c_s_meta_internal_parsers_ScannerTokens$Classifiers$CanContinueOnNextLine$($thiz);
+  if (($thiz.E0 === null)) {
+    $thiz.E0 = new $c_s_meta_internal_parsers_ScannerTokens$Classifiers$CanContinueOnNextLine$($thiz);
   }
 }
 function $p_s_meta_internal_parsers_ScannerTokens$Classifiers$__ExprIntro$lzycompute$1__V($thiz) {
-  if (($thiz.E9 === null)) {
-    $thiz.E9 = new $c_s_meta_internal_parsers_ScannerTokens$Classifiers$ExprIntro$($thiz);
+  if (($thiz.Ea === null)) {
+    $thiz.Ea = new $c_s_meta_internal_parsers_ScannerTokens$Classifiers$ExprIntro$($thiz);
   }
 }
 function $p_s_meta_internal_parsers_ScannerTokens$Classifiers$__SoftModifier$lzycompute$1__V($thiz) {
-  if (($thiz.Ef === null)) {
-    $thiz.Ef = new $c_s_meta_internal_parsers_ScannerTokens$Classifiers$SoftModifier$($thiz);
+  if (($thiz.Eg === null)) {
+    $thiz.Eg = new $c_s_meta_internal_parsers_ScannerTokens$Classifiers$SoftModifier$($thiz);
   }
 }
 function $p_s_meta_internal_parsers_ScannerTokens$Classifiers$__InlineMatchMod$lzycompute$1__V($thiz) {
-  if (($thiz.Ea === null)) {
-    $thiz.Ea = new $c_s_meta_internal_parsers_ScannerTokens$Classifiers$InlineMatchMod$($thiz);
+  if (($thiz.Eb === null)) {
+    $thiz.Eb = new $c_s_meta_internal_parsers_ScannerTokens$Classifiers$InlineMatchMod$($thiz);
   }
 }
 function $p_s_meta_internal_parsers_ScannerTokens$Classifiers$__CaseIntro$lzycompute$1__V($thiz) {
-  if (($thiz.E4 === null)) {
-    $thiz.E4 = new $c_s_meta_internal_parsers_ScannerTokens$Classifiers$CaseIntro$($thiz);
+  if (($thiz.E5 === null)) {
+    $thiz.E5 = new $c_s_meta_internal_parsers_ScannerTokens$Classifiers$CaseIntro$($thiz);
   }
 }
 function $p_s_meta_internal_parsers_ScannerTokens$Classifiers$__DefIntro$lzycompute$1__V($thiz) {
-  if (($thiz.E6 === null)) {
-    $thiz.E6 = new $c_s_meta_internal_parsers_ScannerTokens$Classifiers$DefIntro$($thiz);
+  if (($thiz.E7 === null)) {
+    $thiz.E7 = new $c_s_meta_internal_parsers_ScannerTokens$Classifiers$DefIntro$($thiz);
   }
 }
 function $p_s_meta_internal_parsers_ScannerTokens$Classifiers$__TemplateIntro$lzycompute$1__V($thiz) {
-  if (($thiz.Ej === null)) {
-    $thiz.Ej = new $c_s_meta_internal_parsers_ScannerTokens$Classifiers$TemplateIntro$($thiz);
+  if (($thiz.Ek === null)) {
+    $thiz.Ek = new $c_s_meta_internal_parsers_ScannerTokens$Classifiers$TemplateIntro$($thiz);
   }
 }
 function $p_s_meta_internal_parsers_ScannerTokens$Classifiers$__DclIntro$lzycompute$1__V($thiz) {
-  if (($thiz.E5 === null)) {
-    $thiz.E5 = new $c_s_meta_internal_parsers_ScannerTokens$Classifiers$DclIntro$($thiz);
+  if (($thiz.E6 === null)) {
+    $thiz.E6 = new $c_s_meta_internal_parsers_ScannerTokens$Classifiers$DclIntro$($thiz);
   }
 }
 function $p_s_meta_internal_parsers_ScannerTokens$Classifiers$__KwExtension$lzycompute$1__V($thiz) {
-  if (($thiz.Eb === null)) {
-    $thiz.Eb = new $c_s_meta_internal_parsers_ScannerTokens$Classifiers$KwExtension$($thiz);
+  if (($thiz.Ec === null)) {
+    $thiz.Ec = new $c_s_meta_internal_parsers_ScannerTokens$Classifiers$KwExtension$($thiz);
   }
 }
 function $p_s_meta_internal_parsers_ScannerTokens$Classifiers$__Modifier$lzycompute$1__V($thiz) {
-  if (($thiz.Ec === null)) {
-    $thiz.Ec = new $c_s_meta_internal_parsers_ScannerTokens$Classifiers$Modifier$($thiz);
+  if (($thiz.Ed === null)) {
+    $thiz.Ed = new $c_s_meta_internal_parsers_ScannerTokens$Classifiers$Modifier$($thiz);
   }
 }
 function $p_s_meta_internal_parsers_ScannerTokens$Classifiers$__NonParamsModifier$lzycompute$1__V($thiz) {
-  if (($thiz.Ed === null)) {
-    $thiz.Ed = new $c_s_meta_internal_parsers_ScannerTokens$Classifiers$NonParamsModifier$($thiz);
+  if (($thiz.Ee === null)) {
+    $thiz.Ee = new $c_s_meta_internal_parsers_ScannerTokens$Classifiers$NonParamsModifier$($thiz);
   }
 }
 function $p_s_meta_internal_parsers_ScannerTokens$Classifiers$__NonlocalModifier$lzycompute$1__V($thiz) {
-  if (($thiz.Ee === null)) {
-    $thiz.Ee = new $c_s_meta_internal_parsers_ScannerTokens$Classifiers$NonlocalModifier$($thiz);
+  if (($thiz.Ef === null)) {
+    $thiz.Ef = new $c_s_meta_internal_parsers_ScannerTokens$Classifiers$NonlocalModifier$($thiz);
   }
 }
 function $p_s_meta_internal_parsers_ScannerTokens$Classifiers$__StatSeqEnd$lzycompute$1__V($thiz) {
-  if (($thiz.Eh === null)) {
-    $thiz.Eh = new $c_s_meta_internal_parsers_ScannerTokens$Classifiers$StatSeqEnd$($thiz);
+  if (($thiz.Ei === null)) {
+    $thiz.Ei = new $c_s_meta_internal_parsers_ScannerTokens$Classifiers$StatSeqEnd$($thiz);
   }
 }
 function $p_s_meta_internal_parsers_ScannerTokens$Classifiers$__CaseDefEnd$lzycompute$1__V($thiz) {
-  if (($thiz.E3 === null)) {
-    $thiz.E3 = new $c_s_meta_internal_parsers_ScannerTokens$Classifiers$CaseDefEnd$($thiz);
+  if (($thiz.E4 === null)) {
+    $thiz.E4 = new $c_s_meta_internal_parsers_ScannerTokens$Classifiers$CaseDefEnd$($thiz);
   }
 }
 function $p_s_meta_internal_parsers_ScannerTokens$Classifiers$__CanStartIndent$lzycompute$1__V($thiz) {
-  if (($thiz.E1 === null)) {
-    $thiz.E1 = new $c_s_meta_internal_parsers_ScannerTokens$Classifiers$CanStartIndent$($thiz);
+  if (($thiz.E2 === null)) {
+    $thiz.E2 = new $c_s_meta_internal_parsers_ScannerTokens$Classifiers$CanStartIndent$($thiz);
   }
 }
 function $p_s_meta_internal_parsers_ScannerTokens$Classifiers$__CantStartStat$lzycompute$1__V($thiz) {
-  if (($thiz.E2 === null)) {
-    $thiz.E2 = new $c_s_meta_internal_parsers_ScannerTokens$Classifiers$CantStartStat$($thiz);
+  if (($thiz.E3 === null)) {
+    $thiz.E3 = new $c_s_meta_internal_parsers_ScannerTokens$Classifiers$CantStartStat$($thiz);
   }
 }
 function $p_s_meta_internal_parsers_ScannerTokens$Classifiers$__CanEndStat$lzycompute$1__V($thiz) {
-  if (($thiz.E0 === null)) {
-    $thiz.E0 = new $c_s_meta_internal_parsers_ScannerTokens$Classifiers$CanEndStat$($thiz);
+  if (($thiz.E1 === null)) {
+    $thiz.E1 = new $c_s_meta_internal_parsers_ScannerTokens$Classifiers$CanEndStat$($thiz);
   }
 }
 function $p_s_meta_internal_parsers_ScannerTokens$Classifiers$__StatSep$lzycompute$1__V($thiz) {
-  if (($thiz.Eg === null)) {
-    $thiz.Eg = new $c_s_meta_internal_parsers_ScannerTokens$Classifiers$StatSep$($thiz);
+  if (($thiz.Eh === null)) {
+    $thiz.Eh = new $c_s_meta_internal_parsers_ScannerTokens$Classifiers$StatSep$($thiz);
   }
 }
 /** @constructor */
 function $c_s_meta_internal_parsers_ScannerTokens$Classifiers$(outer) {
+  this.Em = null;
   this.El = null;
-  this.Ek = null;
-  this.E8 = null;
-  this.Ei = null;
-  this.E7 = null;
-  this.DZ = null;
   this.E9 = null;
-  this.Ef = null;
-  this.Ea = null;
-  this.E4 = null;
-  this.E6 = null;
   this.Ej = null;
-  this.E5 = null;
+  this.E8 = null;
+  this.E0 = null;
+  this.Ea = null;
+  this.Eg = null;
   this.Eb = null;
+  this.E5 = null;
+  this.E7 = null;
+  this.Ek = null;
+  this.E6 = null;
   this.Ec = null;
   this.Ed = null;
   this.Ee = null;
-  this.Eh = null;
+  this.Ef = null;
+  this.Ei = null;
+  this.E4 = null;
+  this.E2 = null;
   this.E3 = null;
   this.E1 = null;
-  this.E2 = null;
-  this.E0 = null;
-  this.Eg = null;
+  this.Eh = null;
   this.dm = null;
   this.eJ = null;
   if ((outer === null)) {
@@ -25940,142 +25940,142 @@ function $h_s_meta_internal_parsers_ScannerTokens$Classifiers$() {
 }
 $h_s_meta_internal_parsers_ScannerTokens$Classifiers$.prototype = $p;
 $p.Og = (function() {
-  if ((this.El === null)) {
+  if ((this.Em === null)) {
     $p_s_meta_internal_parsers_ScannerTokens$Classifiers$__Wildcard$lzycompute$1__V(this);
+  }
+  return this.Em;
+});
+$p.Of = (function() {
+  if ((this.El === null)) {
+    $p_s_meta_internal_parsers_ScannerTokens$Classifiers$__TypeIntro$lzycompute$1__V(this);
   }
   return this.El;
 });
-$p.Of = (function() {
-  if ((this.Ek === null)) {
-    $p_s_meta_internal_parsers_ScannerTokens$Classifiers$__TypeIntro$lzycompute$1__V(this);
-  }
-  return this.Ek;
-});
 $p.a1c = (function() {
-  if ((this.E8 === null)) {
-    $p_s_meta_internal_parsers_ScannerTokens$Classifiers$__EndMarkerWord$lzycompute$1__V(this);
-  }
-  return this.E8;
-});
-$p.a1n = (function() {
-  if ((this.Ei === null)) {
-    $p_s_meta_internal_parsers_ScannerTokens$Classifiers$__StopScanToken$lzycompute$1__V(this);
-  }
-  return this.Ei;
-});
-$p.iV = (function() {
-  if ((this.E7 === null)) {
-    $p_s_meta_internal_parsers_ScannerTokens$Classifiers$__EndMarkerIntro$lzycompute$1__V(this);
-  }
-  return this.E7;
-});
-$p.a19 = (function() {
-  if ((this.DZ === null)) {
-    $p_s_meta_internal_parsers_ScannerTokens$Classifiers$__CanContinueOnNextLine$lzycompute$1__V(this);
-  }
-  return this.DZ;
-});
-$p.md = (function() {
   if ((this.E9 === null)) {
-    $p_s_meta_internal_parsers_ScannerTokens$Classifiers$__ExprIntro$lzycompute$1__V(this);
+    $p_s_meta_internal_parsers_ScannerTokens$Classifiers$__EndMarkerWord$lzycompute$1__V(this);
   }
   return this.E9;
 });
-$p.Hu = (function() {
-  if ((this.Ef === null)) {
-    $p_s_meta_internal_parsers_ScannerTokens$Classifiers$__SoftModifier$lzycompute$1__V(this);
-  }
-  return this.Ef;
-});
-$p.a1g = (function() {
-  if ((this.Ea === null)) {
-    $p_s_meta_internal_parsers_ScannerTokens$Classifiers$__InlineMatchMod$lzycompute$1__V(this);
-  }
-  return this.Ea;
-});
-$p.s0 = (function() {
-  if ((this.E4 === null)) {
-    $p_s_meta_internal_parsers_ScannerTokens$Classifiers$__CaseIntro$lzycompute$1__V(this);
-  }
-  return this.E4;
-});
-$p.iU = (function() {
-  if ((this.E6 === null)) {
-    $p_s_meta_internal_parsers_ScannerTokens$Classifiers$__DefIntro$lzycompute$1__V(this);
-  }
-  return this.E6;
-});
-$p.Oe = (function() {
+$p.a1n = (function() {
   if ((this.Ej === null)) {
-    $p_s_meta_internal_parsers_ScannerTokens$Classifiers$__TemplateIntro$lzycompute$1__V(this);
+    $p_s_meta_internal_parsers_ScannerTokens$Classifiers$__StopScanToken$lzycompute$1__V(this);
   }
   return this.Ej;
 });
-$p.Ah = (function() {
-  if ((this.E5 === null)) {
-    $p_s_meta_internal_parsers_ScannerTokens$Classifiers$__DclIntro$lzycompute$1__V(this);
+$p.iV = (function() {
+  if ((this.E8 === null)) {
+    $p_s_meta_internal_parsers_ScannerTokens$Classifiers$__EndMarkerIntro$lzycompute$1__V(this);
   }
-  return this.E5;
+  return this.E8;
 });
-$p.a1h = (function() {
-  if ((this.Eb === null)) {
-    $p_s_meta_internal_parsers_ScannerTokens$Classifiers$__KwExtension$lzycompute$1__V(this);
-  }
-  return this.Eb;
-});
-$p.pe = (function() {
-  if ((this.Ec === null)) {
-    $p_s_meta_internal_parsers_ScannerTokens$Classifiers$__Modifier$lzycompute$1__V(this);
-  }
-  return this.Ec;
-});
-$p.a6Z = (function() {
-  if ((this.Ed === null)) {
-    $p_s_meta_internal_parsers_ScannerTokens$Classifiers$__NonParamsModifier$lzycompute$1__V(this);
-  }
-  return this.Ed;
-});
-$p.a1j = (function() {
-  if ((this.Ee === null)) {
-    $p_s_meta_internal_parsers_ScannerTokens$Classifiers$__NonlocalModifier$lzycompute$1__V(this);
-  }
-  return this.Ee;
-});
-$p.Hv = (function() {
-  if ((this.Eh === null)) {
-    $p_s_meta_internal_parsers_ScannerTokens$Classifiers$__StatSeqEnd$lzycompute$1__V(this);
-  }
-  return this.Eh;
-});
-$p.Af = (function() {
-  if ((this.E3 === null)) {
-    $p_s_meta_internal_parsers_ScannerTokens$Classifiers$__CaseDefEnd$lzycompute$1__V(this);
-  }
-  return this.E3;
-});
-$p.a1a = (function() {
-  if ((this.E1 === null)) {
-    $p_s_meta_internal_parsers_ScannerTokens$Classifiers$__CanStartIndent$lzycompute$1__V(this);
-  }
-  return this.E1;
-});
-$p.Hr = (function() {
-  if ((this.E2 === null)) {
-    $p_s_meta_internal_parsers_ScannerTokens$Classifiers$__CantStartStat$lzycompute$1__V(this);
-  }
-  return this.E2;
-});
-$p.O3 = (function() {
+$p.a19 = (function() {
   if ((this.E0 === null)) {
-    $p_s_meta_internal_parsers_ScannerTokens$Classifiers$__CanEndStat$lzycompute$1__V(this);
+    $p_s_meta_internal_parsers_ScannerTokens$Classifiers$__CanContinueOnNextLine$lzycompute$1__V(this);
   }
   return this.E0;
 });
-$p.ie = (function() {
+$p.md = (function() {
+  if ((this.Ea === null)) {
+    $p_s_meta_internal_parsers_ScannerTokens$Classifiers$__ExprIntro$lzycompute$1__V(this);
+  }
+  return this.Ea;
+});
+$p.Hv = (function() {
   if ((this.Eg === null)) {
-    $p_s_meta_internal_parsers_ScannerTokens$Classifiers$__StatSep$lzycompute$1__V(this);
+    $p_s_meta_internal_parsers_ScannerTokens$Classifiers$__SoftModifier$lzycompute$1__V(this);
   }
   return this.Eg;
+});
+$p.a1g = (function() {
+  if ((this.Eb === null)) {
+    $p_s_meta_internal_parsers_ScannerTokens$Classifiers$__InlineMatchMod$lzycompute$1__V(this);
+  }
+  return this.Eb;
+});
+$p.s0 = (function() {
+  if ((this.E5 === null)) {
+    $p_s_meta_internal_parsers_ScannerTokens$Classifiers$__CaseIntro$lzycompute$1__V(this);
+  }
+  return this.E5;
+});
+$p.iU = (function() {
+  if ((this.E7 === null)) {
+    $p_s_meta_internal_parsers_ScannerTokens$Classifiers$__DefIntro$lzycompute$1__V(this);
+  }
+  return this.E7;
+});
+$p.Oe = (function() {
+  if ((this.Ek === null)) {
+    $p_s_meta_internal_parsers_ScannerTokens$Classifiers$__TemplateIntro$lzycompute$1__V(this);
+  }
+  return this.Ek;
+});
+$p.Ah = (function() {
+  if ((this.E6 === null)) {
+    $p_s_meta_internal_parsers_ScannerTokens$Classifiers$__DclIntro$lzycompute$1__V(this);
+  }
+  return this.E6;
+});
+$p.a1h = (function() {
+  if ((this.Ec === null)) {
+    $p_s_meta_internal_parsers_ScannerTokens$Classifiers$__KwExtension$lzycompute$1__V(this);
+  }
+  return this.Ec;
+});
+$p.pe = (function() {
+  if ((this.Ed === null)) {
+    $p_s_meta_internal_parsers_ScannerTokens$Classifiers$__Modifier$lzycompute$1__V(this);
+  }
+  return this.Ed;
+});
+$p.a6Z = (function() {
+  if ((this.Ee === null)) {
+    $p_s_meta_internal_parsers_ScannerTokens$Classifiers$__NonParamsModifier$lzycompute$1__V(this);
+  }
+  return this.Ee;
+});
+$p.a1j = (function() {
+  if ((this.Ef === null)) {
+    $p_s_meta_internal_parsers_ScannerTokens$Classifiers$__NonlocalModifier$lzycompute$1__V(this);
+  }
+  return this.Ef;
+});
+$p.Hw = (function() {
+  if ((this.Ei === null)) {
+    $p_s_meta_internal_parsers_ScannerTokens$Classifiers$__StatSeqEnd$lzycompute$1__V(this);
+  }
+  return this.Ei;
+});
+$p.Af = (function() {
+  if ((this.E4 === null)) {
+    $p_s_meta_internal_parsers_ScannerTokens$Classifiers$__CaseDefEnd$lzycompute$1__V(this);
+  }
+  return this.E4;
+});
+$p.a1a = (function() {
+  if ((this.E2 === null)) {
+    $p_s_meta_internal_parsers_ScannerTokens$Classifiers$__CanStartIndent$lzycompute$1__V(this);
+  }
+  return this.E2;
+});
+$p.Hs = (function() {
+  if ((this.E3 === null)) {
+    $p_s_meta_internal_parsers_ScannerTokens$Classifiers$__CantStartStat$lzycompute$1__V(this);
+  }
+  return this.E3;
+});
+$p.O3 = (function() {
+  if ((this.E1 === null)) {
+    $p_s_meta_internal_parsers_ScannerTokens$Classifiers$__CanEndStat$lzycompute$1__V(this);
+  }
+  return this.E1;
+});
+$p.ie = (function() {
+  if ((this.Eh === null)) {
+    $p_s_meta_internal_parsers_ScannerTokens$Classifiers$__StatSep$lzycompute$1__V(this);
+  }
+  return this.Eh;
 });
 var $d_s_meta_internal_parsers_ScannerTokens$Classifiers$ = new $TypeData().i($c_s_meta_internal_parsers_ScannerTokens$Classifiers$, "scala.meta.internal.parsers.ScannerTokens$Classifiers$", ({
   C4: 1
@@ -26102,10 +26102,10 @@ var $d_s_meta_internal_parsers_ScannerTokens$Classifiers$CanContinueOnNextLine$ 
 }));
 /** @constructor */
 function $c_s_meta_internal_parsers_ScannerTokens$Classifiers$CanEndStat$(outer) {
-  this.Em = null;
+  this.En = null;
   if ((outer === null)) {
   } else {
-    this.Em = outer;
+    this.En = outer;
   }
 }
 $p = $c_s_meta_internal_parsers_ScannerTokens$Classifiers$CanEndStat$.prototype = new $h_O();
@@ -26119,8 +26119,8 @@ $p.b6 = (function(token) {
     return true;
   } else {
     var $x_1 = $m_s_meta_classifiers_package$();
-    var this$2 = new $c_s_meta_internal_parsers_ScannerTokens$Implicits$XtensionTokenClass(this.Em.eJ.d6(), token);
-    return new $c_s_meta_classifiers_Api$XtensionClassifiable($x_1, this$2.cT.cS.mC(this$2.da), null).v(new $c_s_meta_internal_parsers_ScannerTokens$Classifiers$EndMarkerIntro$$anon$4(this.Em.iV()));
+    var this$2 = new $c_s_meta_internal_parsers_ScannerTokens$Implicits$XtensionTokenClass(this.En.eJ.d6(), token);
+    return new $c_s_meta_classifiers_Api$XtensionClassifiable($x_1, this$2.cT.cS.mC(this$2.da), null).v(new $c_s_meta_internal_parsers_ScannerTokens$Classifiers$EndMarkerIntro$$anon$4(this.En.iV()));
   }
 });
 var $d_s_meta_internal_parsers_ScannerTokens$Classifiers$CanEndStat$ = new $TypeData().i($c_s_meta_internal_parsers_ScannerTokens$Classifiers$CanEndStat$, "scala.meta.internal.parsers.ScannerTokens$Classifiers$CanEndStat$", ({
@@ -26211,10 +26211,10 @@ var $d_s_meta_internal_parsers_ScannerTokens$Classifiers$CaseDefEnd$ = new $Type
 }));
 /** @constructor */
 function $c_s_meta_internal_parsers_ScannerTokens$Classifiers$CaseIntro$(outer) {
-  this.En = null;
+  this.Eo = null;
   if ((outer === null)) {
   } else {
-    this.En = outer;
+    this.Eo = outer;
   }
 }
 $p = $c_s_meta_internal_parsers_ScannerTokens$Classifiers$CaseIntro$.prototype = new $h_O();
@@ -26225,8 +26225,8 @@ function $h_s_meta_internal_parsers_ScannerTokens$Classifiers$CaseIntro$() {
 $h_s_meta_internal_parsers_ScannerTokens$Classifiers$CaseIntro$.prototype = $p;
 $p.b6 = (function(token) {
   if (new $c_s_meta_classifiers_Api$XtensionClassifiable($m_s_meta_classifiers_package$(), token, null).v($m_s_meta_tokens_Token$KwCase$sharedClassifier$())) {
-    var $x_1 = this.En.eJ.d6();
-    var this$4 = new $c_s_meta_internal_parsers_ScannerTokens$Implicits$XtensionTokenClass(this.En.eJ.d6(), token);
+    var $x_1 = this.Eo.eJ.d6();
+    var this$4 = new $c_s_meta_internal_parsers_ScannerTokens$Implicits$XtensionTokenClass(this.Eo.eJ.d6(), token);
     return (!new $c_s_meta_internal_parsers_ScannerTokens$Implicits$XtensionTokenClass($x_1, this$4.cT.cS.hk(this$4.da)).PA());
   } else {
     return false;
@@ -26384,7 +26384,7 @@ function $h_s_meta_internal_parsers_ScannerTokens$Classifiers$ExprIntro$() {
 }
 $h_s_meta_internal_parsers_ScannerTokens$Classifiers$ExprIntro$.prototype = $p;
 $p.b6 = (function(token) {
-  return ((token instanceof $c_s_meta_tokens_Token$Ident) ? ((!new $c_s_meta_classifiers_Api$XtensionClassifiable($m_s_meta_classifiers_package$(), token, null).v(new $c_s_meta_internal_parsers_ScannerTokens$Classifiers$SoftModifier$$anon$7(this.yo.Hu()))) && (!new $c_s_meta_classifiers_Api$XtensionClassifiable($m_s_meta_classifiers_package$(), token, null).v(new $c_s_meta_internal_parsers_ScannerTokens$Classifiers$EndMarkerIntro$$anon$4(this.yo.iV())))) : (($is_s_meta_tokens_Token$Literal(token) || ((token instanceof $c_s_meta_tokens_Token$Interpolation$Id) || ((token instanceof $c_s_meta_tokens_Token$Xml$Start) || ((token instanceof $c_s_meta_tokens_Token$KwDo) || ((token instanceof $c_s_meta_tokens_Token$KwFor) || ((token instanceof $c_s_meta_tokens_Token$KwIf) || ((token instanceof $c_s_meta_tokens_Token$KwNew) || ((token instanceof $c_s_meta_tokens_Token$KwReturn) || ((token instanceof $c_s_meta_tokens_Token$KwSuper) || ((token instanceof $c_s_meta_tokens_Token$KwThis) || ((token instanceof $c_s_meta_tokens_Token$KwThrow) || ((token instanceof $c_s_meta_tokens_Token$KwTry) || ((token instanceof $c_s_meta_tokens_Token$KwWhile) || ((token instanceof $c_s_meta_tokens_Token$LeftParen) || ((token instanceof $c_s_meta_tokens_Token$LeftBrace) || ((token instanceof $c_s_meta_tokens_Token$Underscore) || ((token instanceof $c_s_meta_tokens_Token$Unquote) || ((token instanceof $c_s_meta_tokens_Token$MacroSplice) || ((token instanceof $c_s_meta_tokens_Token$MacroQuote) || (token instanceof $c_s_meta_tokens_Token$Indentation$Indent)))))))))))))))))))) || ((token instanceof $c_s_meta_tokens_Token$LeftBracket) && this.yo.eJ.le.cc)));
+  return ((token instanceof $c_s_meta_tokens_Token$Ident) ? ((!new $c_s_meta_classifiers_Api$XtensionClassifiable($m_s_meta_classifiers_package$(), token, null).v(new $c_s_meta_internal_parsers_ScannerTokens$Classifiers$SoftModifier$$anon$7(this.yo.Hv()))) && (!new $c_s_meta_classifiers_Api$XtensionClassifiable($m_s_meta_classifiers_package$(), token, null).v(new $c_s_meta_internal_parsers_ScannerTokens$Classifiers$EndMarkerIntro$$anon$4(this.yo.iV())))) : (($is_s_meta_tokens_Token$Literal(token) || ((token instanceof $c_s_meta_tokens_Token$Interpolation$Id) || ((token instanceof $c_s_meta_tokens_Token$Xml$Start) || ((token instanceof $c_s_meta_tokens_Token$KwDo) || ((token instanceof $c_s_meta_tokens_Token$KwFor) || ((token instanceof $c_s_meta_tokens_Token$KwIf) || ((token instanceof $c_s_meta_tokens_Token$KwNew) || ((token instanceof $c_s_meta_tokens_Token$KwReturn) || ((token instanceof $c_s_meta_tokens_Token$KwSuper) || ((token instanceof $c_s_meta_tokens_Token$KwThis) || ((token instanceof $c_s_meta_tokens_Token$KwThrow) || ((token instanceof $c_s_meta_tokens_Token$KwTry) || ((token instanceof $c_s_meta_tokens_Token$KwWhile) || ((token instanceof $c_s_meta_tokens_Token$LeftParen) || ((token instanceof $c_s_meta_tokens_Token$LeftBrace) || ((token instanceof $c_s_meta_tokens_Token$Underscore) || ((token instanceof $c_s_meta_tokens_Token$Unquote) || ((token instanceof $c_s_meta_tokens_Token$MacroSplice) || ((token instanceof $c_s_meta_tokens_Token$MacroQuote) || (token instanceof $c_s_meta_tokens_Token$Indentation$Indent)))))))))))))))))))) || ((token instanceof $c_s_meta_tokens_Token$LeftBracket) && this.yo.eJ.le.cc)));
 });
 var $d_s_meta_internal_parsers_ScannerTokens$Classifiers$ExprIntro$ = new $TypeData().i($c_s_meta_internal_parsers_ScannerTokens$Classifiers$ExprIntro$, "scala.meta.internal.parsers.ScannerTokens$Classifiers$ExprIntro$", ({
   Co: 1
@@ -26450,7 +26450,7 @@ function $h_s_meta_internal_parsers_ScannerTokens$Classifiers$Modifier$() {
 }
 $h_s_meta_internal_parsers_ScannerTokens$Classifiers$Modifier$.prototype = $p;
 $p.b6 = (function(token) {
-  return ($is_s_meta_tokens_Token$ModifierKeyword(token) || ((token !== null) && this.Zw.Hu().b6(token)));
+  return ($is_s_meta_tokens_Token$ModifierKeyword(token) || ((token !== null) && this.Zw.Hv().b6(token)));
 });
 var $d_s_meta_internal_parsers_ScannerTokens$Classifiers$Modifier$ = new $TypeData().i($c_s_meta_internal_parsers_ScannerTokens$Classifiers$Modifier$, "scala.meta.internal.parsers.ScannerTokens$Classifiers$Modifier$", ({
   Cs: 1
@@ -26472,7 +26472,7 @@ $h_s_meta_internal_parsers_ScannerTokens$Classifiers$NonParamsModifier$.prototyp
 $p.b6 = (function(token) {
   var x1 = token.n();
   if ((x1 !== null)) {
-    var this$1 = this.yp.dm.Hs();
+    var this$1 = this.yp.dm.Ht();
     var $x_1 = (this$1.ys.fr.bQ && (this$1.yt === x1));
   } else {
     var $x_1 = false;
@@ -26482,7 +26482,7 @@ $p.b6 = (function(token) {
   } else {
     if ((x1 !== null)) {
       var this$2 = this.yp.dm.O8();
-      var $x_2 = (this$2.EB.fr.bZ && (this$2.EC === x1));
+      var $x_2 = (this$2.EC.fr.bZ && (this$2.ED === x1));
     } else {
       var $x_2 = false;
     }
@@ -26491,7 +26491,7 @@ $p.b6 = (function(token) {
     } else {
       if ((x1 !== null)) {
         var this$3 = this.yp.dm.O9();
-        var $x_3 = (this$3.ED.fr.bB && (this$3.EE === x1));
+        var $x_3 = (this$3.EE.fr.bB && (this$3.EF === x1));
       } else {
         var $x_3 = false;
       }
@@ -26499,7 +26499,7 @@ $p.b6 = (function(token) {
         return true;
       } else if ((x1 !== null)) {
         var this$4 = this.yp.dm.O7();
-        return (this$4.Ez.fr.bO && (this$4.EA === x1));
+        return (this$4.EA.fr.bO && (this$4.EB === x1));
       } else {
         return false;
       }
@@ -26531,7 +26531,7 @@ $p.b6 = (function(token) {
   } else if ((token instanceof $c_s_meta_tokens_Token$KwOverride)) {
     return true;
   } else if ((token !== null)) {
-    var this$1 = this.LA.dm.Hs();
+    var this$1 = this.LA.dm.Ht();
     return (this$1.ys.fr.bQ && (this$1.yt === token.n()));
   } else {
     return false;
@@ -26558,7 +26558,7 @@ $p.b6 = (function(token) {
   var x1 = token.n();
   if ((x1 !== null)) {
     var this$1 = this.gG.dm.O9();
-    var $x_1 = (this$1.ED.fr.bB && (this$1.EE === x1));
+    var $x_1 = (this$1.EE.fr.bB && (this$1.EF === x1));
   } else {
     var $x_1 = false;
   }
@@ -26569,7 +26569,7 @@ $p.b6 = (function(token) {
   } else {
     if ((x1 !== null)) {
       var this$6 = this.gG.dm.O8();
-      var $x_2 = (this$6.EB.fr.bZ && (this$6.EC === x1));
+      var $x_2 = (this$6.EC.fr.bZ && (this$6.ED === x1));
     } else {
       var $x_2 = false;
     }
@@ -26590,7 +26590,7 @@ $p.b6 = (function(token) {
         return ((((x1$3 !== null) && this.gG.Ah().b6(x1$3)) || ((x1$3 !== null) && this.gG.pe().b6(x1$3))) || this.gG.a1g().a4h(x1$3));
       } else {
         if ((x1 !== null)) {
-          var this$12 = this.gG.dm.Hs();
+          var this$12 = this.gG.dm.Ht();
           var $x_5 = (this$12.ys.fr.bQ && (this$12.yt === x1));
         } else {
           var $x_5 = false;
@@ -26599,7 +26599,7 @@ $p.b6 = (function(token) {
           var $x_4 = true;
         } else if ((x1 !== null)) {
           var this$13 = this.gG.dm.O7();
-          var $x_4 = (this$13.Ez.fr.bO && (this$13.EA === x1));
+          var $x_4 = (this$13.EA.fr.bO && (this$13.EB === x1));
         } else {
           var $x_4 = false;
         }
@@ -26659,10 +26659,10 @@ var $d_s_meta_internal_parsers_ScannerTokens$Classifiers$StatSeqEnd$ = new $Type
 }));
 /** @constructor */
 function $c_s_meta_internal_parsers_ScannerTokens$Classifiers$StopScanToken$(outer) {
-  this.Eo = null;
+  this.Ep = null;
   if ((outer === null)) {
   } else {
-    this.Eo = outer;
+    this.Ep = outer;
   }
 }
 $p = $c_s_meta_internal_parsers_ScannerTokens$Classifiers$StopScanToken$.prototype = new $h_O();
@@ -26672,7 +26672,7 @@ function $h_s_meta_internal_parsers_ScannerTokens$Classifiers$StopScanToken$() {
 }
 $h_s_meta_internal_parsers_ScannerTokens$Classifiers$StopScanToken$.prototype = $p;
 $p.b6 = (function(token) {
-  return ((token instanceof $c_s_meta_tokens_Token$KwPackage) || ((token instanceof $c_s_meta_tokens_Token$KwExport) || ((token instanceof $c_s_meta_tokens_Token$KwImport) || ((token instanceof $c_s_meta_tokens_Token$KwIf) || ((token instanceof $c_s_meta_tokens_Token$KwElse) || ((token instanceof $c_s_meta_tokens_Token$KwWhile) || ((token instanceof $c_s_meta_tokens_Token$KwDo) || ((token instanceof $c_s_meta_tokens_Token$KwFor) || ((token instanceof $c_s_meta_tokens_Token$KwYield) || ((token instanceof $c_s_meta_tokens_Token$KwNew) || ((token instanceof $c_s_meta_tokens_Token$KwTry) || ((token instanceof $c_s_meta_tokens_Token$KwCatch) || ((token instanceof $c_s_meta_tokens_Token$KwFinally) || ((token instanceof $c_s_meta_tokens_Token$KwThrow) || ((token instanceof $c_s_meta_tokens_Token$KwReturn) || ((token instanceof $c_s_meta_tokens_Token$KwMatch) || ((token instanceof $c_s_meta_tokens_Token$EOF) || ((token instanceof $c_s_meta_tokens_Token$Semicolon) || (((token !== null) && this.Eo.pe().b6(token)) || ((token !== null) && this.Eo.iU().b6(token)))))))))))))))))))));
+  return ((token instanceof $c_s_meta_tokens_Token$KwPackage) || ((token instanceof $c_s_meta_tokens_Token$KwExport) || ((token instanceof $c_s_meta_tokens_Token$KwImport) || ((token instanceof $c_s_meta_tokens_Token$KwIf) || ((token instanceof $c_s_meta_tokens_Token$KwElse) || ((token instanceof $c_s_meta_tokens_Token$KwWhile) || ((token instanceof $c_s_meta_tokens_Token$KwDo) || ((token instanceof $c_s_meta_tokens_Token$KwFor) || ((token instanceof $c_s_meta_tokens_Token$KwYield) || ((token instanceof $c_s_meta_tokens_Token$KwNew) || ((token instanceof $c_s_meta_tokens_Token$KwTry) || ((token instanceof $c_s_meta_tokens_Token$KwCatch) || ((token instanceof $c_s_meta_tokens_Token$KwFinally) || ((token instanceof $c_s_meta_tokens_Token$KwThrow) || ((token instanceof $c_s_meta_tokens_Token$KwReturn) || ((token instanceof $c_s_meta_tokens_Token$KwMatch) || ((token instanceof $c_s_meta_tokens_Token$EOF) || ((token instanceof $c_s_meta_tokens_Token$Semicolon) || (((token !== null) && this.Ep.pe().b6(token)) || ((token !== null) && this.Ep.iU().b6(token)))))))))))))))))))));
 });
 var $d_s_meta_internal_parsers_ScannerTokens$Classifiers$StopScanToken$ = new $TypeData().i($c_s_meta_internal_parsers_ScannerTokens$Classifiers$StopScanToken$, "scala.meta.internal.parsers.ScannerTokens$Classifiers$StopScanToken$", ({
   CC: 1
@@ -26877,67 +26877,67 @@ var $d_s_meta_internal_parsers_ScannerTokens$Implicits$XtensionTokenClass = new 
   CJ: 1
 }));
 function $p_s_meta_internal_parsers_SoftKeywords__KwAs$lzycompute$1__V($thiz) {
-  if (($thiz.Ep === null)) {
-    $thiz.Ep = new $c_s_meta_internal_parsers_SoftKeywords$KwAs$($thiz);
+  if (($thiz.Eq === null)) {
+    $thiz.Eq = new $c_s_meta_internal_parsers_SoftKeywords$KwAs$($thiz);
   }
 }
 function $p_s_meta_internal_parsers_SoftKeywords__KwUsing$lzycompute$1__V($thiz) {
-  if (($thiz.Ey === null)) {
-    $thiz.Ey = new $c_s_meta_internal_parsers_SoftKeywords$KwUsing$($thiz);
+  if (($thiz.Ez === null)) {
+    $thiz.Ez = new $c_s_meta_internal_parsers_SoftKeywords$KwUsing$($thiz);
   }
 }
 function $p_s_meta_internal_parsers_SoftKeywords__KwInline$lzycompute$1__V($thiz) {
-  if (($thiz.Eu === null)) {
-    $thiz.Eu = new $c_s_meta_internal_parsers_SoftKeywords$KwInline$($thiz);
+  if (($thiz.Ev === null)) {
+    $thiz.Ev = new $c_s_meta_internal_parsers_SoftKeywords$KwInline$($thiz);
   }
 }
 function $p_s_meta_internal_parsers_SoftKeywords__KwOpaque$lzycompute$1__V($thiz) {
-  if (($thiz.Ev === null)) {
-    $thiz.Ev = new $c_s_meta_internal_parsers_SoftKeywords$KwOpaque$($thiz);
+  if (($thiz.Ew === null)) {
+    $thiz.Ew = new $c_s_meta_internal_parsers_SoftKeywords$KwOpaque$($thiz);
   }
 }
 function $p_s_meta_internal_parsers_SoftKeywords__KwOpen$lzycompute$1__V($thiz) {
-  if (($thiz.Ew === null)) {
-    $thiz.Ew = new $c_s_meta_internal_parsers_SoftKeywords$KwOpen$($thiz);
+  if (($thiz.Ex === null)) {
+    $thiz.Ex = new $c_s_meta_internal_parsers_SoftKeywords$KwOpen$($thiz);
   }
 }
 function $p_s_meta_internal_parsers_SoftKeywords__KwTransparent$lzycompute$1__V($thiz) {
-  if (($thiz.Ex === null)) {
-    $thiz.Ex = new $c_s_meta_internal_parsers_SoftKeywords$KwTransparent$($thiz);
+  if (($thiz.Ey === null)) {
+    $thiz.Ey = new $c_s_meta_internal_parsers_SoftKeywords$KwTransparent$($thiz);
   }
 }
 function $p_s_meta_internal_parsers_SoftKeywords__KwDerives$lzycompute$1__V($thiz) {
-  if (($thiz.Eq === null)) {
-    $thiz.Eq = new $c_s_meta_internal_parsers_SoftKeywords$KwDerives$($thiz);
+  if (($thiz.Er === null)) {
+    $thiz.Er = new $c_s_meta_internal_parsers_SoftKeywords$KwDerives$($thiz);
   }
 }
 function $p_s_meta_internal_parsers_SoftKeywords__KwEnd$lzycompute$1__V($thiz) {
-  if (($thiz.Er === null)) {
-    $thiz.Er = new $c_s_meta_internal_parsers_SoftKeywords$KwEnd$($thiz);
+  if (($thiz.Es === null)) {
+    $thiz.Es = new $c_s_meta_internal_parsers_SoftKeywords$KwEnd$($thiz);
   }
 }
 function $p_s_meta_internal_parsers_SoftKeywords__KwInfix$lzycompute$1__V($thiz) {
-  if (($thiz.Et === null)) {
-    $thiz.Et = new $c_s_meta_internal_parsers_SoftKeywords$KwInfix$($thiz);
+  if (($thiz.Eu === null)) {
+    $thiz.Eu = new $c_s_meta_internal_parsers_SoftKeywords$KwInfix$($thiz);
   }
 }
 function $p_s_meta_internal_parsers_SoftKeywords__KwExtension$lzycompute$1__V($thiz) {
-  if (($thiz.Es === null)) {
-    $thiz.Es = new $c_s_meta_internal_parsers_SoftKeywords$KwExtension$($thiz);
+  if (($thiz.Et === null)) {
+    $thiz.Et = new $c_s_meta_internal_parsers_SoftKeywords$KwExtension$($thiz);
   }
 }
 /** @constructor */
 function $c_s_meta_internal_parsers_SoftKeywords(dialect) {
-  this.Ep = null;
-  this.Ey = null;
-  this.Eu = null;
+  this.Eq = null;
+  this.Ez = null;
   this.Ev = null;
   this.Ew = null;
   this.Ex = null;
-  this.Eq = null;
+  this.Ey = null;
   this.Er = null;
-  this.Et = null;
   this.Es = null;
+  this.Eu = null;
+  this.Et = null;
   this.fr = null;
   this.fr = dialect;
 }
@@ -26948,64 +26948,64 @@ function $h_s_meta_internal_parsers_SoftKeywords() {
 }
 $h_s_meta_internal_parsers_SoftKeywords.prototype = $p;
 $p.Ai = (function() {
-  if ((this.Ep === null)) {
-    $p_s_meta_internal_parsers_SoftKeywords__KwAs$lzycompute$1__V(this);
-  }
-  return this.Ep;
-});
-$p.jC = (function() {
-  if ((this.Ey === null)) {
-    $p_s_meta_internal_parsers_SoftKeywords__KwUsing$lzycompute$1__V(this);
-  }
-  return this.Ey;
-});
-$p.s1 = (function() {
-  if ((this.Eu === null)) {
-    $p_s_meta_internal_parsers_SoftKeywords__KwInline$lzycompute$1__V(this);
-  }
-  return this.Eu;
-});
-$p.O8 = (function() {
-  if ((this.Ev === null)) {
-    $p_s_meta_internal_parsers_SoftKeywords__KwOpaque$lzycompute$1__V(this);
-  }
-  return this.Ev;
-});
-$p.Hs = (function() {
-  if ((this.Ew === null)) {
-    $p_s_meta_internal_parsers_SoftKeywords__KwOpen$lzycompute$1__V(this);
-  }
-  return this.Ew;
-});
-$p.O9 = (function() {
-  if ((this.Ex === null)) {
-    $p_s_meta_internal_parsers_SoftKeywords__KwTransparent$lzycompute$1__V(this);
-  }
-  return this.Ex;
-});
-$p.O5 = (function() {
   if ((this.Eq === null)) {
-    $p_s_meta_internal_parsers_SoftKeywords__KwDerives$lzycompute$1__V(this);
+    $p_s_meta_internal_parsers_SoftKeywords__KwAs$lzycompute$1__V(this);
   }
   return this.Eq;
 });
-$p.O6 = (function() {
+$p.jC = (function() {
+  if ((this.Ez === null)) {
+    $p_s_meta_internal_parsers_SoftKeywords__KwUsing$lzycompute$1__V(this);
+  }
+  return this.Ez;
+});
+$p.s1 = (function() {
+  if ((this.Ev === null)) {
+    $p_s_meta_internal_parsers_SoftKeywords__KwInline$lzycompute$1__V(this);
+  }
+  return this.Ev;
+});
+$p.O8 = (function() {
+  if ((this.Ew === null)) {
+    $p_s_meta_internal_parsers_SoftKeywords__KwOpaque$lzycompute$1__V(this);
+  }
+  return this.Ew;
+});
+$p.Ht = (function() {
+  if ((this.Ex === null)) {
+    $p_s_meta_internal_parsers_SoftKeywords__KwOpen$lzycompute$1__V(this);
+  }
+  return this.Ex;
+});
+$p.O9 = (function() {
+  if ((this.Ey === null)) {
+    $p_s_meta_internal_parsers_SoftKeywords__KwTransparent$lzycompute$1__V(this);
+  }
+  return this.Ey;
+});
+$p.O5 = (function() {
   if ((this.Er === null)) {
-    $p_s_meta_internal_parsers_SoftKeywords__KwEnd$lzycompute$1__V(this);
+    $p_s_meta_internal_parsers_SoftKeywords__KwDerives$lzycompute$1__V(this);
   }
   return this.Er;
 });
-$p.O7 = (function() {
-  if ((this.Et === null)) {
-    $p_s_meta_internal_parsers_SoftKeywords__KwInfix$lzycompute$1__V(this);
-  }
-  return this.Et;
-});
-$p.a1i = (function() {
+$p.O6 = (function() {
   if ((this.Es === null)) {
-    $p_s_meta_internal_parsers_SoftKeywords__KwExtension$lzycompute$1__V(this);
+    $p_s_meta_internal_parsers_SoftKeywords__KwEnd$lzycompute$1__V(this);
   }
   return this.Es;
+});
+$p.O7 = (function() {
+  if ((this.Eu === null)) {
+    $p_s_meta_internal_parsers_SoftKeywords__KwInfix$lzycompute$1__V(this);
+  }
+  return this.Eu;
+});
+$p.a1i = (function() {
+  if ((this.Et === null)) {
+    $p_s_meta_internal_parsers_SoftKeywords__KwExtension$lzycompute$1__V(this);
+  }
+  return this.Et;
 });
 var $d_s_meta_internal_parsers_SoftKeywords = new $TypeData().i($c_s_meta_internal_parsers_SoftKeywords, "scala.meta.internal.parsers.SoftKeywords", ({
   CK: 1
@@ -27088,13 +27088,13 @@ var $d_s_meta_internal_parsers_SoftKeywords$KwExtension$ = new $TypeData().i($c_
 }));
 /** @constructor */
 function $c_s_meta_internal_parsers_SoftKeywords$KwInfix$(outer) {
+  this.EB = null;
   this.EA = null;
-  this.Ez = null;
   if ((outer === null)) {
   } else {
-    this.Ez = outer;
+    this.EA = outer;
   }
-  this.EA = "infix";
+  this.EB = "infix";
 }
 $p = $c_s_meta_internal_parsers_SoftKeywords$KwInfix$.prototype = new $h_O();
 $p.constructor = $c_s_meta_internal_parsers_SoftKeywords$KwInfix$;
@@ -27126,13 +27126,13 @@ var $d_s_meta_internal_parsers_SoftKeywords$KwInline$ = new $TypeData().i($c_s_m
 }));
 /** @constructor */
 function $c_s_meta_internal_parsers_SoftKeywords$KwOpaque$(outer) {
+  this.ED = null;
   this.EC = null;
-  this.EB = null;
   if ((outer === null)) {
   } else {
-    this.EB = outer;
+    this.EC = outer;
   }
-  this.EC = "opaque";
+  this.ED = "opaque";
 }
 $p = $c_s_meta_internal_parsers_SoftKeywords$KwOpaque$.prototype = new $h_O();
 $p.constructor = $c_s_meta_internal_parsers_SoftKeywords$KwOpaque$;
@@ -27164,13 +27164,13 @@ var $d_s_meta_internal_parsers_SoftKeywords$KwOpen$ = new $TypeData().i($c_s_met
 }));
 /** @constructor */
 function $c_s_meta_internal_parsers_SoftKeywords$KwTransparent$(outer) {
+  this.EF = null;
   this.EE = null;
-  this.ED = null;
   if ((outer === null)) {
   } else {
-    this.ED = outer;
+    this.EE = outer;
   }
-  this.EE = "transparent";
+  this.EF = "transparent";
 }
 $p = $c_s_meta_internal_parsers_SoftKeywords$KwTransparent$.prototype = new $h_O();
 $p.constructor = $c_s_meta_internal_parsers_SoftKeywords$KwTransparent$;
@@ -27277,7 +27277,7 @@ $p.jF = (function(dialect) {
       }
     }
     if ((x$2 instanceof $c_s_meta_tokens_Token$Ellipsis)) {
-      if (((!$m_s_meta_tokens_Token$Ellipsis$().Bs(x$2).g()) && (!dialect.d7()))) {
+      if (((!$m_s_meta_tokens_Token$Ellipsis$().Bt(x$2).g()) && (!dialect.d7()))) {
         $p_s_meta_internal_prettyprinters_TokenSyntax$__failQuasiquote$1__s_meta_Dialect__E(this, dialect);
       }
     }
@@ -27783,7 +27783,7 @@ function $p_s_meta_internal_prettyprinters_TreeSyntax$SyntaxInstances__groupNeed
       }
     }
   }
-  return (og.fL() > ig.fL());
+  return (og.fM() > ig.fM());
 }
 function $p_s_meta_internal_prettyprinters_TreeSyntax$SyntaxInstances__lexicalWhitespace$1__I__Z($thiz, codepoint) {
   return $m_sci_Set$().hA($ct_sjsr_WrappedVarArgs__sjs_js_Array__(new $c_sjsr_WrappedVarArgs(), [32, 9, 13, 10])).d0(codepoint);
@@ -28124,7 +28124,7 @@ function $p_s_meta_internal_prettyprinters_TreeSyntax$SyntaxInstances__isAmbiguo
           if ((p.fx() === t)) {
             var thisLocationAlsoAcceptsPatVars = true;
           } else {
-            var this$12 = p.Bh();
+            var this$12 = p.Bi();
             _return$1: {
               var these$1 = this$12;
               while ((!these$1.g())) {
@@ -28244,7 +28244,7 @@ function $p_s_meta_internal_prettyprinters_TreeSyntax$SyntaxInstances__needBrace
     if ((!charAfter.g())) {
       var x0$1 = charAfter.B();
       var chr = $uC(x0$1);
-      var charAfterIsIdPart = ($m_s_meta_internal_tokenizers_Chars$().B2(chr) || $m_jl_UnicodeData$().Ig(chr));
+      var charAfterIsIdPart = ($m_s_meta_internal_tokenizers_Chars$().B3(chr) || $m_jl_UnicodeData$().Ig(chr));
     } else {
       var charAfterIsIdPart = false;
     }
@@ -28488,7 +28488,7 @@ $p.ad = (function() {
         }
         throw new $c_s_MatchError(x0$3$2);
       })));
-      var quote = (parts.fP(new $c_sjsr_AnonFunction1_$$Lambda$412915ce24663401f4bc24349a746e1dbd693dc1(((s$2) => (((s$2.indexOf("\n") | 0) !== (-1)) || ((s$2.indexOf("\"") | 0) !== (-1)))))) ? "\"\"\"" : "\"");
+      var quote = (parts.fK(new $c_sjsr_AnonFunction1_$$Lambda$412915ce24663401f4bc24349a746e1dbd693dc1(((s$2) => (((s$2.indexOf("\n") | 0) !== (-1)) || ((s$2.indexOf("\"") | 0) !== (-1)))))) ? "\"\"\"" : "\"");
       return new $c_s_meta_prettyprinters_Show$Meta($m_s_meta_internal_prettyprinters_TreeSyntax$SyntaxInstances$SyntacticGroup$Term$SimpleExpr1$(), new $c_s_meta_prettyprinters_Show$Sequence($ct_sjsr_WrappedVarArgs__sjs_js_Array__(new $c_sjsr_WrappedVarArgs(), [this.ad().x(x0$1$2.kA()), $m_s_meta_prettyprinters_Show$().G().x(quote), $m_s_meta_prettyprinters_Show$().bH(zipped, "", $m_s_meta_prettyprinters_Show$().f6()), $m_s_meta_prettyprinters_Show$().G().x(parts.dn()), $m_s_meta_prettyprinters_Show$().G().x(quote)])));
     }
     if ($is_s_meta_Term$Xml(x0$1$2)) {
@@ -28607,7 +28607,7 @@ $p.ad = (function() {
                           var o79 = (((p10 !== null) && (p10 instanceof $c_s_meta_Term$Block$TermBlockImpl)) ? new $c_s_Some(p10.bp()) : $m_s_None$());
                           if ((!o79.g())) {
                             var stats = o79.B();
-                            if (($m_sci_Nil$().l(p6) && mods.fP(new $c_sjsr_AnonFunction1_$$Lambda$412915ce24663401f4bc24349a746e1dbd693dc1(((x$11$2) => new $c_s_meta_classifiers_Api$XtensionClassifiable($m_s_meta_classifiers_package$(), x$11$2, null).v($m_s_meta_Mod$Implicit$sharedClassifier$())))))) {
+                            if (($m_sci_Nil$().l(p6) && mods.fK(new $c_sjsr_AnonFunction1_$$Lambda$412915ce24663401f4bc24349a746e1dbd693dc1(((x$11$2) => new $c_s_meta_classifiers_Api$XtensionClassifiable($m_s_meta_classifiers_package$(), x$11$2, null).v($m_s_meta_Mod$Implicit$sharedClassifier$())))))) {
                               var $x_5 = $m_s_meta_internal_prettyprinters_TreeSyntax$SyntaxInstances$SyntacticGroup$Term$SimpleExpr$();
                               var $x_4 = $m_s_meta_prettyprinters_Show$().G().x("{ ");
                               var $x_3 = this.ac("implicit");
@@ -28730,7 +28730,7 @@ $p.ad = (function() {
       return new $c_s_meta_prettyprinters_Show$Meta($m_s_meta_internal_prettyprinters_TreeSyntax$SyntaxInstances$SyntacticGroup$Term$SimpleExpr$(), (x0$1$2.bp().g() ? $m_s_meta_prettyprinters_Show$().G().x("{}") : new $c_s_meta_prettyprinters_Show$Sequence($ct_sjsr_WrappedVarArgs__sjs_js_Array__(new $c_sjsr_WrappedVarArgs(), [$m_s_meta_prettyprinters_Show$().G().x("{"), $p_s_meta_internal_prettyprinters_TreeSyntax$SyntaxInstances__pstats$1__sci_List__s_meta_prettyprinters_Show$Result(this, x0$1$2.bp()), $m_s_meta_prettyprinters_Show$().hF("}", $m_s_meta_prettyprinters_Show$().G())]))));
     }
     if ($is_s_meta_Term$If(x0$1$2)) {
-      return new $c_s_meta_prettyprinters_Show$Meta($m_s_meta_internal_prettyprinters_TreeSyntax$SyntaxInstances$SyntacticGroup$Term$Expr1$(), new $c_s_meta_prettyprinters_Show$Sequence($ct_sjsr_WrappedVarArgs__sjs_js_Array__(new $c_sjsr_WrappedVarArgs(), [$m_s_meta_prettyprinters_Show$().gR("", x0$1$2.qJ, " ", this.fh()), this.ac("if"), $m_s_meta_prettyprinters_Show$().G().x(" ("), this.ad().x(x0$1$2.kt()), $m_s_meta_prettyprinters_Show$().G().x(") "), this.b7($m_s_meta_internal_prettyprinters_TreeSyntax$SyntaxInstances$SyntacticGroup$Term$Expr$(), x0$1$2.Bp(), false, false), (this.abd(x0$1$2) ? new $c_s_meta_prettyprinters_Show$Sequence($ct_sjsr_WrappedVarArgs__sjs_js_Array__(new $c_sjsr_WrappedVarArgs(), [$m_s_meta_prettyprinters_Show$().G().x(" "), this.ac("else"), $m_s_meta_prettyprinters_Show$().G().x(" "), this.b7($m_s_meta_internal_prettyprinters_TreeSyntax$SyntaxInstances$SyntacticGroup$Term$Expr$(), x0$1$2.sh(), false, false)])) : $m_s_meta_prettyprinters_Show$None$())])));
+      return new $c_s_meta_prettyprinters_Show$Meta($m_s_meta_internal_prettyprinters_TreeSyntax$SyntaxInstances$SyntacticGroup$Term$Expr1$(), new $c_s_meta_prettyprinters_Show$Sequence($ct_sjsr_WrappedVarArgs__sjs_js_Array__(new $c_sjsr_WrappedVarArgs(), [$m_s_meta_prettyprinters_Show$().gR("", x0$1$2.qJ, " ", this.fh()), this.ac("if"), $m_s_meta_prettyprinters_Show$().G().x(" ("), this.ad().x(x0$1$2.kt()), $m_s_meta_prettyprinters_Show$().G().x(") "), this.b7($m_s_meta_internal_prettyprinters_TreeSyntax$SyntaxInstances$SyntacticGroup$Term$Expr$(), x0$1$2.Bq(), false, false), (this.abd(x0$1$2) ? new $c_s_meta_prettyprinters_Show$Sequence($ct_sjsr_WrappedVarArgs__sjs_js_Array__(new $c_sjsr_WrappedVarArgs(), [$m_s_meta_prettyprinters_Show$().G().x(" "), this.ac("else"), $m_s_meta_prettyprinters_Show$().G().x(" "), this.b7($m_s_meta_internal_prettyprinters_TreeSyntax$SyntaxInstances$SyntacticGroup$Term$Expr$(), x0$1$2.sh(), false, false)])) : $m_s_meta_prettyprinters_Show$None$())])));
     }
     if ($is_s_meta_Term$Match(x0$1$2)) {
       return new $c_s_meta_prettyprinters_Show$Meta($m_s_meta_internal_prettyprinters_TreeSyntax$SyntaxInstances$SyntacticGroup$Term$Expr1$(), new $c_s_meta_prettyprinters_Show$Sequence($ct_sjsr_WrappedVarArgs__sjs_js_Array__(new $c_sjsr_WrappedVarArgs(), [$m_s_meta_prettyprinters_Show$().gR("", x0$1$2.qK, " ", this.fh()), this.b7($m_s_meta_internal_prettyprinters_TreeSyntax$SyntaxInstances$SyntacticGroup$Term$PostfixExpr$(), x0$1$2.bd(), false, false), $m_s_meta_prettyprinters_Show$().G().x(" "), this.ac("match"), $m_s_meta_prettyprinters_Show$().G().x(" {"), $m_s_meta_prettyprinters_Show$().bH(x0$1$2.fX().f4(new $c_sjsr_AnonFunction1_$$Lambda$412915ce24663401f4bc24349a746e1dbd693dc1(((x$13$2$2) => $m_s_meta_prettyprinters_Show$().j2(x$13$2$2, this.ad())))), "", $m_s_meta_prettyprinters_Show$().f6()), $m_s_meta_prettyprinters_Show$().hF("}", $m_s_meta_prettyprinters_Show$().G())])));
@@ -28740,7 +28740,7 @@ $p.ad = (function() {
       var $x_9 = this.ac("try");
       var $x_8 = $m_s_meta_prettyprinters_Show$().G().x(" ");
       var $x_7 = this.b7($m_s_meta_internal_prettyprinters_TreeSyntax$SyntaxInstances$SyntacticGroup$Term$Expr$(), x0$1$2.bd(), false, false);
-      var $x_6 = ((!x0$1$2.AJ().g()) ? new $c_s_meta_prettyprinters_Show$Sequence($ct_sjsr_WrappedVarArgs__sjs_js_Array__(new $c_sjsr_WrappedVarArgs(), [$m_s_meta_prettyprinters_Show$().G().x(" "), this.ac("catch"), $m_s_meta_prettyprinters_Show$().G().x(" {"), $m_s_meta_prettyprinters_Show$().bH(x0$1$2.AJ().f4(new $c_sjsr_AnonFunction1_$$Lambda$412915ce24663401f4bc24349a746e1dbd693dc1(((x$14$2$2) => $m_s_meta_prettyprinters_Show$().j2(x$14$2$2, this.ad())))), "", $m_s_meta_prettyprinters_Show$().f6()), $m_s_meta_prettyprinters_Show$().hF("}", $m_s_meta_prettyprinters_Show$().G())])) : $m_s_meta_prettyprinters_Show$().G().x(""));
+      var $x_6 = ((!x0$1$2.AK().g()) ? new $c_s_meta_prettyprinters_Show$Sequence($ct_sjsr_WrappedVarArgs__sjs_js_Array__(new $c_sjsr_WrappedVarArgs(), [$m_s_meta_prettyprinters_Show$().G().x(" "), this.ac("catch"), $m_s_meta_prettyprinters_Show$().G().x(" {"), $m_s_meta_prettyprinters_Show$().bH(x0$1$2.AK().f4(new $c_sjsr_AnonFunction1_$$Lambda$412915ce24663401f4bc24349a746e1dbd693dc1(((x$14$2$2) => $m_s_meta_prettyprinters_Show$().j2(x$14$2$2, this.ad())))), "", $m_s_meta_prettyprinters_Show$().f6()), $m_s_meta_prettyprinters_Show$().hF("}", $m_s_meta_prettyprinters_Show$().G())])) : $m_s_meta_prettyprinters_Show$().G().x(""));
       var this$166 = x0$1$2.mn();
       var f$1 = new $c_sjsr_AnonFunction1_$$Lambda$412915ce24663401f4bc24349a746e1dbd693dc1(((finallyp$2) => new $c_s_meta_prettyprinters_Show$Sequence($ct_sjsr_WrappedVarArgs__sjs_js_Array__(new $c_sjsr_WrappedVarArgs(), [$m_s_meta_prettyprinters_Show$().G().x(" "), this.ac("finally"), $m_s_meta_prettyprinters_Show$().G().x(" "), this.ad().x(finallyp$2)]))));
       var this$167 = (this$166.g() ? $m_s_None$() : new $c_s_Some(f$1.M(this$166.B())));
@@ -28755,7 +28755,7 @@ $p.ad = (function() {
       var $x_14 = $m_s_meta_prettyprinters_Show$().G().x(" ");
       var $x_13 = this.ac("catch");
       var $x_12 = $m_s_meta_prettyprinters_Show$().G().x(" ");
-      var $x_11 = this.ad().x(x0$1$2.AK());
+      var $x_11 = this.ad().x(x0$1$2.AL());
       var this$174 = x0$1$2.mn();
       var f$2 = new $c_sjsr_AnonFunction1_$$Lambda$412915ce24663401f4bc24349a746e1dbd693dc1(((finallyp$3$2) => new $c_s_meta_prettyprinters_Show$Sequence($ct_sjsr_WrappedVarArgs__sjs_js_Array__(new $c_sjsr_WrappedVarArgs(), [$m_s_meta_prettyprinters_Show$().G().x(" "), this.ac("finally"), $m_s_meta_prettyprinters_Show$().G().x(" "), this.ad().x(finallyp$3$2)]))));
       var this$175 = (this$174.g() ? $m_s_None$() : new $c_s_Some(f$2.M(this$174.B())));
@@ -28778,7 +28778,7 @@ $p.ad = (function() {
                 var name$3 = o38.B().hb;
                 var tptopt$2 = o38.B().hm;
                 if ($is_s_meta_Term$Name(name$3)) {
-                  if (($m_sci_Nil$().l(p6$2) && mods$2.fP(new $c_sjsr_AnonFunction1_$$Lambda$412915ce24663401f4bc24349a746e1dbd693dc1(((x$15$2$2) => new $c_s_meta_classifiers_Api$XtensionClassifiable($m_s_meta_classifiers_package$(), x$15$2$2, null).v($m_s_meta_Mod$Implicit$sharedClassifier$())))))) {
+                  if (($m_sci_Nil$().l(p6$2) && mods$2.fK(new $c_sjsr_AnonFunction1_$$Lambda$412915ce24663401f4bc24349a746e1dbd693dc1(((x$15$2$2) => new $c_s_meta_classifiers_Api$XtensionClassifiable($m_s_meta_classifiers_package$(), x$15$2$2, null).v($m_s_meta_Mod$Implicit$sharedClassifier$())))))) {
                     var $x_22 = $m_s_meta_internal_prettyprinters_TreeSyntax$SyntaxInstances$SyntacticGroup$Term$Expr$();
                     var $x_21 = this.ac("implicit");
                     var $x_20 = $m_s_meta_prettyprinters_Show$().G().x(" ");
@@ -28853,7 +28853,7 @@ $p.ad = (function() {
           var params$2 = o47.B().av();
           var body$4 = o47.B().a5();
           var this$206 = params$2.dO();
-          var p = new $c_sjsr_AnonFunction1_$$Lambda$412915ce24663401f4bc24349a746e1dbd693dc1(((x$17$2$2) => x$17$2$2.aA().fP(new $c_sjsr_AnonFunction1_$$Lambda$412915ce24663401f4bc24349a746e1dbd693dc1(((x$18$2) => new $c_s_meta_classifiers_Api$XtensionClassifiable($m_s_meta_classifiers_package$(), x$18$2, null).v($m_s_meta_Mod$Using$sharedClassifier$()))))));
+          var p = new $c_sjsr_AnonFunction1_$$Lambda$412915ce24663401f4bc24349a746e1dbd693dc1(((x$17$2$2) => x$17$2$2.aA().fK(new $c_sjsr_AnonFunction1_$$Lambda$412915ce24663401f4bc24349a746e1dbd693dc1(((x$18$2) => new $c_s_meta_classifiers_Api$XtensionClassifiable($m_s_meta_classifiers_package$(), x$18$2, null).v($m_s_meta_Mod$Using$sharedClassifier$()))))));
           if (((!this$206.g()) && (!(!p.M(this$206.B()))))) {
             return new $c_s_meta_prettyprinters_Show$Meta($m_s_meta_internal_prettyprinters_TreeSyntax$SyntaxInstances$SyntacticGroup$Term$Expr$(), new $c_s_meta_prettyprinters_Show$Sequence($ct_sjsr_WrappedVarArgs__sjs_js_Array__(new $c_sjsr_WrappedVarArgs(), [$m_s_meta_prettyprinters_Show$().G().x("("), this.ac("using"), $m_s_meta_prettyprinters_Show$().G().x(" "), $m_s_meta_prettyprinters_Show$().bH(params$2, ", ", this.ad()), $m_s_meta_prettyprinters_Show$().G().x(") "), this.ac("?=>"), $m_s_meta_prettyprinters_Show$().G().x(" "), this.b7($m_s_meta_internal_prettyprinters_TreeSyntax$SyntaxInstances$SyntacticGroup$Term$Expr$(), body$4, false, false)])));
           } else {
@@ -28882,7 +28882,7 @@ $p.ad = (function() {
                 var name$5 = o37.B().hb;
                 var tptopt$3 = o37.B().hm;
                 if ($is_s_meta_Term$Name(name$5)) {
-                  if (($m_sci_Nil$().l(p6$3) && mods$3.fP(new $c_sjsr_AnonFunction1_$$Lambda$412915ce24663401f4bc24349a746e1dbd693dc1(((x$19$2$2) => new $c_s_meta_classifiers_Api$XtensionClassifiable($m_s_meta_classifiers_package$(), x$19$2$2, null).v($m_s_meta_Mod$Implicit$sharedClassifier$())))))) {
+                  if (($m_sci_Nil$().l(p6$3) && mods$3.fK(new $c_sjsr_AnonFunction1_$$Lambda$412915ce24663401f4bc24349a746e1dbd693dc1(((x$19$2$2) => new $c_s_meta_classifiers_Api$XtensionClassifiable($m_s_meta_classifiers_package$(), x$19$2$2, null).v($m_s_meta_Mod$Implicit$sharedClassifier$())))))) {
                     var $x_28 = $m_s_meta_internal_prettyprinters_TreeSyntax$SyntaxInstances$SyntacticGroup$Term$Expr$();
                     var $x_27 = this.ac("implicit");
                     var $x_26 = $m_s_meta_prettyprinters_Show$().G().x(" ");
@@ -28914,7 +28914,7 @@ $p.ad = (function() {
                 var p17$2 = o40.B().hm;
                 if ($is_s_meta_Term$Name(name$6)) {
                   if ((($m_s_None$() === p17$2) && $m_sci_Nil$().l(p15$2))) {
-                    return (mods$4.fP(new $c_sjsr_AnonFunction1_$$Lambda$412915ce24663401f4bc24349a746e1dbd693dc1(((x$21$2$2) => new $c_s_meta_classifiers_Api$XtensionClassifiable($m_s_meta_classifiers_package$(), x$21$2$2, null).v($m_s_meta_Mod$Using$sharedClassifier$())))) ? new $c_s_meta_prettyprinters_Show$Meta($m_s_meta_internal_prettyprinters_TreeSyntax$SyntaxInstances$SyntacticGroup$Term$Expr$(), new $c_s_meta_prettyprinters_Show$Sequence($ct_sjsr_WrappedVarArgs__sjs_js_Array__(new $c_sjsr_WrappedVarArgs(), [$m_s_meta_prettyprinters_Show$().G().x("("), this.ac("using"), $m_s_meta_prettyprinters_Show$().G().x(" "), this.ad().x(name$6), $m_s_meta_prettyprinters_Show$().G().x(") "), this.ac("=>"), $m_s_meta_prettyprinters_Show$().G().x(" "), this.b7($m_s_meta_internal_prettyprinters_TreeSyntax$SyntaxInstances$SyntacticGroup$Term$Expr$(), body$6, false, false)]))) : new $c_s_meta_prettyprinters_Show$Meta($m_s_meta_internal_prettyprinters_TreeSyntax$SyntaxInstances$SyntacticGroup$Term$Expr$(), new $c_s_meta_prettyprinters_Show$Sequence($ct_sjsr_WrappedVarArgs__sjs_js_Array__(new $c_sjsr_WrappedVarArgs(), [this.ad().x(name$6), $m_s_meta_prettyprinters_Show$().G().x(" "), this.ac("=>"), $m_s_meta_prettyprinters_Show$().G().x(" "), this.b7($m_s_meta_internal_prettyprinters_TreeSyntax$SyntaxInstances$SyntacticGroup$Term$Expr$(), body$6, false, false)]))));
+                    return (mods$4.fK(new $c_sjsr_AnonFunction1_$$Lambda$412915ce24663401f4bc24349a746e1dbd693dc1(((x$21$2$2) => new $c_s_meta_classifiers_Api$XtensionClassifiable($m_s_meta_classifiers_package$(), x$21$2$2, null).v($m_s_meta_Mod$Using$sharedClassifier$())))) ? new $c_s_meta_prettyprinters_Show$Meta($m_s_meta_internal_prettyprinters_TreeSyntax$SyntaxInstances$SyntacticGroup$Term$Expr$(), new $c_s_meta_prettyprinters_Show$Sequence($ct_sjsr_WrappedVarArgs__sjs_js_Array__(new $c_sjsr_WrappedVarArgs(), [$m_s_meta_prettyprinters_Show$().G().x("("), this.ac("using"), $m_s_meta_prettyprinters_Show$().G().x(" "), this.ad().x(name$6), $m_s_meta_prettyprinters_Show$().G().x(") "), this.ac("=>"), $m_s_meta_prettyprinters_Show$().G().x(" "), this.b7($m_s_meta_internal_prettyprinters_TreeSyntax$SyntaxInstances$SyntacticGroup$Term$Expr$(), body$6, false, false)]))) : new $c_s_meta_prettyprinters_Show$Meta($m_s_meta_internal_prettyprinters_TreeSyntax$SyntaxInstances$SyntacticGroup$Term$Expr$(), new $c_s_meta_prettyprinters_Show$Sequence($ct_sjsr_WrappedVarArgs__sjs_js_Array__(new $c_sjsr_WrappedVarArgs(), [this.ad().x(name$6), $m_s_meta_prettyprinters_Show$().G().x(" "), this.ac("=>"), $m_s_meta_prettyprinters_Show$().G().x(" "), this.b7($m_s_meta_internal_prettyprinters_TreeSyntax$SyntaxInstances$SyntacticGroup$Term$Expr$(), body$6, false, false)]))));
                   }
                 }
               }
@@ -28936,7 +28936,7 @@ $p.ad = (function() {
                 var mods$5 = o43.B().iy;
                 var decltpeOpt$2 = o43.B().hm;
                 if (($is_s_meta_Name$Anonymous(o43.B().hb) && $m_sci_Nil$().l(p26$2))) {
-                  var isUsing = mods$5.fP(new $c_sjsr_AnonFunction1_$$Lambda$412915ce24663401f4bc24349a746e1dbd693dc1(((x$22$2$2) => new $c_s_meta_classifiers_Api$XtensionClassifiable($m_s_meta_classifiers_package$(), x$22$2$2, null).v($m_s_meta_Mod$Using$sharedClassifier$()))));
+                  var isUsing = mods$5.fK(new $c_sjsr_AnonFunction1_$$Lambda$412915ce24663401f4bc24349a746e1dbd693dc1(((x$22$2$2) => new $c_s_meta_classifiers_Api$XtensionClassifiable($m_s_meta_classifiers_package$(), x$22$2$2, null).v($m_s_meta_Mod$Using$sharedClassifier$()))));
                   var $x_30 = $m_s_meta_internal_prettyprinters_TreeSyntax$SyntaxInstances$SyntacticGroup$Term$Expr$();
                   var rc6 = false;
                   var x2$5 = null;
@@ -29090,7 +29090,7 @@ $p.ad = (function() {
       return new $c_s_meta_prettyprinters_Show$Meta($m_s_meta_internal_prettyprinters_TreeSyntax$SyntaxInstances$SyntacticGroup$Path$(), (this.sl(x0$1$2) ? new $c_s_meta_prettyprinters_Show$Sequence($ct_sjsr_WrappedVarArgs__sjs_js_Array__(new $c_sjsr_WrappedVarArgs(), [$m_s_meta_prettyprinters_Show$().G().x("`"), $m_s_meta_prettyprinters_Show$().G().x(x0$1$2.aW()), $m_s_meta_prettyprinters_Show$().G().x("`")])) : $m_s_meta_prettyprinters_Show$().G().x(x0$1$2.aW())));
     }
     if ($is_s_meta_Type$Select(x0$1$2)) {
-      return new $c_s_meta_prettyprinters_Show$Meta($m_s_meta_internal_prettyprinters_TreeSyntax$SyntaxInstances$SyntacticGroup$Type$SimpleTyp$(), new $c_s_meta_prettyprinters_Show$Sequence($ct_sjsr_WrappedVarArgs__sjs_js_Array__(new $c_sjsr_WrappedVarArgs(), [this.ad().x(x0$1$2.Bf()), this.ac("."), this.ad().x(x0$1$2.ci())])));
+      return new $c_s_meta_prettyprinters_Show$Meta($m_s_meta_internal_prettyprinters_TreeSyntax$SyntaxInstances$SyntacticGroup$Type$SimpleTyp$(), new $c_s_meta_prettyprinters_Show$Sequence($ct_sjsr_WrappedVarArgs__sjs_js_Array__(new $c_sjsr_WrappedVarArgs(), [this.ad().x(x0$1$2.Bg()), this.ac("."), this.ad().x(x0$1$2.ci())])));
     }
     if ($is_s_meta_Type$Project(x0$1$2)) {
       return new $c_s_meta_prettyprinters_Show$Meta($m_s_meta_internal_prettyprinters_TreeSyntax$SyntaxInstances$SyntacticGroup$Type$SimpleTyp$(), new $c_s_meta_prettyprinters_Show$Sequence($ct_sjsr_WrappedVarArgs__sjs_js_Array__(new $c_sjsr_WrappedVarArgs(), [this.b7($m_s_meta_internal_prettyprinters_TreeSyntax$SyntaxInstances$SyntacticGroup$Type$SimpleTyp$(), x0$1$2.sx(), false, false), this.ac("#"), this.ad().x(x0$1$2.ci())])));
@@ -29102,7 +29102,7 @@ $p.ad = (function() {
       return new $c_s_meta_prettyprinters_Show$Meta($m_s_meta_internal_prettyprinters_TreeSyntax$SyntaxInstances$SyntacticGroup$Type$SimpleTyp$(), new $c_s_meta_prettyprinters_Show$Sequence($ct_sjsr_WrappedVarArgs__sjs_js_Array__(new $c_sjsr_WrappedVarArgs(), [this.b7($m_s_meta_internal_prettyprinters_TreeSyntax$SyntaxInstances$SyntacticGroup$Type$SimpleTyp$(), x0$1$2.aV(), false, false), this.ac("["), $m_s_meta_prettyprinters_Show$().bH(x0$1$2.b9().f4(new $c_sjsr_AnonFunction1_$$Lambda$412915ce24663401f4bc24349a746e1dbd693dc1(((arg$2$2) => this.b7($m_s_meta_internal_prettyprinters_TreeSyntax$SyntaxInstances$SyntacticGroup$Type$Typ$(), arg$2$2, false, false)))), ", ", $m_s_meta_prettyprinters_Show$().f6()), this.ac("]")])));
     }
     if ($is_s_meta_Type$ApplyInfix(x0$1$2)) {
-      return new $c_s_meta_prettyprinters_Show$Meta(new $c_s_meta_internal_prettyprinters_TreeSyntax$SyntaxInstances$SyntacticGroup$Type$InfixTyp(x0$1$2.my().aW()), new $c_s_meta_prettyprinters_Show$Sequence($ct_sjsr_WrappedVarArgs__sjs_js_Array__(new $c_sjsr_WrappedVarArgs(), [this.b7(new $c_s_meta_internal_prettyprinters_TreeSyntax$SyntaxInstances$SyntacticGroup$Type$InfixTyp(x0$1$2.my().aW()), x0$1$2.hi(), true, false), $m_s_meta_prettyprinters_Show$().G().x(" "), this.ad().x(x0$1$2.my()), $m_s_meta_prettyprinters_Show$().G().x(" "), this.b7(new $c_s_meta_internal_prettyprinters_TreeSyntax$SyntaxInstances$SyntacticGroup$Type$InfixTyp(x0$1$2.my().aW()), x0$1$2.fM(), false, true)])));
+      return new $c_s_meta_prettyprinters_Show$Meta(new $c_s_meta_internal_prettyprinters_TreeSyntax$SyntaxInstances$SyntacticGroup$Type$InfixTyp(x0$1$2.my().aW()), new $c_s_meta_prettyprinters_Show$Sequence($ct_sjsr_WrappedVarArgs__sjs_js_Array__(new $c_sjsr_WrappedVarArgs(), [this.b7(new $c_s_meta_internal_prettyprinters_TreeSyntax$SyntaxInstances$SyntacticGroup$Type$InfixTyp(x0$1$2.my().aW()), x0$1$2.hi(), true, false), $m_s_meta_prettyprinters_Show$().G().x(" "), this.ad().x(x0$1$2.my()), $m_s_meta_prettyprinters_Show$().G().x(" "), this.b7(new $c_s_meta_internal_prettyprinters_TreeSyntax$SyntaxInstances$SyntacticGroup$Type$InfixTyp(x0$1$2.my().aW()), x0$1$2.fN(), false, true)])));
     }
     if (($is_s_meta_Type$Function(x0$1$2) || $is_s_meta_Type$ContextFunction(x0$1$2))) {
       matchEnd7$2$2: {
@@ -29146,23 +29146,23 @@ $p.ad = (function() {
       return new $c_s_meta_prettyprinters_Show$Meta($m_s_meta_internal_prettyprinters_TreeSyntax$SyntaxInstances$SyntacticGroup$Type$SimpleTyp$(), new $c_s_meta_prettyprinters_Show$Sequence($ct_sjsr_WrappedVarArgs__sjs_js_Array__(new $c_sjsr_WrappedVarArgs(), [$m_s_meta_prettyprinters_Show$().G().x("("), $m_s_meta_prettyprinters_Show$().bH(x0$1$2.b9(), ", ", this.ad()), $m_s_meta_prettyprinters_Show$().G().x(")")])));
     }
     if ($is_s_meta_Type$With(x0$1$2)) {
-      return new $c_s_meta_prettyprinters_Show$Meta($m_s_meta_internal_prettyprinters_TreeSyntax$SyntaxInstances$SyntacticGroup$Type$WithTyp$(), new $c_s_meta_prettyprinters_Show$Sequence($ct_sjsr_WrappedVarArgs__sjs_js_Array__(new $c_sjsr_WrappedVarArgs(), [this.b7($m_s_meta_internal_prettyprinters_TreeSyntax$SyntaxInstances$SyntacticGroup$Type$WithTyp$(), x0$1$2.hi(), false, false), $m_s_meta_prettyprinters_Show$().G().x(" with "), this.b7($m_s_meta_internal_prettyprinters_TreeSyntax$SyntaxInstances$SyntacticGroup$Type$WithTyp$(), x0$1$2.fM(), false, false)])));
+      return new $c_s_meta_prettyprinters_Show$Meta($m_s_meta_internal_prettyprinters_TreeSyntax$SyntaxInstances$SyntacticGroup$Type$WithTyp$(), new $c_s_meta_prettyprinters_Show$Sequence($ct_sjsr_WrappedVarArgs__sjs_js_Array__(new $c_sjsr_WrappedVarArgs(), [this.b7($m_s_meta_internal_prettyprinters_TreeSyntax$SyntaxInstances$SyntacticGroup$Type$WithTyp$(), x0$1$2.hi(), false, false), $m_s_meta_prettyprinters_Show$().G().x(" with "), this.b7($m_s_meta_internal_prettyprinters_TreeSyntax$SyntaxInstances$SyntacticGroup$Type$WithTyp$(), x0$1$2.fN(), false, false)])));
     }
     if ($is_s_meta_Type$And(x0$1$2)) {
       if ((!this.dg.c6)) {
         throw $ct_jl_UnsupportedOperationException__T__(new $c_jl_UnsupportedOperationException(), (this.dg + " doesn't support and types"));
       }
-      return new $c_s_meta_prettyprinters_Show$Meta(new $c_s_meta_internal_prettyprinters_TreeSyntax$SyntaxInstances$SyntacticGroup$Type$InfixTyp("&"), new $c_s_meta_prettyprinters_Show$Sequence($ct_sjsr_WrappedVarArgs__sjs_js_Array__(new $c_sjsr_WrappedVarArgs(), [this.b7(new $c_s_meta_internal_prettyprinters_TreeSyntax$SyntaxInstances$SyntacticGroup$Type$InfixTyp("&"), x0$1$2.hi(), true, false), $m_s_meta_prettyprinters_Show$().G().x(" "), $m_s_meta_prettyprinters_Show$().G().x("&"), $m_s_meta_prettyprinters_Show$().G().x(" "), this.b7(new $c_s_meta_internal_prettyprinters_TreeSyntax$SyntaxInstances$SyntacticGroup$Type$InfixTyp("&"), x0$1$2.fM(), false, true)])));
+      return new $c_s_meta_prettyprinters_Show$Meta(new $c_s_meta_internal_prettyprinters_TreeSyntax$SyntaxInstances$SyntacticGroup$Type$InfixTyp("&"), new $c_s_meta_prettyprinters_Show$Sequence($ct_sjsr_WrappedVarArgs__sjs_js_Array__(new $c_sjsr_WrappedVarArgs(), [this.b7(new $c_s_meta_internal_prettyprinters_TreeSyntax$SyntaxInstances$SyntacticGroup$Type$InfixTyp("&"), x0$1$2.hi(), true, false), $m_s_meta_prettyprinters_Show$().G().x(" "), $m_s_meta_prettyprinters_Show$().G().x("&"), $m_s_meta_prettyprinters_Show$().G().x(" "), this.b7(new $c_s_meta_internal_prettyprinters_TreeSyntax$SyntaxInstances$SyntacticGroup$Type$InfixTyp("&"), x0$1$2.fN(), false, true)])));
     }
     if ($is_s_meta_Type$Or(x0$1$2)) {
       if ((!this.dg.ca)) {
         throw $ct_jl_UnsupportedOperationException__T__(new $c_jl_UnsupportedOperationException(), (this.dg + " doesn't support or types"));
       }
-      return new $c_s_meta_prettyprinters_Show$Meta(new $c_s_meta_internal_prettyprinters_TreeSyntax$SyntaxInstances$SyntacticGroup$Type$InfixTyp("|"), new $c_s_meta_prettyprinters_Show$Sequence($ct_sjsr_WrappedVarArgs__sjs_js_Array__(new $c_sjsr_WrappedVarArgs(), [this.b7(new $c_s_meta_internal_prettyprinters_TreeSyntax$SyntaxInstances$SyntacticGroup$Type$InfixTyp("|"), x0$1$2.hi(), true, false), $m_s_meta_prettyprinters_Show$().G().x(" "), $m_s_meta_prettyprinters_Show$().G().x("|"), $m_s_meta_prettyprinters_Show$().G().x(" "), this.b7(new $c_s_meta_internal_prettyprinters_TreeSyntax$SyntaxInstances$SyntacticGroup$Type$InfixTyp("|"), x0$1$2.fM(), false, true)])));
+      return new $c_s_meta_prettyprinters_Show$Meta(new $c_s_meta_internal_prettyprinters_TreeSyntax$SyntaxInstances$SyntacticGroup$Type$InfixTyp("|"), new $c_s_meta_prettyprinters_Show$Sequence($ct_sjsr_WrappedVarArgs__sjs_js_Array__(new $c_sjsr_WrappedVarArgs(), [this.b7(new $c_s_meta_internal_prettyprinters_TreeSyntax$SyntaxInstances$SyntacticGroup$Type$InfixTyp("|"), x0$1$2.hi(), true, false), $m_s_meta_prettyprinters_Show$().G().x(" "), $m_s_meta_prettyprinters_Show$().G().x("|"), $m_s_meta_prettyprinters_Show$().G().x(" "), this.b7(new $c_s_meta_internal_prettyprinters_TreeSyntax$SyntaxInstances$SyntacticGroup$Type$InfixTyp("|"), x0$1$2.fN(), false, true)])));
     }
     if ($is_s_meta_Type$Refine(x0$1$2)) {
       var $x_33 = $m_s_meta_internal_prettyprinters_TreeSyntax$SyntaxInstances$SyntacticGroup$Type$RefineTyp$();
-      var this$375 = x0$1$2.Bq();
+      var this$375 = x0$1$2.Br();
       var f$5 = new $c_sjsr_AnonFunction1_$$Lambda$412915ce24663401f4bc24349a746e1dbd693dc1(((tpe$2) => new $c_s_meta_prettyprinters_Show$Sequence($ct_sjsr_WrappedVarArgs__sjs_js_Array__(new $c_sjsr_WrappedVarArgs(), [this.b7($m_s_meta_internal_prettyprinters_TreeSyntax$SyntaxInstances$SyntacticGroup$Type$WithTyp$(), tpe$2, false, false), $m_s_meta_prettyprinters_Show$().G().x(" ")]))));
       var this$376 = (this$375.g() ? $m_s_None$() : new $c_s_Some(f$5.M(this$375.B())));
       var default$6 = new $c_sjsr_AnonFunction0_$$Lambda$2bf0f8dc580d6edeb2d6a336c52a1bab3049702d((() => $m_s_meta_prettyprinters_Show$().G().x("")));
@@ -29200,7 +29200,7 @@ $p.ad = (function() {
         var useStar = false;
       }
       var ph = (useStar ? "*" : "_");
-      return new $c_s_meta_prettyprinters_Show$Meta($m_s_meta_internal_prettyprinters_TreeSyntax$SyntaxInstances$SyntacticGroup$Type$SimpleTyp$(), new $c_s_meta_prettyprinters_Show$Sequence($ct_sjsr_WrappedVarArgs__sjs_js_Array__(new $c_sjsr_WrappedVarArgs(), [$m_s_meta_prettyprinters_Show$().a4s(x0$1$2.Bv(), this.ad()), $m_s_meta_prettyprinters_Show$().G().x(ph)])));
+      return new $c_s_meta_prettyprinters_Show$Meta($m_s_meta_internal_prettyprinters_TreeSyntax$SyntaxInstances$SyntacticGroup$Type$SimpleTyp$(), new $c_s_meta_prettyprinters_Show$Sequence($ct_sjsr_WrappedVarArgs__sjs_js_Array__(new $c_sjsr_WrappedVarArgs(), [$m_s_meta_prettyprinters_Show$().a4s(x0$1$2.Bw(), this.ad()), $m_s_meta_prettyprinters_Show$().G().x(ph)])));
     }
     if ($is_s_meta_Type$Wildcard(x0$1$2)) {
       return new $c_s_meta_prettyprinters_Show$Meta($m_s_meta_internal_prettyprinters_TreeSyntax$SyntaxInstances$SyntacticGroup$Type$SimpleTyp$(), new $c_s_meta_prettyprinters_Show$Sequence($ct_sjsr_WrappedVarArgs__sjs_js_Array__(new $c_sjsr_WrappedVarArgs(), [this.ac(((this.dg.c0 && (this.dg.bK || $p_s_meta_internal_prettyprinters_TreeSyntax$SyntaxInstances__questionMarkUsed$1__s_meta_Tree__Z(this, x0$1$2))) ? "?" : "_")), this.ad().x(x0$1$2.gm())])));
@@ -29234,7 +29234,7 @@ $p.ad = (function() {
       return new $c_s_meta_prettyprinters_Show$Meta($m_s_meta_internal_prettyprinters_TreeSyntax$SyntaxInstances$SyntacticGroup$Type$SimpleTyp$(), $m_s_meta_prettyprinters_Show$().G().x(x0$1$2.ci().aW()));
     }
     if ($is_s_meta_Type$TypedParam(x0$1$2)) {
-      return new $c_s_meta_prettyprinters_Show$Meta($m_s_meta_internal_prettyprinters_TreeSyntax$SyntaxInstances$SyntacticGroup$Type$SimpleTyp$(), new $c_s_meta_prettyprinters_Show$Sequence($ct_sjsr_WrappedVarArgs__sjs_js_Array__(new $c_sjsr_WrappedVarArgs(), [$m_s_meta_prettyprinters_Show$().G().x(x0$1$2.ci().aW()), $m_s_meta_prettyprinters_Show$().G().x(": "), this.b7($m_s_meta_internal_prettyprinters_TreeSyntax$SyntaxInstances$SyntacticGroup$Type$Typ$(), x0$1$2.Br(), false, false)])));
+      return new $c_s_meta_prettyprinters_Show$Meta($m_s_meta_internal_prettyprinters_TreeSyntax$SyntaxInstances$SyntacticGroup$Type$SimpleTyp$(), new $c_s_meta_prettyprinters_Show$Sequence($ct_sjsr_WrappedVarArgs__sjs_js_Array__(new $c_sjsr_WrappedVarArgs(), [$m_s_meta_prettyprinters_Show$().G().x(x0$1$2.ci().aW()), $m_s_meta_prettyprinters_Show$().G().x(": "), this.b7($m_s_meta_internal_prettyprinters_TreeSyntax$SyntaxInstances$SyntacticGroup$Type$Typ$(), x0$1$2.Bs(), false, false)])));
     }
     if ($is_s_meta_Type$Param(x0$1$2)) {
       var mods$6 = $p_sci_List__filterCommon__F1__Z__sci_List(x0$1$2.aA(), new $c_sjsr_AnonFunction1_$$Lambda$412915ce24663401f4bc24349a746e1dbd693dc1(((m$2) => $p_s_meta_internal_prettyprinters_TreeSyntax$SyntaxInstances__isVariant$1__s_meta_Mod__Z(this, m$2))), true);
@@ -29257,7 +29257,7 @@ $p.ad = (function() {
         throw $ct_jl_UnsupportedOperationException__T__(new $c_jl_UnsupportedOperationException(), (this.dg + " doesn't support view bounds"));
       }
       var vbounds = $m_s_meta_prettyprinters_Show$().bH(x0$1$2.sQ().f4(new $c_sjsr_AnonFunction1_$$Lambda$412915ce24663401f4bc24349a746e1dbd693dc1(((x$31$2$2) => new $c_s_meta_prettyprinters_Show$Sequence($ct_sjsr_WrappedVarArgs__sjs_js_Array__(new $c_sjsr_WrappedVarArgs(), [$m_s_meta_prettyprinters_Show$().G().x(" "), this.ac("<%"), $m_s_meta_prettyprinters_Show$().G().x(" "), this.ad().x(x$31$2$2)]))))), "", $m_s_meta_prettyprinters_Show$().f6());
-      var cbounds = $m_s_meta_prettyprinters_Show$().bH(x0$1$2.AL().f4(new $c_sjsr_AnonFunction1_$$Lambda$412915ce24663401f4bc24349a746e1dbd693dc1(((x$32$2$2) => new $c_s_meta_prettyprinters_Show$Sequence($ct_sjsr_WrappedVarArgs__sjs_js_Array__(new $c_sjsr_WrappedVarArgs(), [this.ac(":"), $m_s_meta_prettyprinters_Show$().G().x(" "), this.ad().x(x$32$2$2)]))))), "", $m_s_meta_prettyprinters_Show$().f6());
+      var cbounds = $m_s_meta_prettyprinters_Show$().bH(x0$1$2.AM().f4(new $c_sjsr_AnonFunction1_$$Lambda$412915ce24663401f4bc24349a746e1dbd693dc1(((x$32$2$2) => new $c_s_meta_prettyprinters_Show$Sequence($ct_sjsr_WrappedVarArgs__sjs_js_Array__(new $c_sjsr_WrappedVarArgs(), [this.ac(":"), $m_s_meta_prettyprinters_Show$().G().x(" "), this.ad().x(x$32$2$2)]))))), "", $m_s_meta_prettyprinters_Show$().f6());
       return new $c_s_meta_prettyprinters_Show$Sequence($ct_sjsr_WrappedVarArgs__sjs_js_Array__(new $c_sjsr_WrappedVarArgs(), [$m_s_meta_prettyprinters_Show$().gR("", mods$6, " ", this.fh()), variance, this.ad().x(x0$1$2.b5()), this.hl().x(x0$1$2.ba()), tbounds, vbounds, cbounds]));
     }
     if ($is_s_meta_Pat$Var(x0$1$2)) {
@@ -29305,7 +29305,7 @@ $p.ad = (function() {
       var $x_38 = $m_s_meta_prettyprinters_Show$().G().x(" ");
       var $x_37 = this.ad().x(x0$1$2.fQ());
       var $x_36 = $m_s_meta_prettyprinters_Show$().G().x(" ");
-      var x1$18 = x0$1$2.Bh();
+      var x1$18 = x0$1$2.Bi();
       matchEnd6$4$1: {
         var $x_35;
         if ((x1$18 instanceof $c_sci_$colon$colon)) {
@@ -29381,7 +29381,7 @@ $p.ad = (function() {
       rc210 = true;
       x102 = x0$1$2;
       var x$18 = x102;
-      var o315 = (((x$18 !== null) && (x$18 instanceof $c_s_meta_Pat$Typed$PatTypedImpl)) ? new $c_s_Some($ct_T2__O__O__(new $c_T2(), x$18.fx(), x$18.fM())) : $m_s_None$());
+      var o315 = (((x$18 !== null) && (x$18 instanceof $c_s_meta_Pat$Typed$PatTypedImpl)) ? new $c_s_Some($ct_T2__O__O__(new $c_T2(), x$18.fx(), x$18.fN())) : $m_s_None$());
       if ((!o315.g())) {
         var lhs = o315.B().av();
         var rhs = o315.B().a5();
@@ -29395,7 +29395,7 @@ $p.ad = (function() {
       }
     }
     if (rc210) {
-      return new $c_s_meta_prettyprinters_Show$Meta($m_s_meta_internal_prettyprinters_TreeSyntax$SyntaxInstances$SyntacticGroup$Pat$Pattern1$(), new $c_s_meta_prettyprinters_Show$Sequence($ct_sjsr_WrappedVarArgs__sjs_js_Array__(new $c_sjsr_WrappedVarArgs(), [this.b7($m_s_meta_internal_prettyprinters_TreeSyntax$SyntaxInstances$SyntacticGroup$Pat$SimplePattern$(), x102.fx(), false, false), this.ac(":"), $m_s_meta_prettyprinters_Show$().G().x(" "), this.b7($m_s_meta_internal_prettyprinters_TreeSyntax$SyntaxInstances$SyntacticGroup$Type$RefineTyp$(), x102.fM(), false, false)])));
+      return new $c_s_meta_prettyprinters_Show$Meta($m_s_meta_internal_prettyprinters_TreeSyntax$SyntaxInstances$SyntacticGroup$Pat$Pattern1$(), new $c_s_meta_prettyprinters_Show$Sequence($ct_sjsr_WrappedVarArgs__sjs_js_Array__(new $c_sjsr_WrappedVarArgs(), [this.b7($m_s_meta_internal_prettyprinters_TreeSyntax$SyntaxInstances$SyntacticGroup$Pat$SimplePattern$(), x102.fx(), false, false), this.ac(":"), $m_s_meta_prettyprinters_Show$().G().x(" "), this.b7($m_s_meta_internal_prettyprinters_TreeSyntax$SyntaxInstances$SyntacticGroup$Type$RefineTyp$(), x102.fN(), false, false)])));
     }
     if ($is_s_meta_Lit$Boolean(x0$1$2)) {
       var o318 = (((x0$1$2 !== null) && (x0$1$2 instanceof $c_s_meta_Lit$Boolean$LitBooleanImpl)) ? new $c_s_Some(x0$1$2.vn) : $m_s_None$());
@@ -29443,7 +29443,7 @@ $p.ad = (function() {
       var o328 = (((x0$1$2 !== null) && (x0$1$2 instanceof $c_s_meta_Lit$Float$LitFloatImpl)) ? new $c_s_Some(x0$1$2.qu) : $m_s_None$());
       if ((!o328.g())) {
         var value$6 = o328.B();
-        var n = $m_jl_Float$().B4(value$6);
+        var n = $m_jl_Float$().B5(value$6);
         return ((n !== n) ? $m_s_meta_prettyprinters_Show$().G().x("Float.NaN") : ((Infinity === n) ? $m_s_meta_prettyprinters_Show$().G().x("Float.PositiveInfinity") : (((-Infinity) === n) ? $m_s_meta_prettyprinters_Show$().G().x("Float.NegativeInfinity") : (($m_jl_Character$().a5z($m_sc_StringOps$().nS(value$6)) === 102) ? $m_s_meta_prettyprinters_Show$().G().x(value$6) : new $c_s_meta_prettyprinters_Show$Sequence($ct_sjsr_WrappedVarArgs__sjs_js_Array__(new $c_sjsr_WrappedVarArgs(), [$m_s_meta_prettyprinters_Show$().G().x(value$6), $m_s_meta_prettyprinters_Show$().G().x("f")]))))));
       }
     }
@@ -29580,7 +29580,7 @@ $p.ad = (function() {
       return new $c_s_meta_prettyprinters_Show$Sequence($ct_sjsr_WrappedVarArgs__sjs_js_Array__(new $c_sjsr_WrappedVarArgs(), [$m_s_meta_prettyprinters_Show$().gR("", x0$1$2.aA(), " ", this.fh()), this.ac("case"), $m_s_meta_prettyprinters_Show$().G().x(" "), this.ad().x(x0$1$2.b4()), this.hl().x(x0$1$2.ba()), this.ad().x(x0$1$2.fg()), $p_s_meta_internal_prettyprinters_TreeSyntax$SyntaxInstances__init$1__s_meta_Tree__s_meta_prettyprinters_Show$Result(this, x0$1$2)]));
     }
     if ($is_s_meta_Defn$ExtensionGroup(x0$1$2)) {
-      var x1$23 = x0$1$2.AI();
+      var x1$23 = x0$1$2.AJ();
       var m$4 = ($is_s_meta_Term$Block(x1$23) ? this.ad().x(x1$23) : new $c_s_meta_prettyprinters_Show$Sequence($ct_sjsr_WrappedVarArgs__sjs_js_Array__(new $c_sjsr_WrappedVarArgs(), [$m_s_meta_prettyprinters_Show$().G().x(" "), this.ad().x(x1$23)])));
       return new $c_s_meta_prettyprinters_Show$Sequence($ct_sjsr_WrappedVarArgs__sjs_js_Array__(new $c_sjsr_WrappedVarArgs(), [this.ac("extension"), $m_s_meta_prettyprinters_Show$().G().x(" "), this.hl().x(x0$1$2.ba()), this.mD().x(x0$1$2.dZ()), m$4]));
     }
@@ -29850,7 +29850,7 @@ $p.ad = (function() {
     }
     if ($is_s_meta_Case(x0$1$2)) {
       var ppat = this.b7($m_s_meta_internal_prettyprinters_TreeSyntax$SyntaxInstances$SyntacticGroup$Pat$Pattern$(), x0$1$2.e0(), false, false);
-      var this$782 = x0$1$2.AN();
+      var this$782 = x0$1$2.AO();
       var f$9 = new $c_sjsr_AnonFunction1_$$Lambda$412915ce24663401f4bc24349a746e1dbd693dc1(((cond$2$1) => new $c_s_meta_prettyprinters_Show$Sequence($ct_sjsr_WrappedVarArgs__sjs_js_Array__(new $c_sjsr_WrappedVarArgs(), [$m_s_meta_prettyprinters_Show$().G().x(" "), this.ac("if"), $m_s_meta_prettyprinters_Show$().G().x(" "), this.b7($m_s_meta_internal_prettyprinters_TreeSyntax$SyntaxInstances$SyntacticGroup$Term$PostfixExpr$(), cond$2$1, false, false)]))));
       var this$783 = (this$782.g() ? $m_s_None$() : new $c_s_Some(f$9.M(this$782.B())));
       var default$10 = new $c_sjsr_AnonFunction0_$$Lambda$2bf0f8dc580d6edeb2d6a336c52a1bab3049702d((() => $m_s_meta_prettyprinters_Show$None$()));
@@ -29909,7 +29909,7 @@ $p.ad = (function() {
       return new $c_s_meta_prettyprinters_Show$Sequence($ct_sjsr_WrappedVarArgs__sjs_js_Array__(new $c_sjsr_WrappedVarArgs(), [$m_s_meta_prettyprinters_Show$().G().x("case "), ppat, pcond, $m_s_meta_prettyprinters_Show$().G().x(" "), this.ac("=>"), pbody$2]));
     }
     if ($is_s_meta_TypeCase(x0$1$2)) {
-      return new $c_s_meta_prettyprinters_Show$Sequence($ct_sjsr_WrappedVarArgs__sjs_js_Array__(new $c_sjsr_WrappedVarArgs(), [$m_s_meta_prettyprinters_Show$().G().x("case "), this.ad().x(x0$1$2.Bd()), $m_s_meta_prettyprinters_Show$().G().x(" "), this.ac("=>"), $m_s_meta_prettyprinters_Show$().G().x(" "), this.ad().x(x0$1$2.kr())]));
+      return new $c_s_meta_prettyprinters_Show$Sequence($ct_sjsr_WrappedVarArgs__sjs_js_Array__(new $c_sjsr_WrappedVarArgs(), [$m_s_meta_prettyprinters_Show$().G().x("case "), this.ad().x(x0$1$2.Be()), $m_s_meta_prettyprinters_Show$().G().x(" "), this.ac("=>"), $m_s_meta_prettyprinters_Show$().G().x(" "), this.ad().x(x0$1$2.kr())]));
     }
     if ($is_s_meta_Source(x0$1$2)) {
       return $m_s_meta_prettyprinters_Show$().bH(x0$1$2.bp(), $m_s_compat_Platform$().gk, this.ad());
@@ -30324,7 +30324,7 @@ $p.pz = (function(c) {
     }
   }
 });
-$p.B2 = (function(ch) {
+$p.B3 = (function(ch) {
   switch ((($m_jl_UnicodeData$().lq(ch) << 24) >> 24)) {
     case 2:
     case 1:
@@ -30674,12 +30674,12 @@ function $p_s_meta_internal_tokenizers_LegacyScanner__getStringPart__Z__V($thiz,
   }
 }
 function $p_s_meta_internal_tokenizers_LegacyScanner__fetchXmlPart__Z($thiz) {
-  var x1 = $thiz.EF.Q1($thiz.aJ.aB());
+  var x1 = $thiz.EG.Q1($thiz.aJ.aB());
   if ((x1 instanceof $c_s_Some)) {
     var p3 = x1.a9;
     if ((p3 !== null)) {
       var end = p3.aK();
-      var isLastPart = p3.Hw();
+      var isLastPart = p3.Hx();
       $p_s_meta_internal_tokenizers_LegacyScanner__finishComposite__I__I__V($thiz, 1000, end);
       if (isLastPart) {
         $thiz.kl.cL(1001);
@@ -30726,7 +30726,7 @@ function $p_s_meta_internal_tokenizers_LegacyScanner__getLitChars__C__Z($thiz, d
   }
 }
 function $p_s_meta_internal_tokenizers_LegacyScanner__fetchLT$1__V($thiz) {
-  var last = (($thiz.P.br >= 2) ? $thiz.P.fN.a[(($thiz.P.br - 2) | 0)] : 32);
+  var last = (($thiz.P.br >= 2) ? $thiz.P.fO.a[(($thiz.P.br - 2) | 0)] : 32);
   $thiz.P.bj();
   matchResult: {
     switch (last) {
@@ -30736,7 +30736,7 @@ function $p_s_meta_internal_tokenizers_LegacyScanner__fetchLT$1__V($thiz) {
       case 123:
       case 40:
       case 62: {
-        if ((($m_s_meta_internal_tokenizers_Chars$().B2($thiz.P.ap) || ($thiz.P.ap === 33)) || ($thiz.P.ap === 63))) {
+        if ((($m_s_meta_internal_tokenizers_Chars$().B3($thiz.P.ap) || ($thiz.P.ap === 33)) || ($thiz.P.ap === 63))) {
           if ($thiz.h2.bC) {
             $thiz.ab8();
           } else {
@@ -31035,7 +31035,7 @@ function $c_s_meta_internal_tokenizers_LegacyScanner(input, dialect) {
   this.p8 = 0;
   this.bV = null;
   this.dB = null;
-  this.EF = null;
+  this.EG = null;
   this.rd = input;
   this.h2 = dialect;
   this.dt = new $c_s_meta_internal_tokenizers_Reporter$$anon$1(input);
@@ -31049,7 +31049,7 @@ function $c_s_meta_internal_tokenizers_LegacyScanner(input, dialect) {
   this.p8 = 0;
   this.bV = $ct_scm_StringBuilder__(new $c_scm_StringBuilder());
   this.dB = $m_sci_Nil$();
-  this.EF = $m_scm_Map$().dd();
+  this.EG = $m_scm_Map$().dd();
 }
 $p = $c_s_meta_internal_tokenizers_LegacyScanner.prototype = new $h_O();
 $p.constructor = $c_s_meta_internal_tokenizers_LegacyScanner;
@@ -31105,7 +31105,7 @@ $p.adE = (function() {
   }
 });
 $p.a3G = (function() {
-  return (this.P.br >= this.P.fN.a.length);
+  return (this.P.br >= this.P.fO.a.length);
 });
 $p.Ix = (function() {
   var lastToken = this.aJ.dR();
@@ -31157,7 +31157,7 @@ $p.Ix = (function() {
   }
   if ((this.kl.dR() === (-3))) {
     this.aJ.nT(((this.P.br - 1) | 0));
-    if ((((this.aJ.mu() > 0) && (this.P.fN.a[this.aJ.mu()] === 10)) && (this.P.fN.a[((this.aJ.mu() - 1) | 0)] === 13))) {
+    if ((((this.aJ.mu() > 0) && (this.P.fO.a[this.aJ.mu()] === 10)) && (this.P.fO.a[((this.aJ.mu() - 1) | 0)] === 13))) {
       this.aJ.nT(((this.aJ.mu() - 1) | 0));
     }
     this.aat();
@@ -31170,8 +31170,8 @@ $p.Ix = (function() {
   }
   if ((this.aJ.dR() !== 7)) {
     this.aJ.jK(((this.P.br - 2) | 0));
-    if (((this.P.br >= this.P.fN.a.length) && (this.P.ap === 26))) {
-      this.aJ.jK(((this.P.fN.a.length - 1) | 0));
+    if (((this.P.br >= this.P.fO.a.length) && (this.P.ap === 26))) {
+      this.aJ.jK(((this.P.fO.a.length - 1) | 0));
     }
   }
 });
@@ -31747,16 +31747,16 @@ $p.ab8 = (function() {
     var x1$1 = these.q();
     var lastFrom = (x0 | 0);
     var to = ((x1$1.re - 1) | 0);
-    this.EF.sM(lastFrom, new $c_T2$mcIZ$sp(to, false));
+    this.EG.sM(lastFrom, new $c_T2$mcIZ$sp(to, false));
     acc = ((1 + x1$1.rf) | 0);
     these = these.s();
   }
   var lastFrom$3 = (acc | 0);
-  this.EF.sM(lastFrom$3, new $c_T2$mcIZ$sp(result, true));
+  this.EG.sM(lastFrom$3, new $c_T2$mcIZ$sp(result, true));
   $p_s_meta_internal_tokenizers_LegacyScanner__fetchXmlPart__Z(this);
 });
 $p.ab7 = (function() {
-  $m_s_Predef$().Bg((this.P.ap === 36));
+  $m_s_Predef$().Bh((this.P.ap === 36));
   var start = this.P.br;
   var exploratoryInput = new $c_s_meta_inputs_Input$Slice(this.rd, start, this.rd.ff().a.length);
   var exploratoryScanner = new $c_s_meta_internal_tokenizers_LegacyScanner(exploratoryInput, this.h2.QJ());
@@ -32709,19 +32709,19 @@ var $d_s_meta_internal_tokenizers_ScalametaTokenizer = new $TypeData().i($c_s_me
   DT: 1
 }));
 function $p_s_meta_internal_tokenizers_XmlParser__Xml__s_meta_internal_tokenizers_XmlParser$Xml$($thiz) {
-  if (($thiz.EG === null)) {
+  if (($thiz.EH === null)) {
     $p_s_meta_internal_tokenizers_XmlParser__Xml$lzycompute$1__V($thiz);
   }
-  return $thiz.EG;
+  return $thiz.EH;
 }
 function $p_s_meta_internal_tokenizers_XmlParser__Xml$lzycompute$1__V($thiz) {
-  if (($thiz.EG === null)) {
-    $thiz.EG = new $c_s_meta_internal_tokenizers_XmlParser$Xml$($thiz);
+  if (($thiz.EH === null)) {
+    $thiz.EH = new $c_s_meta_internal_tokenizers_XmlParser$Xml$($thiz);
   }
 }
 /** @constructor */
 function $c_s_meta_internal_tokenizers_XmlParser(dialect) {
-  this.EG = null;
+  this.EH = null;
   this.M4 = null;
   this.M4 = new $c_s_meta_internal_tokenizers_ScalaExprPositionParser(dialect);
 }
@@ -32892,7 +32892,7 @@ $p.a7g = (function(evidence$3) {
           lastAgg = parsedAgg;
           continue;
         }
-        var res$2$1 = (sepCut ? evidence$3.fO(beforeSepIndex, endCut) : $p_s_meta_internal_fastparse_internal_RepImpls$__end$4__I__I__I__Z__I__s_meta_internal_fastparse_ParsingRun__s_meta_internal_fastparse_Implicits$Repeater__O__s_meta_internal_fastparse_ParsingRun(this$3, beforeSepIndex, beforeSepIndex, nextCount, endCut, 1, evidence$3, repeater, (void 0)));
+        var res$2$1 = (sepCut ? evidence$3.fP(beforeSepIndex, endCut) : $p_s_meta_internal_fastparse_internal_RepImpls$__end$4__I__I__I__Z__I__s_meta_internal_fastparse_ParsingRun__s_meta_internal_fastparse_Implicits$Repeater__O__s_meta_internal_fastparse_ParsingRun(this$3, beforeSepIndex, beforeSepIndex, nextCount, endCut, 1, evidence$3, repeater, (void 0)));
         if (verboseFailures) {
           var startIndex$3 = startIndex$1;
           var $x_3 = new $c_sjsr_AnonFunction0_$$Lambda$2bf0f8dc580d6edeb2d6a336c52a1bab3049702d(((parsedMsg) => (() => ($m_s_meta_internal_fastparse_internal_Util$().aM(parsedMsg.aG) + ".rep(1)")))(parsedMsg));
@@ -36686,7 +36686,7 @@ $p.a6I = (function(evidence$31) {
     var parsedAgg$macro$15 = evidence$31.w;
     elem$1 = (!(!(elem$1 | evidence$31.f)));
     if ((!evidence$31.h)) {
-      var res$1 = (evidence$31.f ? evidence$31 : ((count$macro$9 < 1) ? evidence$31.fO(startIndex$macro$8, elem$1) : evidence$31.e6((void 0), startIndex$macro$8, elem$1)));
+      var res$1 = (evidence$31.f ? evidence$31 : ((count$macro$9 < 1) ? evidence$31.fP(startIndex$macro$8, elem$1) : evidence$31.e6((void 0), startIndex$macro$8, elem$1)));
       if (evidence$31.F) {
         var $x_7 = startIndex$macro$8;
         var $x_6 = new $c_sjsr_AnonFunction0_$$Lambda$2bf0f8dc580d6edeb2d6a336c52a1bab3049702d(((parsedMsg$macro$13) => (() => ($m_s_meta_internal_fastparse_internal_Util$().aM(parsedMsg$macro$13.aG) + ".rep(1)")))(parsedMsg$macro$13));
@@ -37257,7 +37257,7 @@ $p.a6Y = (function(evidence$38) {
   if (instrument) {
     evidence$38.S.bg(new $c_Lsourcecode_Name("NameStart").I, startIndex);
   }
-  var x1$3 = new $c_sjsr_AnonFunction1_$$Lambda$412915ce24663401f4bc24349a746e1dbd693dc1(((ch$2) => this.B2($uC(ch$2))));
+  var x1$3 = new $c_sjsr_AnonFunction1_$$Lambda$412915ce24663401f4bc24349a746e1dbd693dc1(((ch$2) => this.B3($uC(ch$2))));
   var startIndex$2 = evidence$38.e;
   if (evidence$38.T.a3(evidence$38.e)) {
     var this$2 = evidence$38.T;
@@ -37320,7 +37320,7 @@ $p.a6X = (function(evidence$39) {
   return res;
 });
 $p.abH = (function(ch) {
-  if (this.B2(ch)) {
+  if (this.B3(ch)) {
     return true;
   } else {
     switch ((($m_jl_UnicodeData$().lq(ch) << 24) >> 24)) {
@@ -37338,7 +37338,7 @@ $p.abH = (function(ch) {
     }
   }
 });
-$p.B2 = (function(ch) {
+$p.B3 = (function(ch) {
   switch ((($m_jl_UnicodeData$().lq(ch) << 24) >> 24)) {
     case 2:
     case 1:
@@ -37622,7 +37622,7 @@ function $h_s_meta_internal_trees_package$() {
 $h_s_meta_internal_trees_package$.prototype = $p;
 $p.gl = (function(clazz, rank) {
   while (true) {
-    $m_s_Predef$().Bg((rank >= 0));
+    $m_s_Predef$().Bh((rank >= 0));
     if ((rank === 0)) {
       return clazz;
     } else {
@@ -37768,9 +37768,9 @@ function $h_s_meta_internal_trees_package$XtensionTreesMods$() {
 }
 $h_s_meta_internal_trees_package$XtensionTreesMods$.prototype = $p;
 $p.pu = (function(this$, classifier) {
-  return this$.fP(new $c_sjsr_AnonFunction1_$$Lambda$412915ce24663401f4bc24349a746e1dbd693dc1(((x$2) => classifier.V(x$2))));
+  return this$.fK(new $c_sjsr_AnonFunction1_$$Lambda$412915ce24663401f4bc24349a746e1dbd693dc1(((x$2) => classifier.V(x$2))));
 });
-$p.fK = (function(this$, tag, classifier) {
+$p.fL = (function(this$, tag, classifier) {
   return this$.ln(new $c_s_meta_internal_trees_package$XtensionTreesMods$$anonfun$first$extension$1(classifier, tag));
 });
 var $d_s_meta_internal_trees_package$XtensionTreesMods$ = new $TypeData().i($c_s_meta_internal_trees_package$XtensionTreesMods$, "scala.meta.internal.trees.package$XtensionTreesMods$", ({
@@ -40668,13 +40668,13 @@ function $s_Lscalameta\uff3fast_ScalametaAST__scalameta_ast$ScalametaAST$$lint$1
 }
 /** @constructor */
 function $c_Lscalameta\uff3fast_ScalametaAST() {
-  this.Ho = null;
+  this.Hp = null;
   this.a0X = null;
   this.a0W = null;
   this.NY = null;
   this.a0V = null;
-  this.Ho = $m_sci_Nil$().d($ct_sjsr_WrappedVarArgs__sjs_js_Array__(new $c_sjsr_WrappedVarArgs(), [$m_s_meta_dialects_package$().Da, $m_s_meta_dialects_package$().la]));
-  this.a0X = $m_sci_Map$().m(new $c_sc_MapView$MapValues(new $c_sc_MapView$Id($m_sci_Map$().m($ct_sjsr_WrappedVarArgs__sjs_js_Array__(new $c_sjsr_WrappedVarArgs(), [$ct_T2__O__O__(new $c_T2(), "Auto", this.Ho), $ct_T2__O__O__(new $c_T2(), "Scala3", $m_sci_Nil$().d($ct_sjsr_WrappedVarArgs__sjs_js_Array__(new $c_sjsr_WrappedVarArgs(), [$m_s_meta_dialects_package$().la]))), $ct_T2__O__O__(new $c_T2(), "Scala213Source3", $m_sci_Nil$().d($ct_sjsr_WrappedVarArgs__sjs_js_Array__(new $c_sjsr_WrappedVarArgs(), [$m_s_meta_dialects_package$().Da]))), $ct_T2__O__O__(new $c_T2(), "Scala213", $m_sci_Nil$().d($ct_sjsr_WrappedVarArgs__sjs_js_Array__(new $c_sjsr_WrappedVarArgs(), [$m_s_meta_dialects_package$().hw]))), $ct_T2__O__O__(new $c_T2(), "Scala212Source3", $m_sci_Nil$().d($ct_sjsr_WrappedVarArgs__sjs_js_Array__(new $c_sjsr_WrappedVarArgs(), [$m_s_meta_dialects_package$().KU]))), $ct_T2__O__O__(new $c_T2(), "Scala212", $m_sci_Nil$().d($ct_sjsr_WrappedVarArgs__sjs_js_Array__(new $c_sjsr_WrappedVarArgs(), [$m_s_meta_dialects_package$().nv]))), $ct_T2__O__O__(new $c_T2(), "Scala211", $m_sci_Nil$().d($ct_sjsr_WrappedVarArgs__sjs_js_Array__(new $c_sjsr_WrappedVarArgs(), [$m_s_meta_dialects_package$().m5]))), $ct_T2__O__O__(new $c_T2(), "Scala210", $m_sci_Nil$().d($ct_sjsr_WrappedVarArgs__sjs_js_Array__(new $c_sjsr_WrappedVarArgs(), [$m_s_meta_dialects_package$().yf])))]))), new $c_sr_AbstractFunction1_$$Lambda$7afc3dd0acc1681fb022ef921c83979087aaa919(((x$1$2$2) => {
+  this.Hp = $m_sci_Nil$().d($ct_sjsr_WrappedVarArgs__sjs_js_Array__(new $c_sjsr_WrappedVarArgs(), [$m_s_meta_dialects_package$().Db, $m_s_meta_dialects_package$().la]));
+  this.a0X = $m_sci_Map$().m(new $c_sc_MapView$MapValues(new $c_sc_MapView$Id($m_sci_Map$().m($ct_sjsr_WrappedVarArgs__sjs_js_Array__(new $c_sjsr_WrappedVarArgs(), [$ct_T2__O__O__(new $c_T2(), "Auto", this.Hp), $ct_T2__O__O__(new $c_T2(), "Scala3", $m_sci_Nil$().d($ct_sjsr_WrappedVarArgs__sjs_js_Array__(new $c_sjsr_WrappedVarArgs(), [$m_s_meta_dialects_package$().la]))), $ct_T2__O__O__(new $c_T2(), "Scala213Source3", $m_sci_Nil$().d($ct_sjsr_WrappedVarArgs__sjs_js_Array__(new $c_sjsr_WrappedVarArgs(), [$m_s_meta_dialects_package$().Db]))), $ct_T2__O__O__(new $c_T2(), "Scala213", $m_sci_Nil$().d($ct_sjsr_WrappedVarArgs__sjs_js_Array__(new $c_sjsr_WrappedVarArgs(), [$m_s_meta_dialects_package$().hw]))), $ct_T2__O__O__(new $c_T2(), "Scala212Source3", $m_sci_Nil$().d($ct_sjsr_WrappedVarArgs__sjs_js_Array__(new $c_sjsr_WrappedVarArgs(), [$m_s_meta_dialects_package$().KU]))), $ct_T2__O__O__(new $c_T2(), "Scala212", $m_sci_Nil$().d($ct_sjsr_WrappedVarArgs__sjs_js_Array__(new $c_sjsr_WrappedVarArgs(), [$m_s_meta_dialects_package$().nv]))), $ct_T2__O__O__(new $c_T2(), "Scala211", $m_sci_Nil$().d($ct_sjsr_WrappedVarArgs__sjs_js_Array__(new $c_sjsr_WrappedVarArgs(), [$m_s_meta_dialects_package$().m5]))), $ct_T2__O__O__(new $c_T2(), "Scala210", $m_sci_Nil$().d($ct_sjsr_WrappedVarArgs__sjs_js_Array__(new $c_sjsr_WrappedVarArgs(), [$m_s_meta_dialects_package$().yf])))]))), new $c_sr_AbstractFunction1_$$Lambda$7afc3dd0acc1681fb022ef921c83979087aaa919(((x$1$2$2) => {
     var f = ((x$2$2$2) => x$2$2$2.J3(true).a61(true));
     if ((x$1$2$2 === $m_sci_Nil$())) {
       return $m_sci_Nil$();
@@ -40748,19 +40748,19 @@ $p.a9w = (function(src, outputType, packageName, wildcardImport, ruleNameOption,
 $p.a9y = (function(args) {
   var input$lzy = new $c_sr_LazyRef();
   var begin = $ct_ju_Date__(new $c_ju_Date());
-  var this$2 = args.AQ();
+  var this$2 = args.AR();
   if (this$2.g()) {
-    var $x_1 = this.Ho;
+    var $x_1 = this.Hp;
   } else {
     var x0 = this$2.B();
     var $x_1 = this.a0X.hV(x0, new $c_sr_AbstractFunction0_$$Lambda$07eded5776954a9c145e92c329afd52873ad179c(((x) => (() => {
       $m_s_Console$().aal().ad6(("invalid dialct " + x));
-      return this.Ho;
+      return this.Hp;
     }))(x0)));
   }
   var this$5 = $x_1;
   var f = ((x$8$2$2) => {
-    args.Bk();
+    args.Bl();
     return x$8$2$2;
   });
   if ((this$5 === $m_sci_Nil$())) {
@@ -40948,7 +40948,7 @@ var $d_Lscalameta\uff3fast_ScalametaAST = new $TypeData().i($c_Lscalameta\uff3fa
 function $c_Lscalameta\uff3fast_ScalametaBug2921$() {
   this.a15 = null;
   $n_Lscalameta\uff3fast_ScalametaBug2921$ = this;
-  this.a15 = $m_sci_Seq$().HI($ct_sjsr_WrappedVarArgs__sjs_js_Array__(new $c_sjsr_WrappedVarArgs(), [$ct_T2__O__O__(new $c_T2(), "Lit.Unit(())", "Lit.Unit()"), $ct_T2__O__O__(new $c_T2(), "Lit.Null(null)", "Lit.Null()")]));
+  this.a15 = $m_sci_Seq$().Au($ct_sjsr_WrappedVarArgs__sjs_js_Array__(new $c_sjsr_WrappedVarArgs(), [$ct_T2__O__O__(new $c_T2(), "Lit.Unit(())", "Lit.Unit()"), $ct_T2__O__O__(new $c_T2(), "Lit.Null(null)", "Lit.Null()")]));
 }
 $p = $c_Lscalameta\uff3fast_ScalametaBug2921$.prototype = new $h_O();
 $p.constructor = $c_Lscalameta\uff3fast_ScalametaBug2921$;
@@ -41041,9 +41041,9 @@ function $h_Lsourcecode_SourceValue() {
 $h_Lsourcecode_SourceValue.prototype = $p;
 /** @constructor */
 function $c_jl_Character$() {
-  this.Bx = null;
+  this.By = null;
   $n_jl_Character$ = this;
-  this.Bx = $constArrUDiffs_I(67, "1C]4m6m=c4]4]4]4]4]4]4]4]4]3g4]2m9]2m1Jm1m9s4g5mm6]3]4mm12>mEm1m6m1]3]=]DI]1<m24mIs4g2c4w9];]4]<]3m3m=m3mH]8]2m=mBHm3]4mK3{gggg2:g=m@]13]4E]");
+  this.By = $constArrUDiffs_I(67, "1C]4m6m=c4]4]4]4]4]4]4]4]4]3g4]2m9]2m1Jm1m9s4g5mm6]3]4mm12>mEm1m6m1]3]=]DI]1<m24mIs4g2c4w9];]4]<]3m3m=m3mH]8]2m=mBHm3]4mK3{gggg2:g=m@]13]4E]");
 }
 $p = $c_jl_Character$.prototype = new $h_O();
 $p.constructor = $c_jl_Character$;
@@ -41065,19 +41065,19 @@ $p.a2U = (function(codePoint, radix) {
   } else if (((((codePoint - 65345) | 0) >>> 0) <= 25)) {
     var value = ((codePoint - 65335) | 0);
   } else {
-    var p = $m_ju_Arrays$().a2r(this.Bx, codePoint);
+    var p = $m_ju_Arrays$().a2r(this.By, codePoint);
     var zeroCodePointIndex = ((p < 0) ? (((-2) - p) | 0) : p);
     if ((zeroCodePointIndex < 0)) {
       var value = (-1);
     } else {
-      var v = ((codePoint - this.Bx.a[zeroCodePointIndex]) | 0);
+      var v = ((codePoint - this.By.a[zeroCodePointIndex]) | 0);
       var value = ((v > 9) ? (-1) : v);
     }
   }
   return ((value < radix) ? value : (-1));
 });
 $p.abO = (function(ch) {
-  return ((ch < 256) ? (ch === 48) : ($m_ju_Arrays$().a2r(this.Bx, ch) >= 0));
+  return ((ch < 256) ? (ch === 48) : ($m_ju_Arrays$().a2r(this.By, ch) >= 0));
 });
 $p.aaJ = (function(digit, radix) {
   if ((((((radix - 2) | 0) >>> 0) > 34) || ((digit >>> 0) >= (radix >>> 0)))) {
@@ -41314,7 +41314,7 @@ $p.constructor = $c_jl_Float$;
 function $h_jl_Float$() {
 }
 $h_jl_Float$.prototype = $p;
-$p.B4 = (function(s) {
+$p.B5 = (function(s) {
   var groups = $p_jl_Float$__parseFloatRegExp__O(this).exec(s);
   if ((groups === null)) {
     throw new $c_jl_NumberFormatException((("For input string: \"" + s) + "\""));
@@ -41739,7 +41739,7 @@ function $m_jl_String$() {
   return $n_jl_String$;
 }
 function $ct_jl_Throwable__T__Z__Z__($thiz, message, enableSuppression, writableStackTrace) {
-  $thiz.By = message;
+  $thiz.Bz = message;
   $thiz.Jh = writableStackTrace;
   if (writableStackTrace) {
     $thiz.a3b();
@@ -41753,13 +41753,13 @@ function $ct_jl_Throwable__T__jl_Throwable__Z__Z__($thiz, message, cause, enable
 class $c_jl_Throwable extends Error {
   constructor() {
     super();
-    this.By = null;
+    this.Bz = null;
     this.Jh = false;
     this.QZ = null;
     this.sV = null;
   }
   hC() {
-    return this.By;
+    return this.Bz;
   }
   a3b() {
     var reference = ((this instanceof $c_sjs_js_JavaScriptException) ? this.ga : this);
@@ -41833,7 +41833,7 @@ function $c_Ljava_math_BigDecimal$() {
     var $x_3 = (value << 1);
     var $x_1_$_lo = $x_2[$x_3];
     var $x_1_$_hi = $x_2[(($x_3 + 1) | 0)];
-    result.a[value] = $x_4.AG($x_1_$_lo, $x_1_$_hi);
+    result.a[value] = $x_4.AH($x_1_$_lo, $x_1_$_hi);
     i = ((1 + i) | 0);
   }
   this.pR = this.a4j(19, 10);
@@ -41847,7 +41847,7 @@ function $c_Ljava_math_BigDecimal$() {
     var $x_7 = (value$1 << 1);
     var $x_5_$_lo = $x_6[$x_7];
     var $x_5_$_hi = $x_6[(($x_7 + 1) | 0)];
-    result$2.a[value$1] = $x_8.AG($x_5_$_lo, $x_5_$_hi);
+    result$2.a[value$1] = $x_8.AH($x_5_$_lo, $x_5_$_hi);
     i$1 = ((1 + i$1) | 0);
   }
   var result$3 = new ($d_Ljava_math_BigDecimal.r().C)(11);
@@ -41962,7 +41962,7 @@ $p.a47 = (function(parityBit, fraction, roundingMode) {
     }
   }
 });
-$p.B5 = (function(longValue_$_lo, longValue_$_hi) {
+$p.B6 = (function(longValue_$_lo, longValue_$_hi) {
   if ((((longValue_$_hi === (-1)) ? ((longValue_$_lo >>> 0) < 2147483648) : (longValue_$_hi < (-1))) || ((longValue_$_hi === 0) ? ((longValue_$_lo >>> 0) > 2147483647) : (longValue_$_hi > 0)))) {
     throw new $c_jl_ArithmeticException(("Out of int range: " + $s_RTLong__toString__I__I__T(longValue_$_lo, longValue_$_hi)));
   }
@@ -41976,7 +41976,7 @@ $p.abW = (function(longScale_$_lo, longScale_$_hi) {
     return ((longScale_$_hi >= 0) ? $ct_Ljava_math_BigDecimal__I__I__(new $c_Ljava_math_BigDecimal(), 0, 2147483647) : $ct_Ljava_math_BigDecimal__I__I__(new $c_Ljava_math_BigDecimal(), 0, (-2147483648)));
   }
 });
-$p.AG = (function(sValue_$_lo, sValue_$_hi) {
+$p.AH = (function(sValue_$_lo, sValue_$_hi) {
   if ((sValue_$_hi < 0)) {
     var lo = (~sValue_$_lo);
     var hi = (~sValue_$_hi);
@@ -42021,14 +42021,14 @@ function $c_Ljava_math_BigInteger$() {
   this.pS = null;
   this.lA = null;
   this.lB = null;
-  this.BB = null;
+  this.BC = null;
   this.R4 = null;
   this.Jk = null;
   $n_Ljava_math_BigInteger$ = this;
   this.pS = $ct_Ljava_math_BigInteger__I__I__(new $c_Ljava_math_BigInteger(), 1, 1);
   this.lA = $ct_Ljava_math_BigInteger__I__I__(new $c_Ljava_math_BigInteger(), 1, 10);
   this.lB = $ct_Ljava_math_BigInteger__I__I__(new $c_Ljava_math_BigInteger(), 0, 0);
-  this.BB = $ct_Ljava_math_BigInteger__I__I__(new $c_Ljava_math_BigInteger(), (-1), 1);
+  this.BC = $ct_Ljava_math_BigInteger__I__I__(new $c_Ljava_math_BigInteger(), (-1), 1);
   this.R4 = new ($d_Ljava_math_BigInteger.r().C)([this.lB, this.pS, $ct_Ljava_math_BigInteger__I__I__(new $c_Ljava_math_BigInteger(), 1, 2), $ct_Ljava_math_BigInteger__I__I__(new $c_Ljava_math_BigInteger(), 1, 3), $ct_Ljava_math_BigInteger__I__I__(new $c_Ljava_math_BigInteger(), 1, 4), $ct_Ljava_math_BigInteger__I__I__(new $c_Ljava_math_BigInteger(), 1, 5), $ct_Ljava_math_BigInteger__I__I__(new $c_Ljava_math_BigInteger(), 1, 6), $ct_Ljava_math_BigInteger__I__I__(new $c_Ljava_math_BigInteger(), 1, 7), $ct_Ljava_math_BigInteger__I__I__(new $c_Ljava_math_BigInteger(), 1, 8), $ct_Ljava_math_BigInteger__I__I__(new $c_Ljava_math_BigInteger(), 1, 9), this.lA]);
   var result = new ($d_Ljava_math_BigInteger.r().C)(32);
   var i = 0;
@@ -42055,7 +42055,7 @@ $p.iv = (function(lVal_$_lo, lVal_$_hi) {
       var hi = ((((-lVal_$_hi) | 0) - ((lo !== 0) | 0)) | 0);
       return $ct_Ljava_math_BigInteger__I__J__(new $c_Ljava_math_BigInteger(), (-1), lo, hi);
     } else {
-      return this.BB;
+      return this.BC;
     }
   } else {
     return (((lVal_$_hi === 0) ? ((lVal_$_lo >>> 0) <= 10) : (lVal_$_hi < 0)) ? this.R4.a[lVal_$_lo] : $ct_Ljava_math_BigInteger__I__J__(new $c_Ljava_math_BigInteger(), 1, lVal_$_lo, lVal_$_hi));
@@ -42229,7 +42229,7 @@ function $m_ju_internal_GenericArrayOps$ReusableAnyRefArrayOps$() {
   return $n_ju_internal_GenericArrayOps$ReusableAnyRefArrayOps$;
 }
 function $p_ju_regex_Matcher__resetMatch__ju_regex_Matcher($thiz) {
-  $thiz.BF = 0;
+  $thiz.BG = 0;
   $thiz.sW = null;
   $thiz.pW = 0;
   return $thiz;
@@ -42246,14 +42246,14 @@ function $c_ju_regex_Matcher(pattern0, input0) {
   this.Jt = null;
   this.Jv = 0;
   this.o9 = null;
-  this.BF = 0;
+  this.BG = 0;
   this.sW = null;
   this.pW = 0;
   this.Ju = pattern0;
   this.Jt = input0;
   this.Jv = 0;
   this.o9 = this.Jt;
-  this.BF = 0;
+  this.BG = 0;
   this.sW = null;
   this.pW = 0;
 }
@@ -42266,10 +42266,10 @@ $h_ju_regex_Matcher.prototype = $p;
 $p.a3h = (function() {
   var this$1 = this.Ju;
   var input = this.o9;
-  var start = this.BF;
+  var start = this.BG;
   var mtch = this$1.ac2(input, start);
   var end = (this$1.Jw.lastIndex | 0);
-  this.BF = ((mtch !== null) ? ((end === (mtch.index | 0)) ? ((1 + end) | 0) : end) : ((1 + this.o9.length) | 0));
+  this.BG = ((mtch !== null) ? ((end === (mtch.index | 0)) ? ((1 + end) | 0) : end) : ((1 + this.o9.length) | 0));
   this.sW = mtch;
   return (mtch !== null);
 });
@@ -42733,20 +42733,20 @@ function $m_s_Console$() {
   return $n_s_Console$;
 }
 function $ct_s_Enumeration__I__($thiz, initial) {
-  $thiz.BM = $ct_scm_HashMap__(new $c_scm_HashMap());
+  $thiz.BN = $ct_scm_HashMap__(new $c_scm_HashMap());
   $ct_scm_HashMap__(new $c_scm_HashMap());
   $thiz.mP = initial;
-  $thiz.BL = initial;
-  $thiz.BK = ((initial < 0) ? initial : 0);
+  $thiz.BM = initial;
+  $thiz.BL = ((initial < 0) ? initial : 0);
   return $thiz;
 }
 /** @constructor */
 function $c_s_Enumeration() {
-  this.BM = null;
+  this.BN = null;
   this.mP = 0;
   this.kK = null;
+  this.BM = 0;
   this.BL = 0;
-  this.BK = 0;
 }
 $p = $c_s_Enumeration.prototype = new $h_O();
 $p.constructor = $c_s_Enumeration;
@@ -47779,7 +47779,7 @@ $p.constructor = $c_s_meta_Importer$Quasi$;
 function $h_s_meta_Importer$Quasi$() {
 }
 $h_s_meta_Importer$Quasi$.prototype = $p;
-$p.HA = (function(rank, tree) {
+$p.HB = (function(rank, tree) {
   var result$macro$18 = (tree !== null);
   var x1 = (result$macro$18 ? $ct_T2__O__O__(new $c_T2(), true, $m_sci_Nil$()) : $ct_T2__O__O__(new $c_T2(), false, $m_sci_Nil$().d($ct_sjsr_WrappedVarArgs__sjs_js_Array__(new $c_sjsr_WrappedVarArgs(), ["tree is equal to null"]))));
   matchEnd8: {
@@ -48251,7 +48251,7 @@ $p.constructor = $c_s_meta_Lit$Unit$;
 function $h_s_meta_Lit$Unit$() {
 }
 $h_s_meta_Lit$Unit$.prototype = $p;
-$p.Ax = (function() {
+$p.Ay = (function() {
   return new $c_s_meta_Lit$Unit$LitUnitImpl(null, null, null);
 });
 var $d_s_meta_Lit$Unit$ = new $TypeData().i($c_s_meta_Lit$Unit$, "scala.meta.Lit$Unit$", ({
@@ -48600,7 +48600,7 @@ $p.constructor = $c_s_meta_Mod$Implicit$;
 function $h_s_meta_Mod$Implicit$() {
 }
 $h_s_meta_Mod$Implicit$.prototype = $p;
-$p.Ay = (function() {
+$p.Az = (function() {
   return new $c_s_meta_Mod$Implicit$ModImplicitImpl(null, null, null);
 });
 var $d_s_meta_Mod$Implicit$ = new $TypeData().i($c_s_meta_Mod$Implicit$, "scala.meta.Mod$Implicit$", ({
@@ -50266,7 +50266,7 @@ $p.constructor = $c_s_meta_Pat$Tuple$;
 function $h_s_meta_Pat$Tuple$() {
 }
 $h_s_meta_Pat$Tuple$.prototype = $p;
-$p.HH = (function(args) {
+$p.HI = (function(args) {
   var result$macro$2 = (args !== null);
   var x1 = (result$macro$2 ? $ct_T2__O__O__(new $c_T2(), true, $m_sci_Nil$()) : $ct_T2__O__O__(new $c_T2(), false, $m_sci_Nil$().d($ct_sjsr_WrappedVarArgs__sjs_js_Array__(new $c_sjsr_WrappedVarArgs(), ["args is equal to null"]))));
   matchEnd8: {
@@ -50716,7 +50716,7 @@ $p.constructor = $c_s_meta_Pkg$;
 function $h_s_meta_Pkg$() {
 }
 $h_s_meta_Pkg$.prototype = $p;
-$p.Aw = (function(ref, stats) {
+$p.Ax = (function(ref, stats) {
   var result$macro$2 = (ref !== null);
   var x1 = (result$macro$2 ? $ct_T2__O__O__(new $c_T2(), true, $m_sci_Nil$()) : $ct_T2__O__O__(new $c_T2(), false, $m_sci_Nil$().d($ct_sjsr_WrappedVarArgs__sjs_js_Array__(new $c_sjsr_WrappedVarArgs(), ["ref is equal to null"]))));
   matchEnd8: {
@@ -51154,7 +51154,7 @@ $p.constructor = $c_s_meta_Template$;
 function $h_s_meta_Template$() {
 }
 $h_s_meta_Template$.prototype = $p;
-$p.HG = (function(early, inits, self, stats) {
+$p.HH = (function(early, inits, self, stats) {
   var result$macro$2 = (early !== null);
   var x1 = (result$macro$2 ? $ct_T2__O__O__(new $c_T2(), true, $m_sci_Nil$()) : $ct_T2__O__O__(new $c_T2(), false, $m_sci_Nil$().d($ct_sjsr_WrappedVarArgs__sjs_js_Array__(new $c_sjsr_WrappedVarArgs(), ["early is equal to null"]))));
   matchEnd8: {
@@ -51325,7 +51325,7 @@ $p.a7O = (function(early, inits, self, stats, derives) {
     }
     throw new $c_s_MatchError(x1);
   }
-  var newAst = this.HG(early, inits, self, stats);
+  var newAst = this.HH(early, inits, self, stats);
   newAst.Ql(derives);
   return newAst;
 });
@@ -53128,7 +53128,7 @@ $p.OI = (function(cond, thenp, elsep, mods) {
     throw new $c_s_MatchError(x1);
   }
   var newAst = this.a8y(cond, thenp, elsep);
-  newAst.Bl(mods);
+  newAst.Bm(mods);
   return newAst;
 });
 var $d_s_meta_Term$If$ = new $TypeData().i($c_s_meta_Term$If$, "scala.meta.Term$If$", ({
@@ -53510,7 +53510,7 @@ $p.constructor = $c_s_meta_Term$Name$Quasi$;
 function $h_s_meta_Term$Name$Quasi$() {
 }
 $h_s_meta_Term$Name$Quasi$.prototype = $p;
-$p.HB = (function(rank, tree) {
+$p.HC = (function(rank, tree) {
   var result$macro$14 = (tree !== null);
   var x1 = (result$macro$14 ? $ct_T2__O__O__(new $c_T2(), true, $m_sci_Nil$()) : $ct_T2__O__O__(new $c_T2(), false, $m_sci_Nil$().d($ct_sjsr_WrappedVarArgs__sjs_js_Array__(new $c_sjsr_WrappedVarArgs(), ["tree is equal to null"]))));
   matchEnd8: {
@@ -54443,7 +54443,7 @@ $p.constructor = $c_s_meta_Term$Select$;
 function $h_s_meta_Term$Select$() {
 }
 $h_s_meta_Term$Select$.prototype = $p;
-$p.Av = (function(qual, name) {
+$p.Aw = (function(qual, name) {
   var result$macro$2 = (qual !== null);
   var x1 = (result$macro$2 ? $ct_T2__O__O__(new $c_T2(), true, $m_sci_Nil$()) : $ct_T2__O__O__(new $c_T2(), false, $m_sci_Nil$().d($ct_sjsr_WrappedVarArgs__sjs_js_Array__(new $c_sjsr_WrappedVarArgs(), ["qual is equal to null"]))));
   matchEnd8: {
@@ -54646,7 +54646,7 @@ $p.constructor = $c_s_meta_Term$This$;
 function $h_s_meta_Term$This$() {
 }
 $h_s_meta_Term$This$.prototype = $p;
-$p.Au = (function(qual) {
+$p.Av = (function(qual) {
   var result$macro$2 = (qual !== null);
   var x1 = (result$macro$2 ? $ct_T2__O__O__(new $c_T2(), true, $m_sci_Nil$()) : $ct_T2__O__O__(new $c_T2(), false, $m_sci_Nil$().d($ct_sjsr_WrappedVarArgs__sjs_js_Array__(new $c_sjsr_WrappedVarArgs(), ["qual is equal to null"]))));
   matchEnd8: {
@@ -55433,7 +55433,7 @@ $p.constructor = $c_s_meta_Type$AnonymousParam$;
 function $h_s_meta_Type$AnonymousParam$() {
 }
 $h_s_meta_Type$AnonymousParam$.prototype = $p;
-$p.HF = (function(variant) {
+$p.HG = (function(variant) {
   var result$macro$2 = (variant !== null);
   var x1 = (result$macro$2 ? $ct_T2__O__O__(new $c_T2(), true, $m_sci_Nil$()) : $ct_T2__O__O__(new $c_T2(), false, $m_sci_Nil$().d($ct_sjsr_WrappedVarArgs__sjs_js_Array__(new $c_sjsr_WrappedVarArgs(), ["variant is equal to null"]))));
   matchEnd8: {
@@ -55659,7 +55659,7 @@ $p.constructor = $c_s_meta_Type$Bounds$;
 function $h_s_meta_Type$Bounds$() {
 }
 $h_s_meta_Type$Bounds$.prototype = $p;
-$p.HE = (function(lo, hi) {
+$p.HF = (function(lo, hi) {
   var result$macro$2 = (lo !== null);
   var x1 = (result$macro$2 ? $ct_T2__O__O__(new $c_T2(), true, $m_sci_Nil$()) : $ct_T2__O__O__(new $c_T2(), false, $m_sci_Nil$().d($ct_sjsr_WrappedVarArgs__sjs_js_Array__(new $c_sjsr_WrappedVarArgs(), ["lo is equal to null"]))));
   matchEnd8: {
@@ -56290,7 +56290,7 @@ $p.a8J = (function(tpe, cases) {
   }
   var node = new $c_s_meta_Type$Match$TypeMatchImpl(null, null, null, null, null);
   node.xK = tpe.i(tpe, node, "tpe", tpe.j());
-  var f = ((el$2) => el$2.i(el$2, node, "cases", el$2.D8));
+  var f = ((el$2) => el$2.i(el$2, node, "cases", el$2.D9));
   if ((cases === $m_sci_Nil$())) {
     var $x_1 = $m_sci_Nil$();
   } else {
@@ -56650,7 +56650,7 @@ $p.constructor = $c_s_meta_Type$Param$Quasi$;
 function $h_s_meta_Type$Param$Quasi$() {
 }
 $h_s_meta_Type$Param$Quasi$.prototype = $p;
-$p.HC = (function(rank, tree) {
+$p.HD = (function(rank, tree) {
   var result$macro$14 = (tree !== null);
   var x1 = (result$macro$14 ? $ct_T2__O__O__(new $c_T2(), true, $m_sci_Nil$()) : $ct_T2__O__O__(new $c_T2(), false, $m_sci_Nil$().d($ct_sjsr_WrappedVarArgs__sjs_js_Array__(new $c_sjsr_WrappedVarArgs(), ["tree is equal to null"]))));
   matchEnd8: {
@@ -57771,9 +57771,9 @@ var $d_s_meta_common_Convert$$anon$1 = new $TypeData().i($c_s_meta_common_Conver
 }));
 /** @constructor */
 function $c_s_meta_contrib_TreeOps$traverser$1$(result$1, pf$1) {
-  this.D9 = null;
+  this.Da = null;
   this.KT = null;
-  this.D9 = result$1;
+  this.Da = result$1;
   this.KT = pf$1;
 }
 $p = $c_s_meta_contrib_TreeOps$traverser$1$.prototype = new $h_s_meta_transversers_SimpleTraverser();
@@ -57783,9 +57783,9 @@ function $h_s_meta_contrib_TreeOps$traverser$1$() {
 }
 $h_s_meta_contrib_TreeOps$traverser$1$.prototype = $p;
 $p.pl = (function(t) {
-  if ((this.D9.fc.g() && this.KT.e8(t))) {
-    this.D9.fc = new $c_s_Some(this.KT.M(t));
-  } else if (this.D9.fc.g()) {
+  if ((this.Da.fc.g() && this.KT.e8(t))) {
+    this.Da.fc = new $c_s_Some(this.KT.M(t));
+  } else if (this.Da.fc.g()) {
     $c_s_meta_transversers_SimpleTraverser.prototype.pl.call(this, t);
   }
 });
@@ -57862,13 +57862,13 @@ var $d_s_meta_internal_fastparse_Implicits$LowPriSequencer$UnitSequencer0$ = new
   iR: 1
 }));
 function $p_s_meta_internal_fastparse_Implicits$Optioner$__GenericOptionerImplicit0$lzycompute$1__V($thiz) {
-  if (($m_s_meta_internal_fastparse_Implicits$Optioner$().Dx === null)) {
-    $m_s_meta_internal_fastparse_Implicits$Optioner$().Dx = new $c_s_meta_internal_fastparse_Implicits$LowPriOptioner$GenericOptionerImplicit0$($thiz);
+  if (($m_s_meta_internal_fastparse_Implicits$Optioner$().Dy === null)) {
+    $m_s_meta_internal_fastparse_Implicits$Optioner$().Dy = new $c_s_meta_internal_fastparse_Implicits$LowPriOptioner$GenericOptionerImplicit0$($thiz);
   }
 }
 /** @constructor */
 function $c_s_meta_internal_fastparse_Implicits$Optioner$() {
-  this.Dx = null;
+  this.Dy = null;
 }
 $p = $c_s_meta_internal_fastparse_Implicits$Optioner$.prototype = new $h_O();
 $p.constructor = $c_s_meta_internal_fastparse_Implicits$Optioner$;
@@ -57877,10 +57877,10 @@ function $h_s_meta_internal_fastparse_Implicits$Optioner$() {
 }
 $h_s_meta_internal_fastparse_Implicits$Optioner$.prototype = $p;
 $p.a1e = (function() {
-  if (($m_s_meta_internal_fastparse_Implicits$Optioner$().Dx === null)) {
+  if (($m_s_meta_internal_fastparse_Implicits$Optioner$().Dy === null)) {
     $p_s_meta_internal_fastparse_Implicits$Optioner$__GenericOptionerImplicit0$lzycompute$1__V(this);
   }
-  return $m_s_meta_internal_fastparse_Implicits$Optioner$().Dx;
+  return $m_s_meta_internal_fastparse_Implicits$Optioner$().Dy;
 });
 var $d_s_meta_internal_fastparse_Implicits$Optioner$ = new $TypeData().i($c_s_meta_internal_fastparse_Implicits$Optioner$, "scala.meta.internal.fastparse.Implicits$Optioner$", ({
   ym: 1,
@@ -57894,13 +57894,13 @@ function $m_s_meta_internal_fastparse_Implicits$Optioner$() {
   return $n_s_meta_internal_fastparse_Implicits$Optioner$;
 }
 function $p_s_meta_internal_fastparse_Implicits$Repeater$__GenericRepeatedImplicit0$lzycompute$1__V($thiz) {
-  if (($m_s_meta_internal_fastparse_Implicits$Repeater$().Dy === null)) {
-    $m_s_meta_internal_fastparse_Implicits$Repeater$().Dy = new $c_s_meta_internal_fastparse_Implicits$LowPriRepeater$GenericRepeatedImplicit0$($thiz);
+  if (($m_s_meta_internal_fastparse_Implicits$Repeater$().Dz === null)) {
+    $m_s_meta_internal_fastparse_Implicits$Repeater$().Dz = new $c_s_meta_internal_fastparse_Implicits$LowPriRepeater$GenericRepeatedImplicit0$($thiz);
   }
 }
 /** @constructor */
 function $c_s_meta_internal_fastparse_Implicits$Repeater$() {
-  this.Dy = null;
+  this.Dz = null;
 }
 $p = $c_s_meta_internal_fastparse_Implicits$Repeater$.prototype = new $h_O();
 $p.constructor = $c_s_meta_internal_fastparse_Implicits$Repeater$;
@@ -57909,10 +57909,10 @@ function $h_s_meta_internal_fastparse_Implicits$Repeater$() {
 }
 $h_s_meta_internal_fastparse_Implicits$Repeater$.prototype = $p;
 $p.ko = (function() {
-  if (($m_s_meta_internal_fastparse_Implicits$Repeater$().Dy === null)) {
+  if (($m_s_meta_internal_fastparse_Implicits$Repeater$().Dz === null)) {
     $p_s_meta_internal_fastparse_Implicits$Repeater$__GenericRepeatedImplicit0$lzycompute$1__V(this);
   }
-  return $m_s_meta_internal_fastparse_Implicits$Repeater$().Dy;
+  return $m_s_meta_internal_fastparse_Implicits$Repeater$().Dz;
 });
 var $d_s_meta_internal_fastparse_Implicits$Repeater$ = new $TypeData().i($c_s_meta_internal_fastparse_Implicits$Repeater$, "scala.meta.internal.fastparse.Implicits$Repeater$", ({
   yn: 1,
@@ -58210,7 +58210,7 @@ function $p_s_meta_internal_parsers_LazyTokenIterator__nextToken__I__I__sci_List
             var this$45 = this$17;
           }
           if (this$45.g()) {
-            if ((((((elem !== (-1)) && (prev !== null)) && (new $c_s_meta_classifiers_Api$XtensionClassifiable($m_s_meta_classifiers_package$(), prev, null).v(new $c_s_meta_internal_parsers_ScannerTokens$Classifiers$CanEndStat$$anon$21($thiz.ek.aY().O3())) || new $c_s_meta_classifiers_Api$XtensionClassifiable($m_s_meta_classifiers_package$(), $thiz.k.o, null).v($m_s_meta_tokens_Token$Indentation$Outdent$sharedClassifier$()))) && (next !== null)) && new $c_s_meta_classifiers_Api$XtensionClassifiable($m_s_meta_classifiers_package$(), next, null).eq(new $c_s_meta_internal_parsers_ScannerTokens$Classifiers$CantStartStat$$anon$20($thiz.ek.aY().Hr())))) {
+            if ((((((elem !== (-1)) && (prev !== null)) && (new $c_s_meta_classifiers_Api$XtensionClassifiable($m_s_meta_classifiers_package$(), prev, null).v(new $c_s_meta_internal_parsers_ScannerTokens$Classifiers$CanEndStat$$anon$21($thiz.ek.aY().O3())) || new $c_s_meta_classifiers_Api$XtensionClassifiable($m_s_meta_classifiers_package$(), $thiz.k.o, null).v($m_s_meta_tokens_Token$Indentation$Outdent$sharedClassifier$()))) && (next !== null)) && new $c_s_meta_classifiers_Api$XtensionClassifiable($m_s_meta_classifiers_package$(), next, null).eq(new $c_s_meta_internal_parsers_ScannerTokens$Classifiers$CantStartStat$$anon$20($thiz.ek.aY().Hs())))) {
               var this$52 = sepRegions.dO();
               if (this$52.g()) {
                 var $x_4 = true;
@@ -58236,7 +58236,7 @@ function $p_s_meta_internal_parsers_LazyTokenIterator__nextToken__I__I__sci_List
           var resOpt = $m_s_None$();
         }
       } else {
-        if ((((((elem !== (-1)) && (prev !== null)) && (new $c_s_meta_classifiers_Api$XtensionClassifiable($m_s_meta_classifiers_package$(), prev, null).v(new $c_s_meta_internal_parsers_ScannerTokens$Classifiers$CanEndStat$$anon$21($thiz.ek.aY().O3())) || new $c_s_meta_classifiers_Api$XtensionClassifiable($m_s_meta_classifiers_package$(), $thiz.k.o, null).v($m_s_meta_tokens_Token$Indentation$Outdent$sharedClassifier$()))) && (next !== null)) && new $c_s_meta_classifiers_Api$XtensionClassifiable($m_s_meta_classifiers_package$(), next, null).eq(new $c_s_meta_internal_parsers_ScannerTokens$Classifiers$CantStartStat$$anon$20($thiz.ek.aY().Hr())))) {
+        if ((((((elem !== (-1)) && (prev !== null)) && (new $c_s_meta_classifiers_Api$XtensionClassifiable($m_s_meta_classifiers_package$(), prev, null).v(new $c_s_meta_internal_parsers_ScannerTokens$Classifiers$CanEndStat$$anon$21($thiz.ek.aY().O3())) || new $c_s_meta_classifiers_Api$XtensionClassifiable($m_s_meta_classifiers_package$(), $thiz.k.o, null).v($m_s_meta_tokens_Token$Indentation$Outdent$sharedClassifier$()))) && (next !== null)) && new $c_s_meta_classifiers_Api$XtensionClassifiable($m_s_meta_classifiers_package$(), next, null).eq(new $c_s_meta_internal_parsers_ScannerTokens$Classifiers$CantStartStat$$anon$20($thiz.ek.aY().Hs())))) {
           var this$62 = sepRegions.dO();
           if (this$62.g()) {
             var $x_5 = true;
@@ -58401,10 +58401,10 @@ function $p_s_meta_internal_parsers_LazyTokenIterator__indentInCase$lzycompute$1
   if ((indentInCase$lzy$1 === null)) {
     throw $ct_jl_NullPointerException__(new $c_jl_NullPointerException());
   }
-  return (indentInCase$lzy$1.Hg ? indentInCase$lzy$1.Hh : indentInCase$lzy$1.abr(($p_s_meta_internal_parsers_LazyTokenIterator__isAheadNewLine__I__Z($thiz, currPos$2) ? $p_s_meta_internal_parsers_LazyTokenIterator__countIndent__I__I($thiz, nextPos$1) : (-1))));
+  return (indentInCase$lzy$1.Hh ? indentInCase$lzy$1.Hi : indentInCase$lzy$1.abr(($p_s_meta_internal_parsers_LazyTokenIterator__isAheadNewLine__I__Z($thiz, currPos$2) ? $p_s_meta_internal_parsers_LazyTokenIterator__countIndent__I__I($thiz, nextPos$1) : (-1))));
 }
 function $p_s_meta_internal_parsers_LazyTokenIterator__indentInCase$1__sr_LazyInt__I__I__I($thiz, indentInCase$lzy$1, currPos$2, nextPos$1) {
-  return (indentInCase$lzy$1.Hg ? indentInCase$lzy$1.Hh : $p_s_meta_internal_parsers_LazyTokenIterator__indentInCase$lzycompute$1__sr_LazyInt__I__I__I($thiz, indentInCase$lzy$1, currPos$2, nextPos$1));
+  return (indentInCase$lzy$1.Hh ? indentInCase$lzy$1.Hi : $p_s_meta_internal_parsers_LazyTokenIterator__indentInCase$lzycompute$1__sr_LazyInt__I__I__I($thiz, indentInCase$lzy$1, currPos$2, nextPos$1));
 }
 function $p_s_meta_internal_parsers_LazyTokenIterator__nonTrivial$1__s_meta_tokens_Token__sci_List__I__I__s_meta_tokens_Token__I__T2($thiz, curr$1, sepRegions$1, currPos$2, nextPos$1, prev$1, prevPos$2) {
   if ((curr$1 instanceof $c_s_meta_tokens_Token$LeftParen)) {
@@ -58776,7 +58776,7 @@ $p.acI = (function() {
     return false;
   }
 });
-$p.AP = (function() {
+$p.AQ = (function() {
   var foundIndentation = $p_s_meta_internal_parsers_LazyTokenIterator__countIndent__I__I(this, this.k.bU);
   if ((foundIndentation < 0)) {
     var this$1 = this.gY.dO();
@@ -59455,7 +59455,7 @@ function $f_s_meta_internal_parsers_ScalametaParser$SeqContextSensitive__pattern
           } else {
             var $x_3 = ref;
           }
-          var $x_2 = $x_4.a1R($x_3, $thiz.at().Bi($thiz.at().a2f()));
+          var $x_2 = $x_4.a1R($x_3, $thiz.at().Bj($thiz.at().a2f()));
           break matchEnd14;
         } else {
           if ((!targs.g())) {
@@ -59548,13 +59548,13 @@ function $f_s_meta_internal_parsers_ScalametaParser$SeqContextSensitive__pattern
         }
         this$52.a6(new $c_s_meta_internal_parsers_ScalametaParser$$anon$6(this$52));
         var this$61 = $thiz.at();
-        var body$3 = $thiz.at().Bi(body$2);
-        var f = ((args$2) => $m_s_meta_Pat$Tuple$().HH(args$2));
+        var body$3 = $thiz.at().Bj(body$2);
+        var f = ((args$2) => $m_s_meta_Pat$Tuple$().HI(args$2));
         matchEnd7$1: {
           var $x_8;
           if ($m_sci_Nil$().l(body$3)) {
             var end$3 = this$61.J();
-            var $x_8 = this$61.R(lpPos, $m_s_meta_Lit$Unit$().Ax(), end$3.a0());
+            var $x_8 = this$61.R(lpPos, $m_s_meta_Lit$Unit$().Ay(), end$3.a0());
             break matchEnd7$1;
           }
           if ((body$3 instanceof $c_sci_$colon$colon)) {
@@ -59576,7 +59576,7 @@ function $f_s_meta_internal_parsers_ScalametaParser$SeqContextSensitive__pattern
         var tuple = $x_8;
         if ((body$2 instanceof $c_sci_$colon$colon)) {
           if (($m_sci_Nil$().l(body$2.H), false)) {
-            var $x_2 = $m_s_meta_Pat$Tuple$().HH(new $c_sci_$colon$colon(tuple, $m_sci_Nil$()));
+            var $x_2 = $m_s_meta_Pat$Tuple$().HI(new $c_sci_$colon$colon(tuple, $m_sci_Nil$()));
             break matchEnd14;
           }
         }
@@ -59720,7 +59720,7 @@ function $p_s_meta_internal_parsers_ScalametaParser$SeqContextSensitive__loop$7_
               } else {
                 var $x_2 = ref;
               }
-              var $x_1 = $x_3.a1R($x_2, $thiz.at().Bi($thiz.at().a2f()));
+              var $x_1 = $x_3.a1R($x_2, $thiz.at().Bj($thiz.at().a2f()));
               break matchEnd14;
             } else {
               if ((!targs.g())) {
@@ -59813,13 +59813,13 @@ function $p_s_meta_internal_parsers_ScalametaParser$SeqContextSensitive__loop$7_
             }
             this$64.a6(new $c_s_meta_internal_parsers_ScalametaParser$$anon$6(this$64));
             var this$73 = $thiz.at();
-            var body$3 = $thiz.at().Bi(body$2);
-            var f = ((args$2) => $m_s_meta_Pat$Tuple$().HH(args$2));
+            var body$3 = $thiz.at().Bj(body$2);
+            var f = ((args$2) => $m_s_meta_Pat$Tuple$().HI(args$2));
             matchEnd7$1: {
               var $x_7;
               if ($m_sci_Nil$().l(body$3)) {
                 var end$3 = this$73.J();
-                var $x_7 = this$73.R(lpPos, $m_s_meta_Lit$Unit$().Ax(), end$3.a0());
+                var $x_7 = this$73.R(lpPos, $m_s_meta_Lit$Unit$().Ay(), end$3.a0());
                 break matchEnd7$1;
               }
               if ((body$3 instanceof $c_sci_$colon$colon)) {
@@ -59842,7 +59842,7 @@ function $p_s_meta_internal_parsers_ScalametaParser$SeqContextSensitive__loop$7_
             if ((body$2 instanceof $c_sci_$colon$colon)) {
               var x$11 = body$2.bc;
               if (($m_sci_Nil$().l(body$2.H) && (!new $c_s_meta_classifiers_Api$XtensionClassifiable($m_s_meta_classifiers_package$(), x$11, null).v($m_s_meta_internal_trees_Quasi$sharedClassifier$())))) {
-                var $x_1 = $m_s_meta_Pat$Tuple$().HH(new $c_sci_$colon$colon(tuple, $m_sci_Nil$()));
+                var $x_1 = $m_s_meta_Pat$Tuple$().HI(new $c_sci_$colon$colon(tuple, $m_sci_Nil$()));
                 break matchEnd14;
               }
             }
@@ -59940,10 +59940,10 @@ var $d_s_meta_internal_parsers_ScalametaParser$TypeInfixContext$ = new $TypeData
 }));
 /** @constructor */
 function $c_s_meta_internal_parsers_ScalametaParser$outPattern$(outer) {
-  this.DW = null;
+  this.DX = null;
   if ((outer === null)) {
   } else {
-    this.DW = outer;
+    this.DX = outer;
   }
 }
 $p = $c_s_meta_internal_parsers_ScalametaParser$outPattern$.prototype = new $h_O();
@@ -59953,7 +59953,7 @@ function $h_s_meta_internal_parsers_ScalametaParser$outPattern$() {
 }
 $h_s_meta_internal_parsers_ScalametaParser$outPattern$.prototype = $p;
 $p.am = (function() {
-  return this.DW;
+  return this.DX;
 });
 var $d_s_meta_internal_parsers_ScalametaParser$outPattern$ = new $TypeData().i($c_s_meta_internal_parsers_ScalametaParser$outPattern$, "scala.meta.internal.parsers.ScalametaParser$outPattern$", ({
   BY: 1,
@@ -60150,7 +60150,7 @@ function $h_s_meta_internal_parsers_ScannerTokens$Classifiers$CanEndStat$$anon$2
 }
 $h_s_meta_internal_parsers_ScannerTokens$Classifiers$CanEndStat$$anon$21.prototype = $p;
 $p.d4 = (function(x) {
-  return this.Zl.Em.O3().b6(x);
+  return this.Zl.En.O3().b6(x);
 });
 $p.V = (function(x) {
   return this.d4(x);
@@ -60198,7 +60198,7 @@ function $h_s_meta_internal_parsers_ScannerTokens$Classifiers$CantStartStat$$ano
 }
 $h_s_meta_internal_parsers_ScannerTokens$Classifiers$CantStartStat$$anon$20.prototype = $p;
 $p.d4 = (function(x) {
-  return this.Zo.Zn.Hr().b6(x);
+  return this.Zo.Zn.Hs().b6(x);
 });
 $p.V = (function(x) {
   return this.d4(x);
@@ -60246,7 +60246,7 @@ function $h_s_meta_internal_parsers_ScannerTokens$Classifiers$CaseIntro$$anon$9(
 }
 $h_s_meta_internal_parsers_ScannerTokens$Classifiers$CaseIntro$$anon$9.prototype = $p;
 $p.d4 = (function(x) {
-  return this.Zq.En.s0().b6(x);
+  return this.Zq.Eo.s0().b6(x);
 });
 $p.V = (function(x) {
   return this.d4(x);
@@ -60390,7 +60390,7 @@ function $h_s_meta_internal_parsers_ScannerTokens$Classifiers$SoftModifier$$anon
 }
 $h_s_meta_internal_parsers_ScannerTokens$Classifiers$SoftModifier$$anon$7.prototype = $p;
 $p.d4 = (function(x) {
-  return this.Zy.gG.Hu().b6(x);
+  return this.Zy.gG.Hv().b6(x);
 });
 $p.V = (function(x) {
   return this.d4(x);
@@ -60438,7 +60438,7 @@ function $h_s_meta_internal_parsers_ScannerTokens$Classifiers$StatSeqEnd$$anon$1
 }
 $h_s_meta_internal_parsers_ScannerTokens$Classifiers$StatSeqEnd$$anon$17.prototype = $p;
 $p.d4 = (function(x) {
-  return this.ZC.ZB.Hv().b6(x);
+  return this.ZC.ZB.Hw().b6(x);
 });
 $p.V = (function(x) {
   return this.d4(x);
@@ -60462,7 +60462,7 @@ function $h_s_meta_internal_parsers_ScannerTokens$Classifiers$StopScanToken$$ano
 }
 $h_s_meta_internal_parsers_ScannerTokens$Classifiers$StopScanToken$$anon$3.prototype = $p;
 $p.d4 = (function(x) {
-  return this.ZD.Eo.a1n().b6(x);
+  return this.ZD.Ep.a1n().b6(x);
 });
 $p.V = (function(x) {
   return this.d4(x);
@@ -60715,8 +60715,8 @@ function $m_s_meta_internal_prettyprinters_TreeSyntax$SyntaxInstances$SyntacticG
   return $n_s_meta_internal_prettyprinters_TreeSyntax$SyntaxInstances$SyntacticGroup$Type$InfixTyp$;
 }
 function $p_s_meta_internal_tokenizers_CharArrayReader__skipCR__V($thiz) {
-  if ((($thiz.ap === 13) && ($thiz.br < $thiz.fN.a.length))) {
-    if (($thiz.fN.a[$thiz.br] === 92)) {
+  if ((($thiz.ap === 13) && ($thiz.br < $thiz.fO.a.length))) {
+    if (($thiz.fO.a[$thiz.br] === 92)) {
       if ((new $c_s_meta_internal_tokenizers_CharArrayReader$CharArrayLookaheadReader($thiz).ab9() === 10)) {
         $thiz.IJ();
       }
@@ -60733,7 +60733,7 @@ function $p_s_meta_internal_tokenizers_CharArrayReader__potentialLineEnd__V($thi
 }
 function $p_s_meta_internal_tokenizers_CharArrayReader__evenSlashPrefix$1__Z($thiz) {
   var p = (($thiz.br - 2) | 0);
-  while (((p >= 0) && ($thiz.fN.a[p] === 92))) {
+  while (((p >= 0) && ($thiz.fO.a[p] === 92))) {
     p = ((p - 1) | 0);
   }
   var num = (($thiz.br - p) | 0);
@@ -60741,10 +60741,10 @@ function $p_s_meta_internal_tokenizers_CharArrayReader__evenSlashPrefix$1__Z($th
   return ((((1 & ((num + t) | 0)) - t) | 0) === 0);
 }
 function $p_s_meta_internal_tokenizers_CharArrayReader__udigit$1__I($thiz) {
-  if (($thiz.br >= $thiz.fN.a.length)) {
+  if (($thiz.br >= $thiz.fO.a.length)) {
     $f_s_meta_internal_tokenizers_Reporter__readerError__T__I__E($thiz.p7, "incomplete unicode escape", (($thiz.br - 1) | 0));
   } else {
-    var d = $m_s_meta_internal_tokenizers_Chars$().sg($thiz.fN.a[$thiz.br], 16);
+    var d = $m_s_meta_internal_tokenizers_Chars$().sg($thiz.fO.a[$thiz.br], 16);
     if ((d >= 0)) {
       $thiz.br = ((1 + $thiz.br) | 0);
     } else {
@@ -60758,7 +60758,7 @@ function $ct_s_meta_internal_tokenizers_CharArrayReader__s_meta_inputs_Input__s_
   $thiz.yw = dialect;
   $thiz.p7 = reporter;
   $f_s_meta_internal_tokenizers_CharArrayReaderData__$init$__V($thiz);
-  $thiz.fN = input.ff();
+  $thiz.fO = input.ff();
   $thiz.iT = false;
   return $thiz;
 }
@@ -60767,7 +60767,7 @@ function $c_s_meta_internal_tokenizers_CharArrayReader() {
   this.LN = null;
   this.yw = null;
   this.p7 = null;
-  this.fN = null;
+  this.fO = null;
   this.iT = false;
   this.ap = 0;
   this.br = 0;
@@ -60785,10 +60785,10 @@ $p.bj = (function() {
     this.br = this.yv;
   }
   this.iT = false;
-  if ((this.br >= this.fN.a.length)) {
+  if ((this.br >= this.fO.a.length)) {
     this.ap = 26;
   } else {
-    var c = this.fN.a[this.br];
+    var c = this.fO.a[this.br];
     this.ap = c;
     this.br = ((1 + this.br) | 0);
     if ((c === 92)) {
@@ -60808,10 +60808,10 @@ $p.gK = (function() {
     this.br = this.yv;
   }
   this.iT = false;
-  if ((this.br >= this.fN.a.length)) {
+  if ((this.br >= this.fO.a.length)) {
     this.ap = 26;
   } else {
-    var c = this.fN.a[this.br];
+    var c = this.fO.a[this.br];
     this.ap = c;
     this.br = ((1 + this.br) | 0);
     if ((c === 92)) {
@@ -60827,10 +60827,10 @@ $p.a4m = (function() {
 });
 $p.IJ = (function() {
   var end = this.br;
-  if ((((this.br < this.fN.a.length) && (this.fN.a[this.br] === 117)) && $p_s_meta_internal_tokenizers_CharArrayReader__evenSlashPrefix$1__Z(this))) {
+  if ((((this.br < this.fO.a.length) && (this.fO.a[this.br] === 117)) && $p_s_meta_internal_tokenizers_CharArrayReader__evenSlashPrefix$1__Z(this))) {
     while (true) {
       this.br = ((1 + this.br) | 0);
-      if (((this.br < this.fN.a.length) && (this.fN.a[this.br] === 117))) {
+      if (((this.br < this.fO.a.length) && (this.fO.a[this.br] === 117))) {
       } else {
         break;
       }
@@ -60851,7 +60851,7 @@ $p.IJ = (function() {
       }
     }
   }
-  if ((end < this.fN.a.length)) {
+  if ((end < this.fO.a.length)) {
     this.br = end;
   }
 });
@@ -61640,7 +61640,7 @@ function $h_s_meta_tokens_Token$Constant$Char$() {
 }
 $h_s_meta_tokens_Token$Constant$Char$.prototype = $p;
 $p.a5J = (function(x) {
-  return ((x === null) ? $m_s_None$() : new $c_s_Some($bC(x.EU)));
+  return ((x === null) ? $m_s_None$() : new $c_s_Some($bC(x.EV)));
 });
 var $d_s_meta_tokens_Token$Constant$Char$ = new $TypeData().i($c_s_meta_tokens_Token$Constant$Char$, "scala.meta.tokens.Token$Constant$Char$", ({
   EZ: 1,
@@ -61663,7 +61663,7 @@ function $h_s_meta_tokens_Token$Constant$Double$() {
 }
 $h_s_meta_tokens_Token$Constant$Double$.prototype = $p;
 $p.aev = (function(x) {
-  return ((x === null) ? $m_s_None$() : new $c_s_Some(x.EY));
+  return ((x === null) ? $m_s_None$() : new $c_s_Some(x.EZ));
 });
 var $d_s_meta_tokens_Token$Constant$Double$ = new $TypeData().i($c_s_meta_tokens_Token$Constant$Double$, "scala.meta.tokens.Token$Constant$Double$", ({
   F0: 1,
@@ -61686,7 +61686,7 @@ function $h_s_meta_tokens_Token$Constant$Float$() {
 }
 $h_s_meta_tokens_Token$Constant$Float$.prototype = $p;
 $p.aew = (function(x) {
-  return ((x === null) ? $m_s_None$() : new $c_s_Some(x.F2));
+  return ((x === null) ? $m_s_None$() : new $c_s_Some(x.F3));
 });
 var $d_s_meta_tokens_Token$Constant$Float$ = new $TypeData().i($c_s_meta_tokens_Token$Constant$Float$, "scala.meta.tokens.Token$Constant$Float$", ({
   F1: 1,
@@ -61709,7 +61709,7 @@ function $h_s_meta_tokens_Token$Constant$Int$() {
 }
 $h_s_meta_tokens_Token$Constant$Int$.prototype = $p;
 $p.a5K = (function(x) {
-  return ((x === null) ? $m_s_None$() : new $c_s_Some(x.F6));
+  return ((x === null) ? $m_s_None$() : new $c_s_Some(x.F7));
 });
 var $d_s_meta_tokens_Token$Constant$Int$ = new $TypeData().i($c_s_meta_tokens_Token$Constant$Int$, "scala.meta.tokens.Token$Constant$Int$", ({
   F2: 1,
@@ -61732,7 +61732,7 @@ function $h_s_meta_tokens_Token$Constant$Long$() {
 }
 $h_s_meta_tokens_Token$Constant$Long$.prototype = $p;
 $p.QF = (function(x) {
-  return ((x === null) ? $m_s_None$() : new $c_s_Some(x.Fa));
+  return ((x === null) ? $m_s_None$() : new $c_s_Some(x.Fb));
 });
 var $d_s_meta_tokens_Token$Constant$Long$ = new $TypeData().i($c_s_meta_tokens_Token$Constant$Long$, "scala.meta.tokens.Token$Constant$Long$", ({
   F3: 1,
@@ -61755,7 +61755,7 @@ function $h_s_meta_tokens_Token$Constant$String$() {
 }
 $h_s_meta_tokens_Token$Constant$String$.prototype = $p;
 $p.a5L = (function(x) {
-  return ((x === null) ? $m_s_None$() : new $c_s_Some(x.Fe));
+  return ((x === null) ? $m_s_None$() : new $c_s_Some(x.Ff));
 });
 var $d_s_meta_tokens_Token$Constant$String$ = new $TypeData().i($c_s_meta_tokens_Token$Constant$String$, "scala.meta.tokens.Token$Constant$String$", ({
   F4: 1,
@@ -61778,7 +61778,7 @@ function $h_s_meta_tokens_Token$Constant$Symbol$() {
 }
 $h_s_meta_tokens_Token$Constant$Symbol$.prototype = $p;
 $p.QG = (function(x) {
-  return ((x === null) ? $m_s_None$() : new $c_s_Some(x.Fi));
+  return ((x === null) ? $m_s_None$() : new $c_s_Some(x.Fj));
 });
 var $d_s_meta_tokens_Token$Constant$Symbol$ = new $TypeData().i($c_s_meta_tokens_Token$Constant$Symbol$, "scala.meta.tokens.Token$Constant$Symbol$", ({
   F5: 1,
@@ -61869,7 +61869,7 @@ $p.constructor = $c_s_meta_tokens_Token$Ellipsis$;
 function $h_s_meta_tokens_Token$Ellipsis$() {
 }
 $h_s_meta_tokens_Token$Ellipsis$.prototype = $p;
-$p.Bs = (function(x) {
+$p.Bt = (function(x) {
   return ((x === null) ? $m_s_None$() : new $c_s_Some(x.b3));
 });
 var $d_s_meta_tokens_Token$Ellipsis$ = new $TypeData().i($c_s_meta_tokens_Token$Ellipsis$, "scala.meta.tokens.Token$Ellipsis$", ({
@@ -62077,7 +62077,7 @@ function $h_s_meta_tokens_Token$Interpolation$Id$() {
 }
 $h_s_meta_tokens_Token$Interpolation$Id$.prototype = $p;
 $p.a5M = (function(x) {
-  return ((x === null) ? $m_s_None$() : new $c_s_Some(x.FE));
+  return ((x === null) ? $m_s_None$() : new $c_s_Some(x.FF));
 });
 var $d_s_meta_tokens_Token$Interpolation$Id$ = new $TypeData().i($c_s_meta_tokens_Token$Interpolation$Id$, "scala.meta.tokens.Token$Interpolation$Id$", ({
   Fi: 1,
@@ -62100,7 +62100,7 @@ function $h_s_meta_tokens_Token$Interpolation$Part$() {
 }
 $h_s_meta_tokens_Token$Interpolation$Part$.prototype = $p;
 $p.a5N = (function(x) {
-  return ((x === null) ? $m_s_None$() : new $c_s_Some(x.FI));
+  return ((x === null) ? $m_s_None$() : new $c_s_Some(x.FJ));
 });
 var $d_s_meta_tokens_Token$Interpolation$Part$ = new $TypeData().i($c_s_meta_tokens_Token$Interpolation$Part$, "scala.meta.tokens.Token$Interpolation$Part$", ({
   Fj: 1,
@@ -63089,7 +63089,7 @@ function $h_s_meta_tokens_Token$Xml$Part$() {
 }
 $h_s_meta_tokens_Token$Xml$Part$.prototype = $p;
 $p.QH = (function(x) {
-  return ((x === null) ? $m_s_None$() : new $c_s_Some(x.H6));
+  return ((x === null) ? $m_s_None$() : new $c_s_Some(x.H7));
 });
 var $d_s_meta_tokens_Token$Xml$Part$ = new $TypeData().i($c_s_meta_tokens_Token$Xml$Part$, "scala.meta.tokens.Token$Xml$Part$", ({
   G0: 1,
@@ -63185,7 +63185,7 @@ $p.constructor = $c_s_reflect_ClassTag$;
 function $h_s_reflect_ClassTag$() {
 }
 $h_s_reflect_ClassTag$.prototype = $p;
-$p.HD = (function(runtimeClass1) {
+$p.HE = (function(runtimeClass1) {
   return ((runtimeClass1 === $d_B.l()) ? $m_s_reflect_ManifestFactory$ByteManifest$() : ((runtimeClass1 === $d_S.l()) ? $m_s_reflect_ManifestFactory$ShortManifest$() : ((runtimeClass1 === $d_C.l()) ? $m_s_reflect_ManifestFactory$CharManifest$() : ((runtimeClass1 === $d_I.l()) ? $m_s_reflect_ManifestFactory$IntManifest$() : ((runtimeClass1 === $d_J.l()) ? $m_s_reflect_ManifestFactory$LongManifest$() : ((runtimeClass1 === $d_F.l()) ? $m_s_reflect_ManifestFactory$FloatManifest$() : ((runtimeClass1 === $d_D.l()) ? $m_s_reflect_ManifestFactory$DoubleManifest$() : ((runtimeClass1 === $d_Z.l()) ? $m_s_reflect_ManifestFactory$BooleanManifest$() : ((runtimeClass1 === $d_V.l()) ? $m_s_reflect_ManifestFactory$UnitManifest$() : ((runtimeClass1 === $d_O.l()) ? $m_s_reflect_ManifestFactory$ObjectManifest$() : ((runtimeClass1 === $d_sr_Nothing$.l()) ? $m_s_reflect_ManifestFactory$NothingManifest$() : ((runtimeClass1 === $d_sr_Null$.l()) ? $m_s_reflect_ManifestFactory$NullManifest$() : new $c_s_reflect_ClassTag$GenericClassTag(runtimeClass1)))))))))))));
 });
 var $d_s_reflect_ClassTag$ = new $TypeData().i($c_s_reflect_ClassTag$, "scala.reflect.ClassTag$", ({
@@ -63288,8 +63288,8 @@ var $d_sr_IntRef = new $TypeData().i($c_sr_IntRef, "scala.runtime.IntRef", ({
 }));
 /** @constructor */
 function $c_sr_LazyInt() {
-  this.Hg = false;
-  this.Hh = 0;
+  this.Hh = false;
+  this.Hi = 0;
 }
 $p = $c_sr_LazyInt.prototype = new $h_O();
 $p.constructor = $c_sr_LazyInt;
@@ -63298,12 +63298,12 @@ function $h_sr_LazyInt() {
 }
 $h_sr_LazyInt.prototype = $p;
 $p.abr = (function(value) {
-  this.Hh = value;
-  this.Hg = true;
+  this.Hi = value;
+  this.Hh = true;
   return value;
 });
 $p.n = (function() {
-  return ("LazyInt " + (this.Hg ? ("of: " + this.Hh) : "thunk"));
+  return ("LazyInt " + (this.Hh ? ("of: " + this.Hi) : "thunk"));
 });
 var $d_sr_LazyInt = new $TypeData().i($c_sr_LazyInt, "scala.runtime.LazyInt", ({
   GE: 1,
@@ -63354,13 +63354,13 @@ var $d_sr_ObjectRef = new $TypeData().i($c_sr_ObjectRef, "scala.runtime.ObjectRe
 function $c_s_util_hashing_MurmurHash3$() {
   this.fs = 0;
   this.m9 = 0;
+  this.Hk = 0;
   this.Hj = 0;
-  this.Hi = 0;
   $n_s_util_hashing_MurmurHash3$ = this;
   this.fs = $f_T__hashCode__I("Seq");
   this.m9 = $f_T__hashCode__I("Map");
-  this.Hj = $f_T__hashCode__I("Set");
-  this.Hi = this.sL($m_sci_Nil$(), this.m9);
+  this.Hk = $f_T__hashCode__I("Set");
+  this.Hj = this.sL($m_sci_Nil$(), this.m9);
 }
 $p = $c_s_util_hashing_MurmurHash3$.prototype = new $h_s_util_hashing_MurmurHash3();
 $p.constructor = $c_s_util_hashing_MurmurHash3$;
@@ -63376,15 +63376,15 @@ $p.Qk = (function(xs) {
 });
 $p.acj = (function(xs) {
   if (xs.g()) {
-    return this.Hi;
+    return this.Hj;
   } else {
     var accum = new $c_s_util_hashing_MurmurHash3$accum$1();
     var h = this.m9;
     xs.ku(accum);
-    h = this.ab(h, accum.Hk);
     h = this.ab(h, accum.Hl);
-    h = this.jO(h, accum.Hm);
-    return this.bo(h, accum.Hn);
+    h = this.ab(h, accum.Hm);
+    h = this.jO(h, accum.Hn);
+    return this.bo(h, accum.Ho);
   }
 });
 var $d_s_util_hashing_MurmurHash3$ = new $TypeData().i($c_s_util_hashing_MurmurHash3$, "scala.util.hashing.MurmurHash3$", ({
@@ -63400,14 +63400,14 @@ function $m_s_util_hashing_MurmurHash3$() {
 }
 /** @constructor */
 function $c_s_util_hashing_MurmurHash3$accum$1() {
-  this.Hk = 0;
   this.Hl = 0;
-  this.Hn = 0;
   this.Hm = 0;
-  this.Hk = 0;
-  this.Hl = 0;
+  this.Ho = 0;
   this.Hn = 0;
-  this.Hm = 1;
+  this.Hl = 0;
+  this.Hm = 0;
+  this.Ho = 0;
+  this.Hn = 1;
 }
 $p = $c_s_util_hashing_MurmurHash3$accum$1.prototype = new $h_O();
 $p.constructor = $c_s_util_hashing_MurmurHash3$accum$1;
@@ -63420,10 +63420,10 @@ $p.n = (function() {
 });
 $p.a7H = (function(k, v) {
   var h = $m_s_util_hashing_MurmurHash3$().jT(k, v);
-  this.Hk = ((this.Hk + h) | 0);
-  this.Hl = (this.Hl ^ h);
-  this.Hm = Math.imul(this.Hm, (1 | h));
-  this.Hn = ((1 + this.Hn) | 0);
+  this.Hl = ((this.Hl + h) | 0);
+  this.Hm = (this.Hm ^ h);
+  this.Hn = Math.imul(this.Hn, (1 | h));
+  this.Ho = ((1 + this.Ho) | 0);
 });
 $p.fu = (function(v1, v2) {
   this.a7H(v1, v2);
@@ -63639,7 +63639,7 @@ function $h_ju_AbstractCollection() {
 $h_ju_AbstractCollection.prototype = $p;
 $p.a5w = (function(a) {
   var toFill = ((a.a.length >= this.bq()) ? a : $objectGetClass(a).O.Q().O.U(this.bq()));
-  var iter = this.B7(0);
+  var iter = this.B8(0);
   var end = this.bq();
   var i = 0;
   while ((i < end)) {
@@ -63653,7 +63653,7 @@ $p.a5w = (function(a) {
   return toFill;
 });
 $p.n = (function() {
-  var _\uff3fself = this.B7(0);
+  var _\uff3fself = this.B8(0);
   var result = "[";
   var first = true;
   while (_\uff3fself.ak()) {
@@ -63694,7 +63694,7 @@ $p.OS = (function(assertion) {
     throw new $c_jl_AssertionError("assertion failed");
   }
 });
-$p.Bg = (function(requirement) {
+$p.Bh = (function(requirement) {
   if ((!requirement)) {
     throw $ct_jl_IllegalArgumentException__T__(new $c_jl_IllegalArgumentException(), "requirement failed");
   }
@@ -64044,11 +64044,11 @@ $p.constructor = $c_sc_View$;
 function $h_sc_View$() {
 }
 $h_sc_View$.prototype = $p;
-$p.AX = (function(it) {
+$p.AY = (function(it) {
   return ($is_sc_View(it) ? it : ($is_sc_Iterable(it) ? new $c_sc_View$$anon$1(new $c_sr_AbstractFunction0_$$Lambda$07eded5776954a9c145e92c329afd52873ad179c(((x3) => (() => x3.a1()))(it))) : $ct_sc_SeqView$Id__sc_SeqOps__(new $c_sc_SeqView$Id(), $m_sci_LazyList$().Pk(it))));
 });
 $p.d1 = (function() {
-  return new $c_scm_Builder$$anon$1(new $c_scm_ArrayBuffer$$anon$1(), new $c_sr_AbstractFunction1_$$Lambda$7afc3dd0acc1681fb022ef921c83979087aaa919(((it$2$2) => $m_sc_View$().AX(it$2$2))));
+  return new $c_scm_Builder$$anon$1(new $c_scm_ArrayBuffer$$anon$1(), new $c_sr_AbstractFunction1_$$Lambda$7afc3dd0acc1681fb022ef921c83979087aaa919(((it$2$2) => $m_sc_View$().AY(it$2$2))));
 });
 $p.aaa = (function(it, n) {
   if ((n <= 0)) {
@@ -64062,7 +64062,7 @@ $p.dd = (function() {
   return $m_sc_View$Empty$();
 });
 $p.dD = (function(source) {
-  return this.AX(source);
+  return this.AY(source);
 });
 var $d_sc_View$ = new $TypeData().i($c_sc_View$, "scala.collection.View$", ({
   oG: 1,
@@ -64209,16 +64209,16 @@ $p.PS = (function(key0, value0, originalHash0, keyHash0, key1, value1, originalH
     }
   }
 });
-$p.AZ = (function() {
+$p.B0 = (function() {
   return (this.e1 !== 0);
 });
-$p.Bb = (function() {
+$p.Bc = (function() {
   return $m_jl_Integer$().ex(this.e1);
 });
 $p.sm = (function() {
   return (this.dk !== 0);
 });
-$p.Be = (function() {
+$p.Bf = (function() {
   return $m_jl_Integer$().ex(this.dk);
 });
 $p.jH = (function(bitpos) {
@@ -64554,7 +64554,7 @@ $p.a2L = (function() {
 $p.a5V = (function(key, value, originalHash, hash, shift, replaceValue) {
   return this.a5U(key, value, originalHash, hash, shift, replaceValue);
 });
-$p.AY = (function(index) {
+$p.AZ = (function(index) {
   return this.ii(index);
 });
 function $isArrayOf_sci_BitmapIndexedMapNode(obj, depth) {
@@ -64649,7 +64649,7 @@ $p.e7 = (function(index) {
 $p.gp = (function(index) {
   return this.fk.a[((((this.fk.a.length - 1) | 0) - index) | 0)];
 });
-$p.AO = (function(element, originalHash, elementHash, shift) {
+$p.AP = (function(element, originalHash, elementHash, shift) {
   var mask = $m_sci_Node$().gt(elementHash, shift);
   var bitpos = $m_sci_Node$().dX(mask);
   if (((this.cO & bitpos) !== 0)) {
@@ -64657,7 +64657,7 @@ $p.AO = (function(element, originalHash, elementHash, shift) {
     return ((this.gz.a[index] === originalHash) && $m_sr_BoxesRunTime$().aL(element, this.eW(index)));
   }
   if (((this.dq & bitpos) !== 0)) {
-    return this.gp($m_sci_Node$().gq(this.dq, mask, bitpos)).AO(element, originalHash, elementHash, ((5 + shift) | 0));
+    return this.gp($m_sci_Node$().gq(this.dq, mask, bitpos)).AP(element, originalHash, elementHash, ((5 + shift) | 0));
   }
   return false;
 });
@@ -64675,14 +64675,14 @@ $p.sO = (function(element, originalHash, elementHash, shift) {
       if (((originalHash === element0UnimprovedHash) && $m_sr_BoxesRunTime$().aL(element0, element))) {
         return this;
       } else {
-        return this.a9D(bitpos, element0Hash, this.B9(element0, element0UnimprovedHash, element0Hash, element, originalHash, elementHash, ((5 + shift) | 0)));
+        return this.a9D(bitpos, element0Hash, this.Ba(element0, element0UnimprovedHash, element0Hash, element, originalHash, elementHash, ((5 + shift) | 0)));
       }
     }
   }
   if (((this.dq & bitpos) !== 0)) {
     var index$2 = $m_sci_Node$().gq(this.dq, mask, bitpos);
     var subNode = this.gp(index$2);
-    var subNodeNew$2 = subNode.Bt(element, originalHash, elementHash, ((5 + shift) | 0));
+    var subNodeNew$2 = subNode.Bu(element, originalHash, elementHash, ((5 + shift) | 0));
     if ((subNode === subNodeNew$2)) {
       return this;
     } else {
@@ -64702,7 +64702,7 @@ $p.J0 = (function(element, originalHash, elementHash, shift, shallowlyMutableNod
       return shallowlyMutableNodeMap;
     } else {
       var element0Hash = $m_sc_Hashing$().di(element0UnimprovedHash);
-      this.a4i(bitpos, element0Hash, this.B9(element0, element0UnimprovedHash, element0Hash, element, originalHash, elementHash, ((5 + shift) | 0)));
+      this.a4i(bitpos, element0Hash, this.Ba(element0, element0UnimprovedHash, element0Hash, element, originalHash, elementHash, ((5 + shift) | 0)));
       return (shallowlyMutableNodeMap | bitpos);
     }
   } else if (((this.dq & bitpos) !== 0)) {
@@ -64720,7 +64720,7 @@ $p.J0 = (function(element, originalHash, elementHash, shift, shallowlyMutableNod
           break matchEnd4;
         }
       }
-      var subNodeNew$2 = subNode.Bt(element, originalHash, elementHash, ((5 + shift) | 0));
+      var subNodeNew$2 = subNode.Bu(element, originalHash, elementHash, ((5 + shift) | 0));
       if ((subNodeNew$2 !== subNode)) {
         returnNodeMap = (returnNodeMap | bitpos);
       }
@@ -64748,7 +64748,7 @@ $p.J0 = (function(element, originalHash, elementHash, shift, shallowlyMutableNod
     return shallowlyMutableNodeMap;
   }
 });
-$p.B9 = (function(key0, originalKeyHash0, keyHash0, key1, originalKeyHash1, keyHash1, shift) {
+$p.Ba = (function(key0, originalKeyHash0, keyHash0, key1, originalKeyHash1, keyHash1, shift) {
   if ((shift >= 32)) {
     return new $c_sci_HashCollisionSetNode(originalKeyHash0, keyHash0, $m_sci_Vector$().I1($ct_sjsr_WrappedVarArgs__sjs_js_Array__(new $c_sjsr_WrappedVarArgs(), [key0, key1])));
   } else {
@@ -64760,7 +64760,7 @@ $p.B9 = (function(key0, originalKeyHash0, keyHash0, key1, originalKeyHash1, keyH
       return ((mask0 < mask1) ? new $c_sci_BitmapIndexedSetNode(dataMap, 0, new $ac_O([key0, key1]), new $ac_I(new Int32Array([originalKeyHash0, originalKeyHash1])), 2, newCachedHashCode) : new $c_sci_BitmapIndexedSetNode(dataMap, 0, new $ac_O([key1, key0]), new $ac_I(new Int32Array([originalKeyHash1, originalKeyHash0])), 2, newCachedHashCode));
     } else {
       var nodeMap = $m_sci_Node$().dX(mask0);
-      var node = this.B9(key0, originalKeyHash0, keyHash0, key1, originalKeyHash1, keyHash1, ((5 + shift) | 0));
+      var node = this.Ba(key0, originalKeyHash0, keyHash0, key1, originalKeyHash1, keyHash1, ((5 + shift) | 0));
       return new $c_sci_BitmapIndexedSetNode(0, nodeMap, new $ac_O([node]), $m_s_Array$().sZ, node.bq(), node.f0());
     }
   }
@@ -64768,13 +64768,13 @@ $p.B9 = (function(key0, originalKeyHash0, keyHash0, key1, originalKeyHash1, keyH
 $p.sm = (function() {
   return (this.cO !== 0);
 });
-$p.Be = (function() {
+$p.Bf = (function() {
   return $m_jl_Integer$().ex(this.cO);
 });
-$p.AZ = (function() {
+$p.B0 = (function() {
   return (this.dq !== 0);
 });
-$p.Bb = (function() {
+$p.Bc = (function() {
   return $m_jl_Integer$().ex(this.dq);
 });
 $p.jH = (function(bitpos) {
@@ -64878,7 +64878,7 @@ $p.Qx = (function(that, shift) {
           var subNode = that.gp($m_sci_Node$().mt(that.dq, bitpos));
           var elementUnimprovedHash = this.e7(thisDataIndex);
           var elementHash = $m_sc_Hashing$().di(elementUnimprovedHash);
-          isValidSubset = subNode.AO(payload, elementUnimprovedHash, elementHash, ((5 + shift) | 0));
+          isValidSubset = subNode.AP(payload, elementUnimprovedHash, elementHash, ((5 + shift) | 0));
         }
       } else if (((that.cO & bitpos) === 0)) {
         var subNode0 = this.gp($m_sci_Node$().mt(this.dq, bitpos));
@@ -65151,7 +65151,7 @@ $p.a2D = (function(that, shift) {
         var leftPayload = this.eW(leftDataIdx);
         var leftOriginalHash = this.e7(leftDataIdx);
         var leftImproved = $m_sc_Hashing$().di(leftOriginalHash);
-        var newNode$2 = n.Bt(leftPayload, leftOriginalHash, leftImproved, nextShift);
+        var newNode$2 = n.Bu(leftPayload, leftOriginalHash, leftImproved, nextShift);
         newContent.a[((((newContentSize - compressedNodeIdx) | 0) - 1) | 0)] = newNode$2;
         compressedNodeIdx = ((1 + compressedNodeIdx) | 0);
         rightNodeIdx = ((1 + rightNodeIdx) | 0);
@@ -65161,7 +65161,7 @@ $p.a2D = (function(that, shift) {
       } else if (((bitpos$2 & leftNodeRightData) !== 0)) {
         var rightOriginalHash = that.e7(rightDataIdx);
         var leftNode$2 = this.gp(leftNodeIdx);
-        var updated = leftNode$2.Bt(that.eW(rightDataIdx), that.e7(rightDataIdx), $m_sc_Hashing$().di(rightOriginalHash), nextShift);
+        var updated = leftNode$2.Bu(that.eW(rightDataIdx), that.e7(rightDataIdx), $m_sc_Hashing$().di(rightOriginalHash), nextShift);
         if ((updated !== leftNode$2)) {
           anyChangesMadeSoFar = true;
         }
@@ -65207,7 +65207,7 @@ $p.a2D = (function(that, shift) {
         anyChangesMadeSoFar = true;
         var leftOriginalHash$2 = this.e7(leftDataIdx);
         var rightOriginalHash$2 = that.e7(rightDataIdx);
-        var newNode$6 = that.B9(this.eW(leftDataIdx), leftOriginalHash$2, $m_sc_Hashing$().di(leftOriginalHash$2), that.eW(rightDataIdx), rightOriginalHash$2, $m_sc_Hashing$().di(rightOriginalHash$2), nextShift);
+        var newNode$6 = that.Ba(this.eW(leftDataIdx), leftOriginalHash$2, $m_sc_Hashing$().di(leftOriginalHash$2), that.eW(rightDataIdx), rightOriginalHash$2, $m_sc_Hashing$().di(rightOriginalHash$2), nextShift);
         newContent.a[((((newContentSize - compressedNodeIdx) | 0) - 1) | 0)] = newNode$6;
         compressedNodeIdx = ((1 + compressedNodeIdx) | 0);
         leftDataIdx = ((1 + leftDataIdx) | 0);
@@ -65258,10 +65258,10 @@ $p.a2M = (function() {
 $p.a3g = (function(pred, flipped) {
   return this.a3e(pred, flipped);
 });
-$p.Bt = (function(element, originalHash, hash, shift) {
+$p.Bu = (function(element, originalHash, hash, shift) {
   return this.sO(element, originalHash, hash, shift);
 });
-$p.AY = (function(index) {
+$p.AZ = (function(index) {
   return this.gp(index);
 });
 function $isArrayOf_sci_BitmapIndexedSetNode(obj, depth) {
@@ -65280,7 +65280,7 @@ function $c_sci_HashCollisionMapNode(originalHash, hash, content) {
   this.q8 = originalHash;
   this.k2 = hash;
   this.eR = content;
-  $m_s_Predef$().Bg((this.eR.aa() >= 2));
+  $m_s_Predef$().Bh((this.eR.aa() >= 2));
 }
 $p = $c_sci_HashCollisionMapNode.prototype = new $h_sci_MapNode();
 $p.constructor = $c_sci_HashCollisionMapNode;
@@ -65334,10 +65334,10 @@ $p.a5V = (function(key, value, originalHash, hash, shift, replaceValue) {
   var index = this.so(key);
   return ((index >= 0) ? (replaceValue ? (Object.is(this.eR.b2(index).a5(), value) ? this : new $c_sci_HashCollisionMapNode(originalHash, hash, this.eR.mG(index, $ct_T2__O__O__(new $c_T2(), key, value)))) : this) : new $c_sci_HashCollisionMapNode(originalHash, hash, this.eR.li($ct_T2__O__O__(new $c_T2(), key, value))));
 });
-$p.AZ = (function() {
+$p.B0 = (function() {
   return false;
 });
-$p.Bb = (function() {
+$p.Bc = (function() {
   return 0;
 });
 $p.ii = (function(index) {
@@ -65346,7 +65346,7 @@ $p.ii = (function(index) {
 $p.sm = (function() {
   return true;
 });
-$p.Be = (function() {
+$p.Bf = (function() {
   return this.eR.aa();
 });
 $p.jL = (function(index) {
@@ -65438,7 +65438,7 @@ $p.f0 = (function() {
 $p.a2L = (function() {
   return new $c_sci_HashCollisionMapNode(this.q8, this.k2, this.eR);
 });
-$p.AY = (function(index) {
+$p.AZ = (function(index) {
   return this.ii(index);
 });
 function $isArrayOf_sci_HashCollisionMapNode(obj, depth) {
@@ -65457,7 +65457,7 @@ function $c_sci_HashCollisionSetNode(originalHash, hash, content) {
   this.on = originalHash;
   this.kO = hash;
   this.ey = content;
-  $m_s_Predef$().Bg((this.ey.aa() >= 2));
+  $m_s_Predef$().Bh((this.ey.aa() >= 2));
 }
 $p = $c_sci_HashCollisionSetNode.prototype = new $h_sci_SetNode();
 $p.constructor = $c_sci_HashCollisionSetNode;
@@ -65465,16 +65465,16 @@ $p.constructor = $c_sci_HashCollisionSetNode;
 function $h_sci_HashCollisionSetNode() {
 }
 $h_sci_HashCollisionSetNode.prototype = $p;
-$p.AO = (function(element, originalHash, hash, shift) {
+$p.AP = (function(element, originalHash, hash, shift) {
   return ((this.kO === hash) && $f_sc_SeqOps__contains__O__Z(this.ey, element));
 });
-$p.Bt = (function(element, originalHash, hash, shift) {
-  return (this.AO(element, originalHash, hash, shift) ? this : new $c_sci_HashCollisionSetNode(originalHash, hash, this.ey.li(element)));
+$p.Bu = (function(element, originalHash, hash, shift) {
+  return (this.AP(element, originalHash, hash, shift) ? this : new $c_sci_HashCollisionSetNode(originalHash, hash, this.ey.li(element)));
 });
-$p.AZ = (function() {
+$p.B0 = (function() {
   return false;
 });
-$p.Bb = (function() {
+$p.Bc = (function() {
   return 0;
 });
 $p.gp = (function(index) {
@@ -65483,7 +65483,7 @@ $p.gp = (function(index) {
 $p.sm = (function() {
   return true;
 });
-$p.Be = (function() {
+$p.Bf = (function() {
   return this.ey.aa();
 });
 $p.eW = (function(index) {
@@ -65587,7 +65587,7 @@ $p.Pf = (function(f) {
 $p.a2M = (function() {
   return new $c_sci_HashCollisionSetNode(this.on, this.kO, this.ey);
 });
-$p.AY = (function(index) {
+$p.AZ = (function(index) {
   return this.gp(index);
 });
 function $isArrayOf_sci_HashCollisionSetNode(obj, depth) {
@@ -65912,7 +65912,7 @@ function $isArrayOf_s_math_ScalaNumber(obj, depth) {
 }
 function $p_s_meta_Dialect$__standardPairs$lzycompute__sci_Seq($thiz) {
   if (((((1 & $thiz.js) << 24) >> 24) === 0)) {
-    $thiz.KI = $m_sci_Seq$().HI($ct_sjsr_WrappedVarArgs__sjs_js_Array__(new $c_sjsr_WrappedVarArgs(), [new $c_Lsourcecode_Text($m_s_meta_dialects_package$().YI, "Dotty"), new $c_Lsourcecode_Text($m_s_meta_dialects_package$().YQ, "Scala3Future"), new $c_Lsourcecode_Text($m_s_meta_dialects_package$().la, "Scala3"), new $c_Lsourcecode_Text($m_s_meta_dialects_package$().KV, "Scala30"), new $c_Lsourcecode_Text($m_s_meta_dialects_package$().KW, "Scala31"), new $c_Lsourcecode_Text($m_s_meta_dialects_package$().KX, "Scala32"), new $c_Lsourcecode_Text($m_s_meta_dialects_package$().YJ, "Paradise211"), new $c_Lsourcecode_Text($m_s_meta_dialects_package$().YK, "Paradise212"), new $c_Lsourcecode_Text($m_s_meta_dialects_package$().YL, "ParadiseTypelevel211"), new $c_Lsourcecode_Text($m_s_meta_dialects_package$().YM, "ParadiseTypelevel212"), new $c_Lsourcecode_Text($m_s_meta_dialects_package$().YN, "Sbt0136"), new $c_Lsourcecode_Text($m_s_meta_dialects_package$().YO, "Sbt0137"), new $c_Lsourcecode_Text($m_s_meta_dialects_package$().YP, "Sbt1"), new $c_Lsourcecode_Text($m_s_meta_dialects_package$().yf, "Scala210"), new $c_Lsourcecode_Text($m_s_meta_dialects_package$().m5, "Scala211"), new $c_Lsourcecode_Text($m_s_meta_dialects_package$().nv, "Scala212"), new $c_Lsourcecode_Text($m_s_meta_dialects_package$().hw, "Scala213"), new $c_Lsourcecode_Text($m_s_meta_dialects_package$().Da, "Scala213Source3"), new $c_Lsourcecode_Text($m_s_meta_dialects_package$().KU, "Scala212Source3"), new $c_Lsourcecode_Text($m_s_meta_dialects_package$().KY, "Typelevel211"), new $c_Lsourcecode_Text($m_s_meta_dialects_package$().KZ, "Typelevel212")]));
+    $thiz.KI = $m_sci_Seq$().Au($ct_sjsr_WrappedVarArgs__sjs_js_Array__(new $c_sjsr_WrappedVarArgs(), [new $c_Lsourcecode_Text($m_s_meta_dialects_package$().YI, "Dotty"), new $c_Lsourcecode_Text($m_s_meta_dialects_package$().YQ, "Scala3Future"), new $c_Lsourcecode_Text($m_s_meta_dialects_package$().la, "Scala3"), new $c_Lsourcecode_Text($m_s_meta_dialects_package$().KV, "Scala30"), new $c_Lsourcecode_Text($m_s_meta_dialects_package$().KW, "Scala31"), new $c_Lsourcecode_Text($m_s_meta_dialects_package$().KX, "Scala32"), new $c_Lsourcecode_Text($m_s_meta_dialects_package$().YJ, "Paradise211"), new $c_Lsourcecode_Text($m_s_meta_dialects_package$().YK, "Paradise212"), new $c_Lsourcecode_Text($m_s_meta_dialects_package$().YL, "ParadiseTypelevel211"), new $c_Lsourcecode_Text($m_s_meta_dialects_package$().YM, "ParadiseTypelevel212"), new $c_Lsourcecode_Text($m_s_meta_dialects_package$().YN, "Sbt0136"), new $c_Lsourcecode_Text($m_s_meta_dialects_package$().YO, "Sbt0137"), new $c_Lsourcecode_Text($m_s_meta_dialects_package$().YP, "Sbt1"), new $c_Lsourcecode_Text($m_s_meta_dialects_package$().yf, "Scala210"), new $c_Lsourcecode_Text($m_s_meta_dialects_package$().m5, "Scala211"), new $c_Lsourcecode_Text($m_s_meta_dialects_package$().nv, "Scala212"), new $c_Lsourcecode_Text($m_s_meta_dialects_package$().hw, "Scala213"), new $c_Lsourcecode_Text($m_s_meta_dialects_package$().Db, "Scala213Source3"), new $c_Lsourcecode_Text($m_s_meta_dialects_package$().KU, "Scala212Source3"), new $c_Lsourcecode_Text($m_s_meta_dialects_package$().KY, "Typelevel211"), new $c_Lsourcecode_Text($m_s_meta_dialects_package$().KZ, "Typelevel212")]));
     $thiz.js = (((1 | $thiz.js) << 24) >> 24);
   }
   return $thiz.KI;
@@ -65988,11 +65988,11 @@ function $m_s_meta_Tree$() {
 }
 /** @constructor */
 function $c_s_meta_internal_parsers_InfixMode$() {
-  this.BM = null;
+  this.BN = null;
   this.mP = 0;
   this.kK = null;
+  this.BM = 0;
   this.BL = 0;
-  this.BK = 0;
   this.qZ = null;
   this.Lj = null;
   this.Z3 = null;
@@ -66088,7 +66088,7 @@ function $c_s_meta_internal_tokenizers_CharArrayReader$CharArrayLookaheadReader(
   this.LN = null;
   this.yw = null;
   this.p7 = null;
-  this.fN = null;
+  this.fO = null;
   this.iT = false;
   this.ap = 0;
   this.br = 0;
@@ -66114,7 +66114,7 @@ $p.I9 = (function() {
   return this.ap;
 });
 $p.ab9 = (function() {
-  $m_s_Predef$().Bg((this.fN.a[this.br] === 92));
+  $m_s_Predef$().Bh((this.fO.a[this.br] === 92));
   this.ap = 92;
   this.br = ((1 + this.br) | 0);
   this.ZR.IJ();
@@ -66548,7 +66548,7 @@ function $p_Ljava_math_BigDecimal__inplaceRound__Ljava_math_MathContext__V($thiz
         var newScale_$_lo = lo;
         var newScale_$_hi = hi$3;
       }
-      $thiz.bM = $m_Ljava_math_BigDecimal$().B5(newScale_$_lo, newScale_$_hi);
+      $thiz.bM = $m_Ljava_math_BigDecimal$().B6(newScale_$_lo, newScale_$_hi);
       $thiz.mJ = mcPrecision;
       $p_Ljava_math_BigDecimal__setUnscaledValue__Ljava_math_BigInteger__V($thiz, integerAndFraction.a[0]);
     }
@@ -66652,11 +66652,11 @@ function $p_Ljava_math_BigDecimal__smallRound__Ljava_math_MathContext__I__V($thi
   var $x_9 = $uJ(x1___2);
   var intPart_$_lo = $x_9.l;
   var intPart_$_hi = $x_9.h;
-  $thiz.bM = $m_Ljava_math_BigDecimal$().B5(newScale_$_lo, newScale_$_hi);
+  $thiz.bM = $m_Ljava_math_BigDecimal$().B6(newScale_$_lo, newScale_$_hi);
   $thiz.mJ = mc.kI;
   $thiz.fd = intPart_$_lo;
   $thiz.fe = intPart_$_hi;
-  $thiz.fT = $m_Ljava_math_BigDecimal$().AG(intPart_$_lo, intPart_$_hi);
+  $thiz.fT = $m_Ljava_math_BigDecimal$().AH(intPart_$_lo, intPart_$_hi);
   $thiz.mI = null;
 }
 function $p_Ljava_math_BigDecimal__valueExact__I__J($thiz, bitLengthOfType) {
@@ -66705,7 +66705,7 @@ function $ct_Ljava_math_BigDecimal__J__I__($thiz, smallValue_$_lo, smallValue_$_
   $thiz.fd = smallValue_$_lo;
   $thiz.fe = smallValue_$_hi;
   $thiz.bM = scale;
-  $thiz.fT = $m_Ljava_math_BigDecimal$().AG(smallValue_$_lo, smallValue_$_hi);
+  $thiz.fT = $m_Ljava_math_BigDecimal$().AH(smallValue_$_lo, smallValue_$_hi);
   return $thiz;
 }
 function $ct_Ljava_math_BigDecimal__I__I__($thiz, smallValue, scale) {
@@ -66797,7 +66797,7 @@ function $ct_Ljava_math_BigDecimal__AC__I__I__($thiz, in$1, offset, len) {
     var $x_1 = $m_jl_Long$().acP(unscaled, 10);
     $thiz.fd = $x_1.l;
     $thiz.fe = $x_1.h;
-    $thiz.fT = $m_Ljava_math_BigDecimal$().AG($thiz.fd, $thiz.fe);
+    $thiz.fT = $m_Ljava_math_BigDecimal$().AH($thiz.fd, $thiz.fe);
   } else {
     $p_Ljava_math_BigDecimal__setUnscaledValue__Ljava_math_BigInteger__V($thiz, $ct_Ljava_math_BigInteger__T__(new $c_Ljava_math_BigInteger(), unscaled));
   }
@@ -66913,10 +66913,10 @@ $p.adt = (function(n) {
     if (((x_$_lo | x_$_hi) === 0)) {
       return $m_Ljava_math_BigDecimal$().abW(lo, hi$2);
     } else {
-      return $m_Ljava_math_BigDecimal$().QM(this.fd, this.fe, $m_Ljava_math_BigDecimal$().B5(lo, hi$2));
+      return $m_Ljava_math_BigDecimal$().QM(this.fd, this.fe, $m_Ljava_math_BigDecimal$().B6(lo, hi$2));
     }
   } else {
-    return $ct_Ljava_math_BigDecimal__Ljava_math_BigInteger__I__(new $c_Ljava_math_BigDecimal(), this.gr(), $m_Ljava_math_BigDecimal$().B5(lo, hi$2));
+    return $ct_Ljava_math_BigDecimal__Ljava_math_BigInteger__I__(new $c_Ljava_math_BigDecimal(), this.gr(), $m_Ljava_math_BigDecimal$().B6(lo, hi$2));
   }
 });
 $p.a5k = (function() {
@@ -66967,7 +66967,7 @@ $p.a5k = (function() {
     var $x_1 = $uJ(x1___2);
     var newScale_$_lo = $x_1.l;
     var newScale_$_hi = $x_1.h;
-    return $ct_Ljava_math_BigDecimal__Ljava_math_BigInteger__I__(new $c_Ljava_math_BigDecimal(), strippedBI$1, $m_Ljava_math_BigDecimal$().B5(newScale_$_lo, newScale_$_hi));
+    return $ct_Ljava_math_BigDecimal__Ljava_math_BigInteger__I__(new $c_Ljava_math_BigDecimal(), strippedBI$1, $m_Ljava_math_BigDecimal$().B6(newScale_$_lo, newScale_$_hi));
   }
 });
 $p.HP = (function(bi) {
@@ -67188,8 +67188,8 @@ $p.a9m = (function() {
   var $x_1 = $p_Ljava_math_BigDecimal__valueExact__I__J(this, 8);
   return (($s_RTLong__toInt__I__I__I($x_1.l, $x_1.h) << 24) >> 24);
 });
-$p.AV = (function() {
-  return $m_jl_Float$().B4(((this.gr() + "e") + ((-this.bM) | 0)));
+$p.AW = (function() {
+  return $m_jl_Float$().B5(((this.gr() + "e") + ((-this.bM) | 0)));
 });
 $p.nK = (function() {
   return $m_jl_Double$().Ik(((this.gr() + "e") + ((-this.bM) | 0)));
@@ -67276,7 +67276,7 @@ function $p_Ljava_math_BigInteger__setFromString__T__I__V($thiz, s, radix) {
   $thiz.iZ();
 }
 function $ct_Ljava_math_BigInteger__($thiz) {
-  $thiz.BA = (-2);
+  $thiz.BB = (-2);
   $thiz.mK = 0;
   return $thiz;
 }
@@ -67340,7 +67340,7 @@ function $c_Ljava_math_BigInteger() {
   this.bk = null;
   this.bW = 0;
   this.bv = 0;
-  this.BA = 0;
+  this.BB = 0;
   this.mK = 0;
 }
 $p = $c_Ljava_math_BigInteger.prototype = new $h_jl_Number();
@@ -67353,7 +67353,7 @@ $p.a1q = (function() {
   return ((this.bv < 0) ? $ct_Ljava_math_BigInteger__I__I__AI__(new $c_Ljava_math_BigInteger(), 1, this.bW, this.bk) : this);
 });
 $p.nI = (function(bi) {
-  return ((this.bv > bi.bv) ? 1 : ((this.bv < bi.bv) ? (-1) : ((this.bW > bi.bW) ? this.bv : ((this.bW < bi.bW) ? ((-bi.bv) | 0) : Math.imul(this.bv, $m_Ljava_math_Elementary$().AM(this.bk, bi.bk, this.bW))))));
+  return ((this.bv > bi.bv) ? 1 : ((this.bv < bi.bv) ? (-1) : ((this.bW > bi.bW) ? this.bv : ((this.bW < bi.bW) ? ((-bi.bv) | 0) : Math.imul(this.bv, $m_Ljava_math_Elementary$().AN(this.bk, bi.bk, this.bW))))));
 });
 $p.P4 = (function(divisor) {
   if ((divisor.bv === 0)) {
@@ -67381,9 +67381,9 @@ $p.P4 = (function(divisor) {
       }
       return $m_Ljava_math_BigInteger$().iv(bi_$_lo, bi_$_hi);
     } else {
-      var cmp = ((thisLen !== divisorLen) ? ((thisLen > divisorLen) ? 1 : (-1)) : $m_Ljava_math_Elementary$().AM(this.bk, divisor.bk, thisLen));
+      var cmp = ((thisLen !== divisorLen) ? ((thisLen > divisorLen) ? 1 : (-1)) : $m_Ljava_math_Elementary$().AN(this.bk, divisor.bk, thisLen));
       if ((cmp === 0)) {
-        return ((thisSign === divisorSign) ? $m_Ljava_math_BigInteger$().pS : $m_Ljava_math_BigInteger$().BB);
+        return ((thisSign === divisorSign) ? $m_Ljava_math_BigInteger$().pS : $m_Ljava_math_BigInteger$().BC);
       } else if ((cmp === (-1))) {
         return $m_Ljava_math_BigInteger$().lB;
       } else {
@@ -67417,7 +67417,7 @@ $p.a2X = (function(divisor) {
   } else {
     var thisDigits = this.bk;
     var thisLen = this.bW;
-    if ((((thisLen !== divisorLen) ? ((thisLen > divisorLen) ? 1 : (-1)) : $m_Ljava_math_Elementary$().AM(thisDigits, divisorDigits, thisLen)) < 0)) {
+    if ((((thisLen !== divisorLen) ? ((thisLen > divisorLen) ? 1 : (-1)) : $m_Ljava_math_Elementary$().AN(thisDigits, divisorDigits, thisLen)) < 0)) {
       return new $c_Ljava_math_BigInteger$QuotAndRem($m_Ljava_math_BigInteger$().lB, this);
     } else {
       var thisSign = this.bv;
@@ -67567,7 +67567,7 @@ $p.aai = (function(b) {
   return true;
 });
 $p.I5 = (function() {
-  if ((this.BA === (-2))) {
+  if ((this.BB === (-2))) {
     if ((this.bv === 0)) {
       var $x_1 = (-1);
     } else {
@@ -67577,9 +67577,9 @@ $p.I5 = (function() {
       }
       var $x_1 = i;
     }
-    this.BA = $x_1;
+    this.BB = $x_1;
   }
-  return this.BA;
+  return this.BB;
 });
 $p.abI = (function() {
   return ((this.bW === 1) && (this.bk.a[0] === 1));
@@ -67620,14 +67620,14 @@ var $d_Ljava_math_RoundingMode = new $TypeData().i($c_Ljava_math_RoundingMode, "
 function $ct_ju_AbstractRandomAccessListIterator__I__I__I__($thiz, i, start, end) {
   $thiz.pV = i;
   $thiz.Jq = end;
-  $thiz.BC = (-1);
+  $thiz.BD = (-1);
   return $thiz;
 }
 /** @constructor */
 function $c_ju_AbstractRandomAccessListIterator() {
   this.pV = 0;
   this.Jq = 0;
-  this.BC = 0;
+  this.BD = 0;
 }
 $p = $c_ju_AbstractRandomAccessListIterator.prototype = new $h_O();
 $p.constructor = $c_ju_AbstractRandomAccessListIterator;
@@ -67642,15 +67642,15 @@ $p.Z = (function() {
   if ((!this.ak())) {
     throw $ct_ju_NoSuchElementException__(new $c_ju_NoSuchElementException());
   }
-  this.BC = this.pV;
+  this.BD = this.pV;
   this.pV = ((1 + this.pV) | 0);
-  return this.I2(this.BC);
+  return this.I2(this.BD);
 });
 function $ct_ju_Date__J__($thiz, time_$_lo, time_$_hi) {
   $thiz.ma = time_$_lo;
   $thiz.mb = time_$_hi;
   $thiz.Jr = 0;
-  $thiz.BE = 0;
+  $thiz.BF = 0;
   return $thiz;
 }
 function $ct_ju_Date__($thiz) {
@@ -67663,7 +67663,7 @@ function $c_ju_Date() {
   this.ma = 0;
   this.mb = 0;
   this.Jr = 0;
-  this.BE = 0;
+  this.BF = 0;
 }
 $p = $c_ju_Date.prototype = new $h_O();
 $p.constructor = $c_ju_Date;
@@ -67861,14 +67861,14 @@ $p.abY = (function() {
   var remLo = ((lo$12 - Math.imul(7, quotLo$2)) | 0);
   var day$1 = ((1 + day) | 0);
   this.Jr = year$1;
-  this.BE = ((((((remLo << 26) | (month << 22)) | (day$1 << 17)) | (div$1 << 12)) | (div$2 << 6)) | second);
+  this.BF = ((((((remLo << 26) | (month << 22)) | (day$1 << 17)) | (div$1 << 12)) | (div$2 << 6)) | second);
 });
 $p.n = (function() {
-  if ((this.BE === 0)) {
+  if ((this.BF === 0)) {
     this.abY();
   }
   var year = this.Jr;
-  var bits = this.BE;
+  var bits = this.BF;
   var month = (15 & ((bits >>> 22) | 0));
   var day = (31 & ((bits >>> 17) | 0));
   var hour = (31 & ((bits >>> 12) | 0));
@@ -68139,7 +68139,7 @@ function $p_ju_Formatter__formatArg__ju_Formatter$LocaleInfo__O__C__I__I__I__V($
         var $x_2 = $cToS($uC(arg));
       } else {
         if ((!$isInt(arg))) {
-          $thiz.B6(conversionLower, arg);
+          $thiz.B7(conversionLower, arg);
         }
         var x3 = (arg | 0);
         if (((x3 >>> 0) > 1114111)) {
@@ -68160,7 +68160,7 @@ function $p_ju_Formatter__formatArg__ju_Formatter$LocaleInfo__O__C__I__I__I__V($
         var $x_3 = $m_RTLong$().pK(x3$2_$_lo, x3$2_$_hi);
       } else {
         if ((!(arg instanceof $c_Ljava_math_BigInteger))) {
-          $thiz.B6(conversionLower, arg);
+          $thiz.B7(conversionLower, arg);
         }
         var $x_3 = $m_Ljava_math_Conversion$().mE(arg);
       }
@@ -68179,7 +68179,7 @@ function $p_ju_Formatter__formatArg__ju_Formatter$LocaleInfo__O__C__I__I__I__V($
           var str$6 = (isOctal ? (x2$5 >>> 0.0).toString(8) : (x2$5 >>> 0.0).toString(16));
         } else {
           if ((!(arg instanceof $Long))) {
-            $thiz.B6(conversionLower, arg);
+            $thiz.B7(conversionLower, arg);
           }
           var $x_5 = $uJ(arg);
           var x3$3_$_lo = $x_5.l;
@@ -68206,7 +68206,7 @@ function $p_ju_Formatter__formatArg__ju_Formatter$LocaleInfo__O__C__I__I__I__V($
       } else if ((arg instanceof $c_Ljava_math_BigDecimal)) {
         $p_ju_Formatter__formatDecimal$1__ju_Formatter$Decimal__I__I__C__ju_Formatter$LocaleInfo__I__V($thiz, $m_ju_Formatter$().abZ(arg), flags, precision, conversionLower, localeInfo, width);
       } else {
-        $thiz.B6(conversionLower, arg);
+        $thiz.B7(conversionLower, arg);
       }
       break;
     }
@@ -68214,7 +68214,7 @@ function $p_ju_Formatter__formatArg__ju_Formatter$LocaleInfo__O__C__I__I__I__V($
       if (((typeof arg) === "number")) {
         $p_ju_Formatter__formatHexFloatingPoint__I__I__I__D__V($thiz, flags, width, precision, (+arg));
       } else {
-        $thiz.B6(conversionLower, arg);
+        $thiz.B7(conversionLower, arg);
       }
       break;
     }
@@ -68562,7 +68562,7 @@ $p.PN = (function(flags) {
 $p.In = (function(conversionLower, flags, illegalFlags) {
   throw new $c_ju_FormatFlagsConversionMismatchException($p_ju_Formatter__flagsToString__I__T(this, (flags & illegalFlags)), conversionLower);
 });
-$p.B6 = (function(conversionLower, arg) {
+$p.B7 = (function(conversionLower, arg) {
   throw new $c_ju_IllegalFormatConversionException(conversionLower, $objectGetClass(arg));
 });
 var $d_ju_Formatter = new $TypeData().i($c_ju_Formatter, "java.util.Formatter", ({
@@ -68786,12 +68786,12 @@ function $h_s_$eq$colon$eq() {
 }
 $h_s_$eq$colon$eq.prototype = $p;
 function $ct_s_Enumeration$Value__s_Enumeration__($thiz, outer) {
-  $thiz.BN = outer;
+  $thiz.BO = outer;
   return $thiz;
 }
 /** @constructor */
 function $c_s_Enumeration$Value() {
-  this.BN = null;
+  this.BO = null;
 }
 $p = $c_s_Enumeration$Value.prototype = new $h_O();
 $p.constructor = $c_s_Enumeration$Value;
@@ -68806,7 +68806,7 @@ $p.a2y = (function(that) {
   return ((this.kL < that.kL) ? (-1) : ((this.kL !== that.kL) | 0));
 });
 $p.l = (function(other) {
-  return ((other instanceof $c_s_Enumeration$Value) && ((this.BN === other.BN) && (this.kL === other.kL)));
+  return ((other instanceof $c_s_Enumeration$Value) && ((this.BO === other.BO) && (this.kL === other.kL)));
 });
 $p.u = (function() {
   return this.kL;
@@ -69003,9 +69003,9 @@ var $d_sc_MapOps$WithFilter = new $TypeData().i($c_sc_MapOps$WithFilter, "scala.
 }));
 /** @constructor */
 function $c_sc_MapView$() {
-  this.BX = null;
+  this.BY = null;
   $n_sc_MapView$ = this;
-  this.BX = new $c_sc_MapView$$anon$1();
+  this.BY = new $c_sc_MapView$$anon$1();
 }
 $p = $c_sc_MapView$.prototype = new $h_O();
 $p.constructor = $c_sc_MapView$;
@@ -69017,10 +69017,10 @@ $p.d1 = (function() {
   return new $c_scm_Builder$$anon$1(new $c_scm_HashMap$$anon$6(16, 0.75), new $c_sr_AbstractFunction1_$$Lambda$7afc3dd0acc1681fb022ef921c83979087aaa919(((x$1$2$2) => new $c_sc_MapView$Id(x$1$2$2))));
 });
 $p.dD = (function(it) {
-  return $m_sc_View$().AX(it);
+  return $m_sc_View$().AY(it);
 });
 $p.dd = (function() {
-  return this.BX;
+  return this.BY;
 });
 var $d_sc_MapView$ = new $TypeData().i($c_sc_MapView$, "scala.collection.MapView$", ({
   or: 1,
@@ -69049,7 +69049,7 @@ $p.constructor = $c_sc_SeqFactory$Delegate;
 function $h_sc_SeqFactory$Delegate() {
 }
 $h_sc_SeqFactory$Delegate.prototype = $p;
-$p.HI = (function(elems) {
+$p.Au = (function(elems) {
   return this.lI.kp(elems);
 });
 $p.jJ = (function() {
@@ -69068,7 +69068,7 @@ $p.dd = (function() {
   return this.jJ();
 });
 $p.kp = (function(elems) {
-  return this.HI(elems);
+  return this.Au(elems);
 });
 function $f_sc_SeqOps__distinct__O($thiz) {
   return $thiz.gI(new $c_sr_AbstractFunction1_$$Lambda$7afc3dd0acc1681fb022ef921c83979087aaa919(((x$2$2) => x$2$2)));
@@ -69083,7 +69083,7 @@ function $f_sc_SeqOps__indexOf__O__I__I($thiz, elem, from) {
   return $thiz.jM(new $c_sr_AbstractFunction1_$$Lambda$7afc3dd0acc1681fb022ef921c83979087aaa919(((x$1$2$2) => $m_sr_BoxesRunTime$().aL(elem, x$1$2$2))), from);
 }
 function $f_sc_SeqOps__contains__O__Z($thiz, elem) {
-  return $thiz.fP(new $c_sr_AbstractFunction1_$$Lambda$7afc3dd0acc1681fb022ef921c83979087aaa919(((x$3$2$2) => $m_sr_BoxesRunTime$().aL(x$3$2$2, elem))));
+  return $thiz.fK(new $c_sr_AbstractFunction1_$$Lambda$7afc3dd0acc1681fb022ef921c83979087aaa919(((x$3$2$2) => $m_sr_BoxesRunTime$().aL(x$3$2$2, elem))));
 }
 function $f_sc_SeqOps__sorted__s_math_Ordering__O($thiz, ord) {
   var len = $thiz.aa();
@@ -69387,12 +69387,12 @@ function $m_sci_LazyList$() {
 }
 /** @constructor */
 function $c_sci_TreeSeqMap$Builder(orderedBy) {
-  this.Ca = null;
+  this.Cb = null;
   this.ql = null;
   this.qm = null;
   this.kX = 0;
   this.qk = null;
-  this.Ca = orderedBy;
+  this.Cb = orderedBy;
   this.ql = new $c_sci_MapBuilderImpl();
   this.qm = $m_sci_TreeSeqMap$Ordering$Zero$();
   this.kX = 0;
@@ -69416,23 +69416,23 @@ $p.a7q = (function(key, value) {
     if ((x1 !== null)) {
       var o = x1.aK();
       var v = x1.a5();
-      var x = this.Ca;
+      var x = this.Cb;
       var x$2 = $m_sci_TreeSeqMap$OrderBy$Insertion$();
       if ((((x !== null) && (x === x$2)) && (!$m_sr_BoxesRunTime$().aL(v, value)))) {
-        this.ql.Hx(key, $ct_T2__O__O__(new $c_T2(), o, value));
+        this.ql.Hy(key, $ct_T2__O__O__(new $c_T2(), o, value));
       } else {
-        var x$3 = this.Ca;
+        var x$3 = this.Cb;
         var x$4 = $m_sci_TreeSeqMap$OrderBy$Modification$();
         if (((x$3 !== null) && (x$3 === x$4))) {
-          this.ql.Hx(key, $ct_T2__O__O__(new $c_T2(), this.kX, value));
-          this.qm = this.qm.AT(o).Om(null, this.kX, key);
+          this.ql.Hy(key, $ct_T2__O__O__(new $c_T2(), this.kX, value));
+          this.qm = this.qm.AU(o).Om(null, this.kX, key);
           $m_sci_TreeSeqMap$();
           var ord = this.kX;
           this.kX = ((ord === 2147483647) ? (-2147483648) : ((1 + ord) | 0));
         }
       }
     } else if ((x1 === null)) {
-      this.ql.Hx(key, $ct_T2__O__O__(new $c_T2(), this.kX, value));
+      this.ql.Hy(key, $ct_T2__O__O__(new $c_T2(), this.kX, value));
       this.qm = this.qm.Om(null, this.kX, key);
       $m_sci_TreeSeqMap$();
       var ord$1 = this.kX;
@@ -69445,7 +69445,7 @@ $p.a7q = (function(key, value) {
 });
 $p.adk = (function() {
   if ((this.qk === null)) {
-    this.qk = new $c_sci_TreeSeqMap(this.qm, this.ql.Q6(), this.kX, this.Ca);
+    this.qk = new $c_sci_TreeSeqMap(this.qm, this.ql.Q6(), this.kX, this.Cb);
   }
   return this.qk;
 });
@@ -69778,7 +69778,7 @@ $p.aeN = (function(newValue) {
 $p.a5Y = (function(newValue) {
   return $ct_s_meta_Dialect__Z__Z__Z__Z__Z__Z__Z__Z__Z__Z__Z__Z__Z__Z__Z__Z__Z__Z__Z__Z__T__Z__Z__Z__Z__Z__Z__Z__Z__Z__Z__Z__Z__Z__Z__Z__Z__Z__Z__Z__Z__Z__Z__Z__Z__Z__Z__Z__Z__Z__Z__Z__Z__Z__Z__Z__Z__Z__Z__Z__(new $c_s_meta_Dialect(), this.c6, this.bX, this.cm, this.bN, this.bF, newValue, this.cv, this.bB, this.bP, this.cy, this.ca, this.cb, this.cd, this.cB, this.cf, this.cC, this.bT, this.c4, this.c5, this.bC, this.cG, this.bJ, this.cD, this.by, this.c7, this.bQ, this.bS, this.bZ, this.bY, this.cn, this.cr, this.cw, this.bm, this.c0, this.bG, this.cl, this.cx, this.cg, this.cp, this.cE, this.cc, this.c9, this.cF, this.bO, this.c1, this.ce, this.co, this.bR, this.ck, this.bI, this.c3, this.cA, this.cq, this.cz, this.bK, this.c2, this.cs, this.bL, this.cu, this.c8);
 });
-$p.Bw = (function(newValue) {
+$p.Bx = (function(newValue) {
   return $ct_s_meta_Dialect__Z__Z__Z__Z__Z__Z__Z__Z__Z__Z__Z__Z__Z__Z__Z__Z__Z__Z__Z__Z__T__Z__Z__Z__Z__Z__Z__Z__Z__Z__Z__Z__Z__Z__Z__Z__Z__Z__Z__Z__Z__Z__Z__Z__Z__Z__Z__Z__Z__Z__Z__Z__Z__Z__Z__Z__Z__Z__Z__Z__(new $c_s_meta_Dialect(), this.c6, this.bX, this.cm, this.bN, this.bF, this.ct, this.cv, newValue, this.bP, this.cy, this.ca, this.cb, this.cd, this.cB, this.cf, this.cC, this.bT, this.c4, this.c5, this.bC, this.cG, this.bJ, this.cD, this.by, this.c7, this.bQ, this.bS, this.bZ, this.bY, this.cn, this.cr, this.cw, this.bm, this.c0, this.bG, this.cl, this.cx, this.cg, this.cp, this.cE, this.cc, this.c9, this.cF, this.bO, this.c1, this.ce, this.co, this.bR, this.ck, this.bI, this.c3, this.cA, this.cq, this.cz, this.bK, this.c2, this.cs, this.bL, this.cu, this.c8);
 });
 $p.J2 = (function(newValue) {
@@ -70013,10 +70013,10 @@ var $d_s_meta_internal_Scaladoc = new $TypeData().i($c_s_meta_internal_Scaladoc,
 }));
 /** @constructor */
 function $c_s_meta_internal_Scaladoc$ListItem(text, terms) {
+  this.Dl = null;
   this.Dk = null;
-  this.Dj = null;
-  this.Dk = text;
-  this.Dj = terms;
+  this.Dl = text;
+  this.Dk = terms;
 }
 $p = $c_s_meta_internal_Scaladoc$ListItem.prototype = new $h_O();
 $p.constructor = $c_s_meta_internal_Scaladoc$ListItem;
@@ -70036,11 +70036,11 @@ $p.y = (function() {
 $p.E = (function(x$1) {
   switch (x$1) {
     case 0: {
-      return this.Dk;
+      return this.Dl;
       break;
     }
     case 1: {
-      return this.Dj;
+      return this.Dk;
       break;
     }
     default: {
@@ -70058,11 +70058,11 @@ $p.l = (function(x$1) {
   if ((this === x$1)) {
     return true;
   } else if ((x$1 instanceof $c_s_meta_internal_Scaladoc$ListItem)) {
-    var x = this.Dk;
-    var x$2 = x$1.Dk;
+    var x = this.Dl;
+    var x$2 = x$1.Dl;
     if (((x === null) ? (x$2 === null) : x.l(x$2))) {
-      var x$3 = this.Dj;
-      var x$4 = x$1.Dj;
+      var x$3 = this.Dk;
+      var x$4 = x$1.Dk;
       return ((x$3 === null) ? (x$4 === null) : x$3.l(x$4));
     } else {
       return false;
@@ -70131,8 +70131,8 @@ var $d_s_meta_internal_Scaladoc$Paragraph = new $TypeData().i($c_s_meta_internal
 }));
 /** @constructor */
 function $c_s_meta_internal_Scaladoc$Table$Row(cols) {
-  this.Dr = null;
-  this.Dr = cols;
+  this.Ds = null;
+  this.Ds = cols;
 }
 $p = $c_s_meta_internal_Scaladoc$Table$Row.prototype = new $h_O();
 $p.constructor = $c_s_meta_internal_Scaladoc$Table$Row;
@@ -70150,7 +70150,7 @@ $p.y = (function() {
   return 1;
 });
 $p.E = (function(x$1) {
-  return ((x$1 === 0) ? this.Dr : $m_sr_Statics$().aD(x$1));
+  return ((x$1 === 0) ? this.Ds : $m_sr_Statics$().aD(x$1));
 });
 $p.u = (function() {
   return $m_s_util_hashing_MurmurHash3$().ax(this, (-889275714), ($m_s_util_hashing_MurmurHash3$(), null));
@@ -70162,8 +70162,8 @@ $p.l = (function(x$1) {
   if ((this === x$1)) {
     return true;
   } else if ((x$1 instanceof $c_s_meta_internal_Scaladoc$Table$Row)) {
-    var x = this.Dr;
-    var x$2 = x$1.Dr;
+    var x = this.Ds;
+    var x$2 = x$1.Ds;
     return ((x === null) ? (x$2 === null) : x.l(x$2));
   } else {
     return false;
@@ -70181,10 +70181,10 @@ var $d_s_meta_internal_Scaladoc$Table$Row = new $TypeData().i($c_s_meta_internal
 /** @constructor */
 function $c_s_meta_internal_fastparse_Parsed$TracedFailure(terminals, groups, failure) {
   this.yk = null;
-  this.DA = null;
+  this.DB = null;
   this.oY = null;
   this.yk = terminals;
-  this.DA = groups;
+  this.DB = groups;
   this.oY = failure;
 }
 $p = $c_s_meta_internal_fastparse_Parsed$TracedFailure.prototype = new $h_O();
@@ -70212,7 +70212,7 @@ $p.E = (function(x$1) {
       break;
     }
     case 1: {
-      return this.DA;
+      return this.DB;
       break;
     }
     case 2: {
@@ -70240,8 +70240,8 @@ $p.l = (function(x$1) {
     var x = this.yk;
     var x$2 = x$1.yk;
     if (((x === null) ? (x$2 === null) : x.l(x$2))) {
-      var x$3 = this.DA;
-      var x$4 = x$1.DA;
+      var x$3 = this.DB;
+      var x$4 = x$1.DB;
       var $x_1 = ((x$3 === null) ? (x$4 === null) : x$3.l(x$4));
     } else {
       var $x_1 = false;
@@ -71297,7 +71297,7 @@ var $d_ju_NoSuchElementException = new $TypeData().i($c_ju_NoSuchElementExceptio
 function $c_ju_RandomAccessListIterator(list, i, start, end) {
   this.pV = 0;
   this.Jq = 0;
-  this.BC = 0;
+  this.BD = 0;
   this.Rw = null;
   this.Rw = list;
   $ct_ju_AbstractRandomAccessListIterator__I__I__I__(this, i, start, end);
@@ -71345,22 +71345,22 @@ var $d_s_$less$colon$less$$anon$1 = new $TypeData().i($c_s_$less$colon$less$$ano
 }));
 /** @constructor */
 function $c_s_Enumeration$Val(outer, i, name) {
-  this.BN = null;
+  this.BO = null;
   this.kL = 0;
   this.JF = null;
   this.kL = i;
   this.JF = name;
   $ct_s_Enumeration$Value__s_Enumeration__(this, outer);
-  if ((!(!outer.BM.d0(i)))) {
+  if ((!(!outer.BN.d0(i)))) {
     throw new $c_jl_AssertionError((("assertion failed: " + "Duplicate id: ") + this.kL));
   }
-  outer.BM.sM(i, this);
+  outer.BN.sM(i, this);
   outer.mP = ((1 + i) | 0);
-  if ((outer.mP > outer.BL)) {
-    outer.BL = outer.mP;
+  if ((outer.mP > outer.BM)) {
+    outer.BM = outer.mP;
   }
-  if ((i < outer.BK)) {
-    outer.BK = i;
+  if ((i < outer.BL)) {
+    outer.BL = i;
   }
 }
 $p = $c_s_Enumeration$Val.prototype = new $h_s_Enumeration$Value();
@@ -71381,10 +71381,10 @@ var $d_s_Enumeration$Val = new $TypeData().i($c_s_Enumeration$Val, "scala.Enumer
 }));
 function $p_s_MatchError__objString$lzycompute__T($thiz) {
   if ((!$thiz.JH)) {
-    if (($thiz.BO === null)) {
+    if (($thiz.BP === null)) {
       var $x_1 = "null";
     } else {
-      var this$1 = $thiz.BO;
+      var this$1 = $thiz.BP;
       var cls = $objectGetClass(this$1);
       var $x_1 = $p_s_MatchError__liftedTree1$1__T__T($thiz, ((cls === null) ? "of a JS class" : ("of class " + cls.O.N)));
     }
@@ -71398,7 +71398,7 @@ function $p_s_MatchError__objString__T($thiz) {
 }
 function $p_s_MatchError__liftedTree1$1__T__T($thiz, ofClass$1) {
   try {
-    return (((String($thiz.BO) + " (") + ofClass$1) + ")");
+    return (((String($thiz.BP) + " (") + ofClass$1) + ")");
   } catch (e) {
     return ("an instance " + ofClass$1);
   }
@@ -71407,9 +71407,9 @@ class $c_s_MatchError extends $c_jl_RuntimeException {
   constructor(obj) {
     super();
     this.JI = null;
-    this.BO = null;
+    this.BP = null;
     this.JH = false;
-    this.BO = obj;
+    this.BP = obj;
     $ct_jl_Throwable__T__Z__Z__(this, null, true, true);
   }
   hC() {
@@ -71532,7 +71532,7 @@ $p.l = (function(x$1) {
 $p.aK = (function() {
   return (this.av() | 0);
 });
-$p.Hw = (function() {
+$p.Hx = (function() {
   return (!(!this.a5()));
 });
 $p.nC = (function() {
@@ -71813,10 +71813,10 @@ var $d_sc_Iterator$$anon$10 = new $TypeData().i($c_sc_Iterator$$anon$10, "scala.
 }));
 /** @constructor */
 function $c_sc_Iterator$$anon$16(outer) {
-  this.BS = 0;
-  this.BR = null;
-  this.BR = outer;
-  this.BS = 0;
+  this.BT = 0;
+  this.BS = null;
+  this.BS = outer;
+  this.BT = 0;
 }
 $p = $c_sc_Iterator$$anon$16.prototype = new $h_sc_AbstractIterator();
 $p.constructor = $c_sc_Iterator$$anon$16;
@@ -71825,14 +71825,14 @@ function $h_sc_Iterator$$anon$16() {
 }
 $h_sc_Iterator$$anon$16.prototype = $p;
 $p.aP = (function() {
-  return this.BR.aP();
+  return this.BS.aP();
 });
 $p.ak = (function() {
-  return this.BR.ak();
+  return this.BS.ak();
 });
 $p.mv = (function() {
-  var ret = $ct_T2__O__O__(new $c_T2(), this.BR.Z(), this.BS);
-  this.BS = ((1 + this.BS) | 0);
+  var ret = $ct_T2__O__O__(new $c_T2(), this.BS.Z(), this.BT);
+  this.BT = ((1 + this.BT) | 0);
   return ret;
 });
 $p.Z = (function() {
@@ -71857,7 +71857,7 @@ $h_sc_Iterator$$anon$19.prototype = $p;
 $p.ak = (function() {
   return false;
 });
-$p.Ba = (function() {
+$p.Bb = (function() {
   throw $ct_ju_NoSuchElementException__T__(new $c_ju_NoSuchElementException(), "next on empty iterator");
 });
 $p.aP = (function() {
@@ -71867,7 +71867,7 @@ $p.o2 = (function(from, until) {
   return this;
 });
 $p.Z = (function() {
-  this.Ba();
+  this.Bb();
 });
 var $d_sc_Iterator$$anon$19 = new $TypeData().i($c_sc_Iterator$$anon$19, "scala.collection.Iterator$$anon$19", ({
   oh: 1,
@@ -71912,15 +71912,15 @@ var $d_sc_Iterator$$anon$20 = new $TypeData().i($c_sc_Iterator$$anon$20, "scala.
 }));
 /** @constructor */
 function $c_sc_Iterator$$anon$6(outer, p$1, isFlipped$1) {
-  this.BT = null;
-  this.BU = false;
+  this.BU = null;
+  this.BV = false;
   this.t2 = null;
   this.S8 = null;
   this.S7 = false;
   this.t2 = outer;
   this.S8 = p$1;
   this.S7 = isFlipped$1;
-  this.BU = false;
+  this.BV = false;
 }
 $p = $c_sc_Iterator$$anon$6.prototype = new $h_sc_AbstractIterator();
 $p.constructor = $c_sc_Iterator$$anon$6;
@@ -71929,27 +71929,27 @@ function $h_sc_Iterator$$anon$6() {
 }
 $h_sc_Iterator$$anon$6.prototype = $p;
 $p.ak = (function() {
-  if (this.BU) {
+  if (this.BV) {
     return true;
   } else {
     if ((!this.t2.ak())) {
       return false;
     }
-    this.BT = this.t2.Z();
-    while (((!(!this.S8.M(this.BT))) === this.S7)) {
+    this.BU = this.t2.Z();
+    while (((!(!this.S8.M(this.BU))) === this.S7)) {
       if ((!this.t2.ak())) {
         return false;
       }
-      this.BT = this.t2.Z();
+      this.BU = this.t2.Z();
     }
-    this.BU = true;
+    this.BV = true;
     return true;
   }
 });
 $p.Z = (function() {
   if (this.ak()) {
-    this.BU = false;
-    return this.BT;
+    this.BV = false;
+    return this.BU;
   } else {
     return $m_sc_Iterator$().bx.Z();
   }
@@ -71964,14 +71964,14 @@ var $d_sc_Iterator$$anon$6 = new $TypeData().i($c_sc_Iterator$$anon$6, "scala.co
 /** @constructor */
 function $c_sc_Iterator$$anon$8(outer, f$1) {
   this.Sb = null;
-  this.BV = false;
+  this.BW = false;
   this.Sa = null;
   this.K1 = null;
   this.S9 = null;
   this.K1 = outer;
   this.S9 = f$1;
   this.Sb = $ct_scm_HashSet__(new $c_scm_HashSet());
-  this.BV = false;
+  this.BW = false;
 }
 $p = $c_sc_Iterator$$anon$8.prototype = new $h_sc_AbstractIterator();
 $p.constructor = $c_sc_Iterator$$anon$8;
@@ -71981,7 +71981,7 @@ function $h_sc_Iterator$$anon$8() {
 $h_sc_Iterator$$anon$8.prototype = $p;
 $p.ak = (function() {
   while (true) {
-    if (this.BV) {
+    if (this.BW) {
       return true;
     } else if (this.K1.ak()) {
       var a = this.K1.Z();
@@ -71989,7 +71989,7 @@ $p.ak = (function() {
         continue;
       }
       this.Sa = a;
-      this.BV = true;
+      this.BW = true;
       return true;
     } else {
       return false;
@@ -71998,7 +71998,7 @@ $p.ak = (function() {
 });
 $p.Z = (function() {
   if (this.ak()) {
-    this.BV = false;
+    this.BW = false;
     return this.Sa;
   } else {
     return $m_sc_Iterator$().bx.Z();
@@ -72013,9 +72013,9 @@ var $d_sc_Iterator$$anon$8 = new $TypeData().i($c_sc_Iterator$$anon$8, "scala.co
 }));
 /** @constructor */
 function $c_sc_Iterator$$anon$9(outer, f$2) {
-  this.BW = null;
+  this.BX = null;
   this.Sc = null;
-  this.BW = outer;
+  this.BX = outer;
   this.Sc = f$2;
 }
 $p = $c_sc_Iterator$$anon$9.prototype = new $h_sc_AbstractIterator();
@@ -72025,13 +72025,13 @@ function $h_sc_Iterator$$anon$9() {
 }
 $h_sc_Iterator$$anon$9.prototype = $p;
 $p.aP = (function() {
-  return this.BW.aP();
+  return this.BX.aP();
 });
 $p.ak = (function() {
-  return this.BW.ak();
+  return this.BX.ak();
 });
 $p.Z = (function() {
-  return this.Sc.M(this.BW.Z());
+  return this.Sc.M(this.BX.Z());
 });
 var $d_sc_Iterator$$anon$9 = new $TypeData().i($c_sc_Iterator$$anon$9, "scala.collection.Iterator$$anon$9", ({
   om: 1,
@@ -72455,12 +72455,12 @@ var $d_sc_StringOps$$anon$1 = new $TypeData().i($c_sc_StringOps$$anon$1, "scala.
 /** @constructor */
 function $c_sc_View$DropRightIterator(underlying, maxlen) {
   this.q7 = null;
-  this.C6 = 0;
+  this.C7 = 0;
   this.mU = 0;
   this.jW = 0;
   this.td = null;
   this.q7 = underlying;
-  this.C6 = maxlen;
+  this.C7 = maxlen;
   this.mU = (-1);
   this.jW = 0;
 }
@@ -72472,9 +72472,9 @@ function $h_sc_View$DropRightIterator() {
 $h_sc_View$DropRightIterator.prototype = $p;
 $p.abm = (function() {
   if ((this.td === null)) {
-    var x = this.C6;
+    var x = this.C7;
     this.td = $ct_scm_ArrayBuffer__I__(new $c_scm_ArrayBuffer(), ((x < 256) ? x : 256));
-    while (((this.jW < this.C6) && this.q7.ak())) {
+    while (((this.jW < this.C7) && this.q7.ak())) {
       this.td.mf(this.q7.Z());
       this.jW = ((1 + this.jW) | 0);
     }
@@ -72505,7 +72505,7 @@ $p.Z = (function() {
       this.mU = ((this.mU - 1) | 0);
     }
     this.jW = ((1 + this.jW) | 0);
-    if ((this.jW === this.C6)) {
+    if ((this.jW === this.C7)) {
       this.jW = 0;
     }
     return x;
@@ -72527,7 +72527,7 @@ function $p_sci_ChampBaseIterator__initNodes__V($thiz) {
 function $p_sci_ChampBaseIterator__setupPayloadNode__sci_Node__V($thiz, node) {
   $thiz.i0 = node;
   $thiz.f7 = 0;
-  $thiz.mV = node.Be();
+  $thiz.mV = node.Bf();
 }
 function $p_sci_ChampBaseIterator__pushNode__sci_Node__V($thiz, node) {
   $p_sci_ChampBaseIterator__initNodes__V($thiz);
@@ -72536,7 +72536,7 @@ function $p_sci_ChampBaseIterator__pushNode__sci_Node__V($thiz, node) {
   var lengthIndex = ((1 + ($thiz.hd << 1)) | 0);
   $thiz.mW.a[$thiz.hd] = node;
   $thiz.jl.a[cursorIndex] = 0;
-  $thiz.jl.a[lengthIndex] = node.Bb();
+  $thiz.jl.a[lengthIndex] = node.Bc();
 }
 function $p_sci_ChampBaseIterator__popNode__V($thiz) {
   $thiz.hd = (($thiz.hd - 1) | 0);
@@ -72549,8 +72549,8 @@ function $p_sci_ChampBaseIterator__searchNextValueNode__Z($thiz) {
     if ((nodeCursor < $thiz.jl.a[lengthIndex])) {
       var ev$1 = $thiz.jl;
       ev$1.a[cursorIndex] = ((1 + ev$1.a[cursorIndex]) | 0);
-      var nextNode = $thiz.mW.a[$thiz.hd].AY(nodeCursor);
-      if (nextNode.AZ()) {
+      var nextNode = $thiz.mW.a[$thiz.hd].AZ(nodeCursor);
+      if (nextNode.B0()) {
         $p_sci_ChampBaseIterator__pushNode__sci_Node__V($thiz, nextNode);
       }
       if (nextNode.sm()) {
@@ -72571,7 +72571,7 @@ function $ct_sci_ChampBaseIterator__($thiz) {
 }
 function $ct_sci_ChampBaseIterator__sci_Node__($thiz, rootNode) {
   $ct_sci_ChampBaseIterator__($thiz);
-  if (rootNode.AZ()) {
+  if (rootNode.B0()) {
     $p_sci_ChampBaseIterator__pushNode__sci_Node__V($thiz, rootNode);
   }
   if (rootNode.sm()) {
@@ -72599,12 +72599,12 @@ $p.ak = (function() {
 });
 function $p_sci_ChampBaseReverseIterator__setupPayloadNode__sci_Node__V($thiz, node) {
   $thiz.mX = node;
-  $thiz.hn = ((node.Be() - 1) | 0);
+  $thiz.hn = ((node.Bf() - 1) | 0);
 }
 function $p_sci_ChampBaseReverseIterator__pushNode__sci_Node__V($thiz, node) {
   $thiz.hK = ((1 + $thiz.hK) | 0);
   $thiz.om.a[$thiz.hK] = node;
-  $thiz.ol.a[$thiz.hK] = ((node.Bb() - 1) | 0);
+  $thiz.ol.a[$thiz.hK] = ((node.Bc() - 1) | 0);
 }
 function $p_sci_ChampBaseReverseIterator__popNode__V($thiz) {
   $thiz.hK = (($thiz.hK - 1) | 0);
@@ -72614,7 +72614,7 @@ function $p_sci_ChampBaseReverseIterator__searchNextValueNode__Z($thiz) {
     var nodeCursor = $thiz.ol.a[$thiz.hK];
     $thiz.ol.a[$thiz.hK] = ((nodeCursor - 1) | 0);
     if ((nodeCursor >= 0)) {
-      $p_sci_ChampBaseReverseIterator__pushNode__sci_Node__V($thiz, $thiz.om.a[$thiz.hK].AY(nodeCursor));
+      $p_sci_ChampBaseReverseIterator__pushNode__sci_Node__V($thiz, $thiz.om.a[$thiz.hK].AZ(nodeCursor));
     } else {
       var currNode = $thiz.om.a[$thiz.hK];
       $p_sci_ChampBaseReverseIterator__popNode__V($thiz);
@@ -72904,7 +72904,7 @@ $p.QK = (function(setNode, element, originalHash, elementHash, shift) {
         $p_sci_HashSetBuilder__setValue__sci_BitmapIndexedSetNode__I__O__V(this, setNode, bitpos, element0);
       } else {
         var element0Hash = $m_sc_Hashing$().di(element0UnimprovedHash);
-        var subNodeNew = setNode.B9(element0, element0UnimprovedHash, element0Hash, element, originalHash, elementHash, ((5 + shift) | 0));
+        var subNodeNew = setNode.Ba(element0, element0UnimprovedHash, element0Hash, element, originalHash, elementHash, ((5 + shift) | 0));
         setNode.a4i(bitpos, element0Hash, subNodeNew);
       }
     } else if (((setNode.dq & bitpos) !== 0)) {
@@ -72939,7 +72939,7 @@ $p.Q5 = (function() {
     return this.qb;
   }
 });
-$p.Hy = (function(elem) {
+$p.Hz = (function(elem) {
   $p_sci_HashSetBuilder__ensureUnaliased__V(this);
   var h = $m_sr_Statics$().U(elem);
   var im = $m_sc_Hashing$().di(h);
@@ -72953,7 +72953,7 @@ $p.Oj = (function(xs) {
   } else {
     var it = xs.a1();
     while (it.ak()) {
-      this.Hy(it.Z());
+      this.Hz(it.Z());
     }
   }
   return this;
@@ -72962,7 +72962,7 @@ $p.eK = (function(elems) {
   return this.Oj(elems);
 });
 $p.ch = (function(elem) {
-  return this.Hy(elem);
+  return this.Hz(elem);
 });
 $p.du = (function() {
   return this.Q5();
@@ -73286,7 +73286,7 @@ $p.Pn = (function(key, value) {
 $p.Q6 = (function() {
   return (this.tg ? this.lL.Q4() : this.kR);
 });
-$p.Hx = (function(key, value) {
+$p.Hy = (function(key, value) {
   if (this.tg) {
     this.lL.pg(key, value);
   } else if ((this.kR.bq() < 4)) {
@@ -73310,7 +73310,7 @@ $p.eK = (function(elems) {
   return this.a1t(elems);
 });
 $p.ch = (function(elem) {
-  return this.Hx(elem.av(), elem.a5());
+  return this.Hy(elem.av(), elem.a5());
 });
 $p.du = (function() {
   return this.Q6();
@@ -73377,7 +73377,7 @@ $p.Q7 = (function() {
 });
 $p.s4 = (function(elem) {
   if (this.tj) {
-    this.ou.Hy(elem);
+    this.ou.Hz(elem);
   } else if ((this.ot.bq() < 4)) {
     this.ot = this.ot.pw(elem);
   } else if ((!this.ot.d0(elem))) {
@@ -73386,7 +73386,7 @@ $p.s4 = (function(elem) {
       this.ou = new $c_sci_HashSetBuilder();
     }
     this.ot.a9l(this.ou);
-    this.ou.Hy(elem);
+    this.ou.Hz(elem);
   }
   return this;
 });
@@ -73539,13 +73539,13 @@ $p.constructor = $c_sci_TreeSeqMap$Ordering$Bin;
 function $h_sci_TreeSeqMap$Ordering$Bin() {
 }
 $h_sci_TreeSeqMap$Ordering$Bin.prototype = $p;
-$p.AW = (function(sb, prefix, subPrefix) {
+$p.AX = (function(sb, prefix, subPrefix) {
   var i = this.kZ;
   var $x_1 = (i >>> 0.0).toString(2);
   var i$1 = this.kY;
   sb.Oh((((((prefix + "Bin(") + ((i + "/") + $x_1)) + ":") + ((i$1 + "/") + (i$1 >>> 0.0).toString(2))) + ")\n"));
-  this.k8.AW(sb, (subPrefix + "\u251c\u2500\u2500 "), (subPrefix + "\u2502   "));
-  this.hr.AW(sb, (subPrefix + "\u2514\u2500\u2500 "), (subPrefix + "    "));
+  this.k8.AX(sb, (subPrefix + "\u251c\u2500\u2500 "), (subPrefix + "\u2502   "));
+  this.hr.AX(sb, (subPrefix + "\u2514\u2500\u2500 "), (subPrefix + "    "));
 });
 $p.D = (function() {
   return "Bin";
@@ -73632,7 +73632,7 @@ $p.constructor = $c_sci_TreeSeqMap$Ordering$Tip;
 function $h_sci_TreeSeqMap$Ordering$Tip() {
 }
 $h_sci_TreeSeqMap$Ordering$Tip.prototype = $p;
-$p.AW = (function(sb, prefix, subPrefix) {
+$p.AX = (function(sb, prefix, subPrefix) {
   var i = this.iE;
   sb.Oh((((((prefix + "Tip(") + ((i + "/") + (i >>> 0.0).toString(2))) + " -> ") + String(this.lS)) + ")\n"));
 });
@@ -73692,7 +73692,7 @@ $h_sci_TreeSeqMap$Ordering$Zero$.prototype = $p;
 $p.l = (function(that) {
   return ((that === this) || ((!(that instanceof $c_sci_TreeSeqMap$Ordering)) && (this === that)));
 });
-$p.AW = (function(sb, prefix, subPrefix) {
+$p.AX = (function(sb, prefix, subPrefix) {
   sb.Oh((prefix + "\u00d8"));
 });
 $p.D = (function() {
@@ -73973,7 +73973,7 @@ function $p_sci_VectorBuilder__leftAlignPrefix__V($thiz) {
       aParent.a[0] = a;
     }
   }
-  $thiz.Cb = false;
+  $thiz.Cc = false;
 }
 function $p_sci_VectorBuilder__addArr1__AO__V($thiz, data) {
   var dl = data.a.length;
@@ -74255,13 +74255,13 @@ function $c_sci_VectorBuilder() {
   this.df = 0;
   this.cM = 0;
   this.dv = 0;
-  this.Cb = false;
+  this.Cc = false;
   this.dz = 0;
   this.ej = new $ac_O(32);
   this.df = 0;
   this.cM = 0;
   this.dv = 0;
-  this.Cb = false;
+  this.Cc = false;
   this.dz = 1;
 }
 $p = $c_sci_VectorBuilder.prototype = new $h_O();
@@ -74432,10 +74432,10 @@ $p.s5 = (function(elem) {
   return this;
 });
 $p.Ok = (function(xs) {
-  return ((xs instanceof $c_sci_Vector) ? ((((this.df === 0) && (this.cM === 0)) && (!this.Cb)) ? this.abn(xs) : $p_sci_VectorBuilder__addVector__sci_Vector__sci_VectorBuilder(this, xs)) : $f_scm_Growable__addAll__sc_IterableOnce__scm_Growable(this, xs));
+  return ((xs instanceof $c_sci_Vector) ? ((((this.df === 0) && (this.cM === 0)) && (!this.Cc)) ? this.abn(xs) : $p_sci_VectorBuilder__addVector__sci_Vector__sci_VectorBuilder(this, xs)) : $f_scm_Growable__addAll__sc_IterableOnce__scm_Growable(this, xs));
 });
 $p.kC = (function() {
-  if (this.Cb) {
+  if (this.Cc) {
     $p_sci_VectorBuilder__leftAlignPrefix__V(this);
   }
   var len = ((this.df + this.cM) | 0);
@@ -75224,8 +75224,8 @@ var $d_s_meta_inputs_Position$Range = new $TypeData().i($c_s_meta_inputs_Positio
 }));
 /** @constructor */
 function $c_s_meta_internal_Scaladoc$CodeBlock(code) {
-  this.Db = null;
-  this.Db = code;
+  this.Dc = null;
+  this.Dc = code;
 }
 $p = $c_s_meta_internal_Scaladoc$CodeBlock.prototype = new $h_s_meta_internal_Scaladoc$Term();
 $p.constructor = $c_s_meta_internal_Scaladoc$CodeBlock;
@@ -75243,7 +75243,7 @@ $p.y = (function() {
   return 1;
 });
 $p.E = (function(x$1) {
-  return ((x$1 === 0) ? this.Db : $m_sr_Statics$().aD(x$1));
+  return ((x$1 === 0) ? this.Dc : $m_sr_Statics$().aD(x$1));
 });
 $p.u = (function() {
   return $m_s_util_hashing_MurmurHash3$().ax(this, (-889275714), ($m_s_util_hashing_MurmurHash3$(), null));
@@ -75255,8 +75255,8 @@ $p.l = (function(x$1) {
   if ((this === x$1)) {
     return true;
   } else if ((x$1 instanceof $c_s_meta_internal_Scaladoc$CodeBlock)) {
-    var x = this.Db;
-    var x$2 = x$1.Db;
+    var x = this.Dc;
+    var x$2 = x$1.Dc;
     return ((x === null) ? (x$2 === null) : x.l(x$2));
   } else {
     return false;
@@ -75274,10 +75274,10 @@ var $d_s_meta_internal_Scaladoc$CodeBlock = new $TypeData().i($c_s_meta_internal
 }));
 /** @constructor */
 function $c_s_meta_internal_Scaladoc$CodeExpr(code, punct) {
-  this.Dc = null;
   this.Dd = null;
-  this.Dc = code;
-  this.Dd = punct;
+  this.De = null;
+  this.Dd = code;
+  this.De = punct;
 }
 $p = $c_s_meta_internal_Scaladoc$CodeExpr.prototype = new $h_O();
 $p.constructor = $c_s_meta_internal_Scaladoc$CodeExpr;
@@ -75297,11 +75297,11 @@ $p.y = (function() {
 $p.E = (function(x$1) {
   switch (x$1) {
     case 0: {
-      return this.Dc;
+      return this.Dd;
       break;
     }
     case 1: {
-      return this.Dd;
+      return this.De;
       break;
     }
     default: {
@@ -75316,7 +75316,7 @@ $p.n = (function() {
   return $m_sr_ScalaRunTime$().cX(this);
 });
 $p.l = (function(x$1) {
-  return ((this === x$1) || ((x$1 instanceof $c_s_meta_internal_Scaladoc$CodeExpr) && ((this.Dc === x$1.Dc) && (this.Dd === x$1.Dd))));
+  return ((this === x$1) || ((x$1 instanceof $c_s_meta_internal_Scaladoc$CodeExpr) && ((this.Dd === x$1.Dd) && (this.De === x$1.De))));
 });
 function $isArrayOf_s_meta_internal_Scaladoc$CodeExpr(obj, depth) {
   return (!(!(((obj && obj.$classData) && (obj.$classData.D === depth)) && obj.$classData.B.n.iD)));
@@ -75389,9 +75389,9 @@ var $d_s_meta_internal_Scaladoc$Heading = new $TypeData().i($c_s_meta_internal_S
   a: 1
 }));
 function $ct_s_meta_internal_Scaladoc$Link__T__sci_Seq__T__($thiz, ref, anchor, punct) {
-  $thiz.Dg = ref;
-  $thiz.De = anchor;
-  $thiz.Df = punct;
+  $thiz.Dh = ref;
+  $thiz.Df = anchor;
+  $thiz.Dg = punct;
   return $thiz;
 }
 function $ct_s_meta_internal_Scaladoc$Link__sci_Seq__T__($thiz, parts, punct) {
@@ -75400,9 +75400,9 @@ function $ct_s_meta_internal_Scaladoc$Link__sci_Seq__T__($thiz, parts, punct) {
 }
 /** @constructor */
 function $c_s_meta_internal_Scaladoc$Link() {
-  this.Dg = null;
-  this.De = null;
+  this.Dh = null;
   this.Df = null;
+  this.Dg = null;
 }
 $p = $c_s_meta_internal_Scaladoc$Link.prototype = new $h_O();
 $p.constructor = $c_s_meta_internal_Scaladoc$Link;
@@ -75422,15 +75422,15 @@ $p.y = (function() {
 $p.E = (function(x$1) {
   switch (x$1) {
     case 0: {
-      return this.Dg;
+      return this.Dh;
       break;
     }
     case 1: {
-      return this.De;
+      return this.Df;
       break;
     }
     case 2: {
-      return this.Df;
+      return this.Dg;
       break;
     }
     default: {
@@ -75448,11 +75448,11 @@ $p.l = (function(x$1) {
   if ((this === x$1)) {
     return true;
   } else if ((x$1 instanceof $c_s_meta_internal_Scaladoc$Link)) {
-    if ((this.Dg === x$1.Dg)) {
-      var x = this.De;
-      var x$2 = x$1.De;
+    if ((this.Dh === x$1.Dh)) {
+      var x = this.Df;
+      var x$2 = x$1.Df;
       if (((x === null) ? (x$2 === null) : x.l(x$2))) {
-        return (this.Df === x$1.Df);
+        return (this.Dg === x$1.Dg);
       } else {
         return false;
       }
@@ -75475,10 +75475,10 @@ var $d_s_meta_internal_Scaladoc$Link = new $TypeData().i($c_s_meta_internal_Scal
 }));
 /** @constructor */
 function $c_s_meta_internal_Scaladoc$ListBlock(prefix, items) {
+  this.Dj = null;
   this.Di = null;
-  this.Dh = null;
-  this.Di = prefix;
-  this.Dh = items;
+  this.Dj = prefix;
+  this.Di = items;
 }
 $p = $c_s_meta_internal_Scaladoc$ListBlock.prototype = new $h_s_meta_internal_Scaladoc$Term();
 $p.constructor = $c_s_meta_internal_Scaladoc$ListBlock;
@@ -75498,11 +75498,11 @@ $p.y = (function() {
 $p.E = (function(x$1) {
   switch (x$1) {
     case 0: {
-      return this.Di;
+      return this.Dj;
       break;
     }
     case 1: {
-      return this.Dh;
+      return this.Di;
       break;
     }
     default: {
@@ -75520,9 +75520,9 @@ $p.l = (function(x$1) {
   if ((this === x$1)) {
     return true;
   } else if ((x$1 instanceof $c_s_meta_internal_Scaladoc$ListBlock)) {
-    if ((this.Di === x$1.Di)) {
-      var x = this.Dh;
-      var x$2 = x$1.Dh;
+    if ((this.Dj === x$1.Dj)) {
+      var x = this.Di;
+      var x$2 = x$1.Di;
       return ((x === null) ? (x$2 === null) : x.l(x$2));
     } else {
       return false;
@@ -75543,12 +75543,12 @@ var $d_s_meta_internal_Scaladoc$ListBlock = new $TypeData().i($c_s_meta_internal
 }));
 /** @constructor */
 function $c_s_meta_internal_Scaladoc$MdCodeBlock(info, code, fence) {
-  this.Dn = null;
-  this.Dl = null;
+  this.Do = null;
   this.Dm = null;
-  this.Dn = info;
-  this.Dl = code;
-  this.Dm = fence;
+  this.Dn = null;
+  this.Do = info;
+  this.Dm = code;
+  this.Dn = fence;
 }
 $p = $c_s_meta_internal_Scaladoc$MdCodeBlock.prototype = new $h_s_meta_internal_Scaladoc$Term();
 $p.constructor = $c_s_meta_internal_Scaladoc$MdCodeBlock;
@@ -75568,15 +75568,15 @@ $p.y = (function() {
 $p.E = (function(x$1) {
   switch (x$1) {
     case 0: {
-      return this.Dn;
+      return this.Do;
       break;
     }
     case 1: {
-      return this.Dl;
+      return this.Dm;
       break;
     }
     case 2: {
-      return this.Dm;
+      return this.Dn;
       break;
     }
     default: {
@@ -75594,13 +75594,13 @@ $p.l = (function(x$1) {
   if ((this === x$1)) {
     return true;
   } else if ((x$1 instanceof $c_s_meta_internal_Scaladoc$MdCodeBlock)) {
-    var x = this.Dn;
-    var x$2 = x$1.Dn;
+    var x = this.Do;
+    var x$2 = x$1.Do;
     if (((x === null) ? (x$2 === null) : x.l(x$2))) {
-      var x$3 = this.Dl;
-      var x$4 = x$1.Dl;
+      var x$3 = this.Dm;
+      var x$4 = x$1.Dm;
       if (((x$3 === null) ? (x$4 === null) : x$3.l(x$4))) {
-        return (this.Dm === x$1.Dm);
+        return (this.Dn === x$1.Dn);
       } else {
         return false;
       }
@@ -75623,12 +75623,12 @@ var $d_s_meta_internal_Scaladoc$MdCodeBlock = new $TypeData().i($c_s_meta_intern
 }));
 /** @constructor */
 function $c_s_meta_internal_Scaladoc$Table(header, align, rows) {
-  this.Dp = null;
-  this.Do = null;
   this.Dq = null;
-  this.Dp = header;
-  this.Do = align;
-  this.Dq = rows;
+  this.Dp = null;
+  this.Dr = null;
+  this.Dq = header;
+  this.Dp = align;
+  this.Dr = rows;
 }
 $p = $c_s_meta_internal_Scaladoc$Table.prototype = new $h_s_meta_internal_Scaladoc$Term();
 $p.constructor = $c_s_meta_internal_Scaladoc$Table;
@@ -75648,15 +75648,15 @@ $p.y = (function() {
 $p.E = (function(x$1) {
   switch (x$1) {
     case 0: {
-      return this.Dp;
+      return this.Dq;
       break;
     }
     case 1: {
-      return this.Do;
+      return this.Dp;
       break;
     }
     case 2: {
-      return this.Dq;
+      return this.Dr;
       break;
     }
     default: {
@@ -75674,14 +75674,14 @@ $p.l = (function(x$1) {
   if ((this === x$1)) {
     return true;
   } else if ((x$1 instanceof $c_s_meta_internal_Scaladoc$Table)) {
-    var x = this.Dp;
-    var x$2 = x$1.Dp;
+    var x = this.Dq;
+    var x$2 = x$1.Dq;
     if (((x === null) ? (x$2 === null) : x.l(x$2))) {
-      var x$3 = this.Do;
-      var x$4 = x$1.Do;
+      var x$3 = this.Dp;
+      var x$4 = x$1.Dp;
       if (((x$3 === null) ? (x$4 === null) : x$3.l(x$4))) {
-        var x$5 = this.Dq;
-        var x$6 = x$1.Dq;
+        var x$5 = this.Dr;
+        var x$6 = x$1.Dr;
         return ((x$5 === null) ? (x$6 === null) : x$5.l(x$6));
       } else {
         return false;
@@ -75828,12 +75828,12 @@ function $m_s_meta_internal_Scaladoc$Table$Right$() {
 }
 /** @constructor */
 function $c_s_meta_internal_Scaladoc$Tag(tag, label, desc) {
+  this.Dv = null;
   this.Du = null;
   this.Dt = null;
-  this.Ds = null;
-  this.Du = tag;
-  this.Dt = label;
-  this.Ds = desc;
+  this.Dv = tag;
+  this.Du = label;
+  this.Dt = desc;
 }
 $p = $c_s_meta_internal_Scaladoc$Tag.prototype = new $h_s_meta_internal_Scaladoc$Term();
 $p.constructor = $c_s_meta_internal_Scaladoc$Tag;
@@ -75853,15 +75853,15 @@ $p.y = (function() {
 $p.E = (function(x$1) {
   switch (x$1) {
     case 0: {
-      return this.Du;
+      return this.Dv;
       break;
     }
     case 1: {
-      return this.Dt;
+      return this.Du;
       break;
     }
     case 2: {
-      return this.Ds;
+      return this.Dt;
       break;
     }
     default: {
@@ -75879,14 +75879,14 @@ $p.l = (function(x$1) {
   if ((this === x$1)) {
     return true;
   } else if ((x$1 instanceof $c_s_meta_internal_Scaladoc$Tag)) {
-    var x = this.Du;
-    var x$2 = x$1.Du;
+    var x = this.Dv;
+    var x$2 = x$1.Dv;
     if (((x === null) ? (x$2 === null) : x.l(x$2))) {
-      var x$3 = this.Dt;
-      var x$4 = x$1.Dt;
+      var x$3 = this.Du;
+      var x$4 = x$1.Du;
       if (((x$3 === null) ? (x$4 === null) : x$3.l(x$4))) {
-        var x$5 = this.Ds;
-        var x$6 = x$1.Ds;
+        var x$5 = this.Dt;
+        var x$6 = x$1.Dt;
         return ((x$5 === null) ? (x$6 === null) : x$5.l(x$6));
       } else {
         return false;
@@ -76947,8 +76947,8 @@ function $m_s_meta_internal_Scaladoc$TagType$Version$() {
 }
 /** @constructor */
 function $c_s_meta_internal_Scaladoc$Text(parts) {
-  this.Dv = null;
-  this.Dv = parts;
+  this.Dw = null;
+  this.Dw = parts;
 }
 $p = $c_s_meta_internal_Scaladoc$Text.prototype = new $h_s_meta_internal_Scaladoc$Term();
 $p.constructor = $c_s_meta_internal_Scaladoc$Text;
@@ -76966,7 +76966,7 @@ $p.y = (function() {
   return 1;
 });
 $p.E = (function(x$1) {
-  return ((x$1 === 0) ? this.Dv : $m_sr_Statics$().aD(x$1));
+  return ((x$1 === 0) ? this.Dw : $m_sr_Statics$().aD(x$1));
 });
 $p.u = (function() {
   return $m_s_util_hashing_MurmurHash3$().ax(this, (-889275714), ($m_s_util_hashing_MurmurHash3$(), null));
@@ -76978,8 +76978,8 @@ $p.l = (function(x$1) {
   if ((this === x$1)) {
     return true;
   } else if ((x$1 instanceof $c_s_meta_internal_Scaladoc$Text)) {
-    var x = this.Dv;
-    var x$2 = x$1.Dv;
+    var x = this.Dw;
+    var x$2 = x$1.Dw;
     return ((x === null) ? (x$2 === null) : x.l(x$2));
   } else {
     return false;
@@ -76997,8 +76997,8 @@ var $d_s_meta_internal_Scaladoc$Text = new $TypeData().i($c_s_meta_internal_Scal
 }));
 /** @constructor */
 function $c_s_meta_internal_Scaladoc$Word(value) {
-  this.Dw = null;
-  this.Dw = value;
+  this.Dx = null;
+  this.Dx = value;
 }
 $p = $c_s_meta_internal_Scaladoc$Word.prototype = new $h_O();
 $p.constructor = $c_s_meta_internal_Scaladoc$Word;
@@ -77016,7 +77016,7 @@ $p.y = (function() {
   return 1;
 });
 $p.E = (function(x$1) {
-  return ((x$1 === 0) ? this.Dw : $m_sr_Statics$().aD(x$1));
+  return ((x$1 === 0) ? this.Dx : $m_sr_Statics$().aD(x$1));
 });
 $p.u = (function() {
   return $m_s_util_hashing_MurmurHash3$().ax(this, (-889275714), ($m_s_util_hashing_MurmurHash3$(), null));
@@ -77025,7 +77025,7 @@ $p.n = (function() {
   return $m_sr_ScalaRunTime$().cX(this);
 });
 $p.l = (function(x$1) {
-  return ((this === x$1) || ((x$1 instanceof $c_s_meta_internal_Scaladoc$Word) && (this.Dw === x$1.Dw)));
+  return ((this === x$1) || ((x$1 instanceof $c_s_meta_internal_Scaladoc$Word) && (this.Dx === x$1.Dx)));
 });
 function $isArrayOf_s_meta_internal_Scaladoc$Word(obj, depth) {
   return (!(!(((obj && obj.$classData) && (obj.$classData.D === depth)) && obj.$classData.B.n.iP)));
@@ -77038,13 +77038,13 @@ var $d_s_meta_internal_Scaladoc$Word = new $TypeData().i($c_s_meta_internal_Scal
   a: 1
 }));
 function $p_s_meta_internal_fastparse_Implicits$Sequencer$__UnitSequencer0$lzycompute$1__V($thiz) {
-  if (($m_s_meta_internal_fastparse_Implicits$Sequencer$().Dz === null)) {
-    $m_s_meta_internal_fastparse_Implicits$Sequencer$().Dz = new $c_s_meta_internal_fastparse_Implicits$LowPriSequencer$UnitSequencer0$($thiz);
+  if (($m_s_meta_internal_fastparse_Implicits$Sequencer$().DA === null)) {
+    $m_s_meta_internal_fastparse_Implicits$Sequencer$().DA = new $c_s_meta_internal_fastparse_Implicits$LowPriSequencer$UnitSequencer0$($thiz);
   }
 }
 /** @constructor */
 function $c_s_meta_internal_fastparse_Implicits$Sequencer$() {
-  this.Dz = null;
+  this.DA = null;
   this.YT = null;
   $n_s_meta_internal_fastparse_Implicits$Sequencer$ = this;
   $f_s_meta_internal_fastparse_SequencerGen__$init$__V(this);
@@ -77056,10 +77056,10 @@ function $h_s_meta_internal_fastparse_Implicits$Sequencer$() {
 }
 $h_s_meta_internal_fastparse_Implicits$Sequencer$.prototype = $p;
 $p.hx = (function() {
-  if (($m_s_meta_internal_fastparse_Implicits$Sequencer$().Dz === null)) {
+  if (($m_s_meta_internal_fastparse_Implicits$Sequencer$().DA === null)) {
     $p_s_meta_internal_fastparse_Implicits$Sequencer$__UnitSequencer0$lzycompute$1__V(this);
   }
-  return $m_s_meta_internal_fastparse_Implicits$Sequencer$().Dz;
+  return $m_s_meta_internal_fastparse_Implicits$Sequencer$().DA;
 });
 var $d_s_meta_internal_fastparse_Implicits$Sequencer$ = new $TypeData().i($c_s_meta_internal_fastparse_Implicits$Sequencer$, "scala.meta.internal.fastparse.Implicits$Sequencer$", ({
   yp: 1,
@@ -77709,7 +77709,7 @@ $p.constructor = $c_s_meta_internal_parsers_ScalametaParser$$anonfun$$nestedInan
 function $h_s_meta_internal_parsers_ScalametaParser$$anonfun$$nestedInanonfun$param$1$1() {
 }
 $h_s_meta_internal_parsers_ScalametaParser$$anonfun$$nestedInanonfun$param$1$1.prototype = $p;
-$p.AE = (function(x1, default$1) {
+$p.AF = (function(x1, default$1) {
   if ($is_s_meta_Mod$Quasi(x1)) {
     if (this.Lo.Qf()) {
       return x1.bh(new $c_s_meta_internal_parsers_ScalametaParser$$anonfun$$nestedInanonfun$param$1$1$$anon$91(this));
@@ -77717,14 +77717,14 @@ $p.AE = (function(x1, default$1) {
   }
   return default$1.M(x1);
 });
-$p.B0 = (function(x1) {
+$p.B1 = (function(x1) {
   return ($is_s_meta_Mod$Quasi(x1) && this.Lo.Qf());
 });
 $p.e8 = (function(x) {
-  return this.B0(x);
+  return this.B1(x);
 });
 $p.dC = (function(x, default$1) {
-  return this.AE(x, default$1);
+  return this.AF(x, default$1);
 });
 var $d_s_meta_internal_parsers_ScalametaParser$$anonfun$$nestedInanonfun$param$1$1 = new $TypeData().i($c_s_meta_internal_parsers_ScalametaParser$$anonfun$$nestedInanonfun$param$1$1, "scala.meta.internal.parsers.ScalametaParser$$anonfun$$nestedInanonfun$param$1$1", ({
   Bc: 1,
@@ -77819,7 +77819,7 @@ $p.pn = (function(x1, default$1) {
   } else if ((x1 instanceof $c_s_meta_tokens_Token$KwExport)) {
     return this.gZ.HY();
   } else if ((x1 instanceof $c_s_meta_tokens_Token$KwPackage)) {
-    return this.gZ.a4u((this.gZ.ar.cf ? this.gZ.yl : this.gZ.DS));
+    return this.gZ.a4u((this.gZ.ar.cf ? this.gZ.yl : this.gZ.DT));
   } else if (((x1 !== null) && this.gZ.aU.aY().iU().b6(x1))) {
     return this.gZ.Iy(false, true);
   } else if (((x1 !== null) && this.gZ.aU.aY().iV().b6(x1))) {
@@ -77979,7 +77979,7 @@ $p.pn = (function(x2, default$1) {
     }
     return this$1.R($x_1, $m_s_meta_Stat$Quasi$().fH(x2.b3, tree), end.a0());
   } else {
-    return ((x2 instanceof $c_s_meta_tokens_Token$Unquote) ? this.h0.cK(x2, new $c_s_meta_internal_parsers_ScalametaParser$$anonfun$4$$anon$146(this)) : ((x2 instanceof $c_s_meta_tokens_Token$KwPackage) ? this.h0.a4u(this.h0.DS) : ((x2 instanceof $c_s_meta_tokens_Token$KwImport) ? this.h0.Ic() : ((x2 instanceof $c_s_meta_tokens_Token$KwExport) ? this.h0.HY() : (((x2 !== null) && this.h0.aU.aY().Oe().b6(x2)) ? this.h0.ael() : (((x2 !== null) && this.h0.aU.aY().iV().b6(x2)) ? this.h0.HV() : (((x2 !== null) && (this.h0.aU.aY().iU().b6(x2) && this.h0.ar.bS)) ? this.h0.Iy(false, false) : default$1.M(x2))))))));
+    return ((x2 instanceof $c_s_meta_tokens_Token$Unquote) ? this.h0.cK(x2, new $c_s_meta_internal_parsers_ScalametaParser$$anonfun$4$$anon$146(this)) : ((x2 instanceof $c_s_meta_tokens_Token$KwPackage) ? this.h0.a4u(this.h0.DT) : ((x2 instanceof $c_s_meta_tokens_Token$KwImport) ? this.h0.Ic() : ((x2 instanceof $c_s_meta_tokens_Token$KwExport) ? this.h0.HY() : (((x2 !== null) && this.h0.aU.aY().Oe().b6(x2)) ? this.h0.ael() : (((x2 !== null) && this.h0.aU.aY().iV().b6(x2)) ? this.h0.HV() : (((x2 !== null) && (this.h0.aU.aY().iU().b6(x2) && this.h0.ar.bS)) ? this.h0.Iy(false, false) : default$1.M(x2))))))));
   }
 });
 $p.px = (function(x2) {
@@ -78156,10 +78156,10 @@ var $d_s_meta_internal_parsers_ScalametaParser$$anonfun$templateStat$1 = new $Ty
 }));
 /** @constructor */
 function $c_s_meta_internal_parsers_ScalametaParser$EndPosPreOutdent$(outer) {
-  this.DV = null;
+  this.DW = null;
   if ((outer === null)) {
   } else {
-    this.DV = outer;
+    this.DW = outer;
   }
 }
 $p = $c_s_meta_internal_parsers_ScalametaParser$EndPosPreOutdent$.prototype = new $h_O();
@@ -78172,7 +78172,7 @@ $p.z = (function() {
   return new $c_s_Product$$anon$1(this);
 });
 $p.a0 = (function() {
-  return (new $c_s_meta_classifiers_Api$XtensionClassifiable($m_s_meta_classifiers_package$(), this.DV.b.k.o, null).v($m_s_meta_tokens_Token$Indentation$Outdent$sharedClassifier$()) ? this.DV.b.k.bU : this.DV.b.gF);
+  return (new $c_s_meta_classifiers_Api$XtensionClassifiable($m_s_meta_classifiers_package$(), this.DW.b.k.o, null).v($m_s_meta_tokens_Token$Indentation$Outdent$sharedClassifier$()) ? this.DW.b.k.bU : this.DW.b.gF);
 });
 $p.D = (function() {
   return "EndPosPreOutdent";
@@ -78303,7 +78303,7 @@ $p.l = (function(x$1) {
     return false;
   }
 });
-$p.Bc = (function() {
+$p.Bd = (function() {
   return this.ra;
 });
 $p.PP = (function() {
@@ -78384,7 +78384,7 @@ $p.l = (function(x$1) {
     return false;
   }
 });
-$p.Bc = (function() {
+$p.Bd = (function() {
   return this.p2;
 });
 $p.PP = (function() {
@@ -78479,7 +78479,7 @@ $p.l = (function(x$1) {
     return false;
   }
 });
-$p.Bc = (function() {
+$p.Bd = (function() {
   return this.p4;
 });
 $p.PP = (function() {
@@ -78586,17 +78586,17 @@ $p.constructor = $c_s_meta_internal_prettyprinters_TreeSyntax$SyntaxInstances$$a
 function $h_s_meta_internal_prettyprinters_TreeSyntax$SyntaxInstances$$anonfun$1() {
 }
 $h_s_meta_internal_prettyprinters_TreeSyntax$SyntaxInstances$$anonfun$1.prototype = $p;
-$p.AE = (function(x1, default$1) {
+$p.AF = (function(x1, default$1) {
   return ($is_s_meta_Mod$Using(x1) ? "using " : ($is_s_meta_Mod$Implicit(x1) ? "implicit " : default$1.M(x1)));
 });
-$p.B0 = (function(x1) {
+$p.B1 = (function(x1) {
   return ($is_s_meta_Mod$Using(x1) || $is_s_meta_Mod$Implicit(x1));
 });
 $p.e8 = (function(x) {
-  return this.B0(x);
+  return this.B1(x);
 });
 $p.dC = (function(x, default$1) {
-  return this.AE(x, default$1);
+  return this.AF(x, default$1);
 });
 var $d_s_meta_internal_prettyprinters_TreeSyntax$SyntaxInstances$$anonfun$1 = new $TypeData().i($c_s_meta_internal_prettyprinters_TreeSyntax$SyntaxInstances$$anonfun$1, "scala.meta.internal.prettyprinters.TreeSyntax$SyntaxInstances$$anonfun$1", ({
   Db: 1,
@@ -78835,7 +78835,7 @@ $p.constructor = $c_s_meta_internal_trees_package$XtensionTreesMods$$anonfun$fir
 function $h_s_meta_internal_trees_package$XtensionTreesMods$$anonfun$first$extension$1() {
 }
 $h_s_meta_internal_trees_package$XtensionTreesMods$$anonfun$first$extension$1.prototype = $p;
-$p.AE = (function(x1, default$1) {
+$p.AF = (function(x1, default$1) {
   if (this.M5.V(x1)) {
     var tempClass = ((x1 !== null) ? $objectGetClass(x1) : null);
     if ((tempClass !== null)) {
@@ -78864,14 +78864,14 @@ $p.AE = (function(x1, default$1) {
     return default$1.M(x1);
   }
 });
-$p.B0 = (function(x1) {
+$p.B1 = (function(x1) {
   return this.M5.V(x1);
 });
 $p.e8 = (function(x) {
-  return this.B0(x);
+  return this.B1(x);
 });
 $p.dC = (function(x, default$1) {
-  return this.AE(x, default$1);
+  return this.AF(x, default$1);
 });
 var $d_s_meta_internal_trees_package$XtensionTreesMods$$anonfun$first$extension$1 = new $TypeData().i($c_s_meta_internal_trees_package$XtensionTreesMods$$anonfun$first$extension$1, "scala.meta.internal.trees.package$XtensionTreesMods$$anonfun$first$extension$1", ({
   Ea: 1,
@@ -78918,7 +78918,7 @@ function $f_s_meta_parsers_Parsed__get__O($thiz) {
   if (($thiz instanceof $c_s_meta_parsers_Parsed$Success)) {
     return $thiz.ri;
   } else if (($thiz instanceof $c_s_meta_parsers_Parsed$Error)) {
-    var $x_1 = $thiz.EH;
+    var $x_1 = $thiz.EI;
     throw (($x_1 instanceof $c_sjs_js_JavaScriptException) ? $x_1.ga : $x_1);
   } else {
     throw new $c_s_MatchError($thiz);
@@ -79408,7 +79408,7 @@ var $d_s_meta_prettyprinters_Show$Wrap = new $TypeData().i($c_s_meta_prettyprint
 function $f_s_meta_tokenizers_Tokenized__get__s_meta_tokens_Tokens($thiz) {
   if ((!($thiz instanceof $c_s_meta_tokenizers_Tokenized$Success))) {
     if (($thiz instanceof $c_s_meta_tokenizers_Tokenized$Error)) {
-      var $x_1 = $thiz.EI;
+      var $x_1 = $thiz.EJ;
       throw (($x_1 instanceof $c_sjs_js_JavaScriptException) ? $x_1.ga : $x_1);
     }
     throw new $c_s_MatchError($thiz);
@@ -79815,7 +79815,7 @@ function $c_Lscalameta\uff3fast_AfterExtractor$E2(t1, t2, extractor) {
   this.rs = t1;
   this.rt = t2;
   this.A2 = extractor;
-  $m_s_meta_Term$Select$().Av($m_s_meta_Term$Name$().ig(t1), $m_s_meta_Term$Name$().ig(t2));
+  $m_s_meta_Term$Select$().Aw($m_s_meta_Term$Name$().ig(t1), $m_s_meta_Term$Name$().ig(t2));
 }
 $p = $c_Lscalameta\uff3fast_AfterExtractor$E2.prototype = new $h_Lscalameta\uff3fast_AfterExtractor();
 $p.constructor = $c_Lscalameta\uff3fast_AfterExtractor$E2;
@@ -79888,10 +79888,10 @@ $h_Lscalameta\uff3fast_Args$Comment.prototype = $p;
 $p.sE = (function() {
   return this.A5;
 });
-$p.AQ = (function() {
+$p.AR = (function() {
   return this.A3;
 });
-$p.Bk = (function() {
+$p.Bl = (function() {
   return this.A4;
 });
 $p.D = (function() {
@@ -79976,10 +79976,10 @@ $h_Lscalameta\uff3fast_Args$Token.prototype = $p;
 $p.sE = (function() {
   return this.A8;
 });
-$p.AQ = (function() {
+$p.AR = (function() {
   return this.A6;
 });
-$p.Bk = (function() {
+$p.Bl = (function() {
   return this.A7;
 });
 $p.D = (function() {
@@ -80456,17 +80456,7 @@ $p.kq = (function(x1, default$1) {
     var o19 = (((x1 !== null) && (x1 instanceof $c_s_meta_Term$Name$TermNameImpl)) ? new $c_s_Some(x1.aW()) : $m_s_None$());
     if ((!o19.g())) {
       var x1$4 = o19.B();
-      if ($m_sci_Set$().hA($ct_sjsr_WrappedVarArgs__sjs_js_Array__(new $c_sjsr_WrappedVarArgs(), ["Template", "Pkg"])).d0(x1$4)) {
-        var this$11 = $m_sc_StringOps$().Qq(this.a0Y, $f_s_meta_internal_trees_InternalTree__pos__s_meta_inputs_Position(x1).a7()).a5();
-        var $x_1 = (!(!this$11.startsWith(".Body")));
-      } else {
-        var $x_1 = false;
-      }
-      if ($x_1) {
-        return $m_sci_Nil$();
-      } else {
-        return $m_Lscalameta\uff3fast_AfterExtractor$().NX.ks(new $c_Lscalameta\uff3fast_ScalametaAST$$anonfun$1$$anonfun$applyOrElse$2(this, x1$4, x1));
-      }
+      return (($m_sci_Set$().hA($ct_sjsr_WrappedVarArgs__sjs_js_Array__(new $c_sjsr_WrappedVarArgs(), ["Template", "Pkg"])).d0(x1$4) && $m_sci_Seq$().Au($ct_sjsr_WrappedVarArgs__sjs_js_Array__(new $c_sjsr_WrappedVarArgs(), [".Body", ".Object"])).fK(new $c_sr_AbstractFunction1_$$Lambda$7afc3dd0acc1681fb022ef921c83979087aaa919(((eta$0$1) => ((x$1$2$2) => (!(!eta$0$1.startsWith(x$1$2$2)))))($m_sc_StringOps$().Qq(this.a0Y, $f_s_meta_internal_trees_InternalTree__pos__s_meta_inputs_Position(x1).a7()).a5())))) ? $m_sci_Nil$() : $m_Lscalameta\uff3fast_AfterExtractor$().NX.ks(new $c_Lscalameta\uff3fast_ScalametaAST$$anonfun$1$$anonfun$applyOrElse$3(this, x1$4, x1)));
     }
   }
   return default$1.M(x1);
@@ -80556,18 +80546,18 @@ var $d_Lscalameta\uff3fast_ScalametaAST$$anonfun$1$$anonfun$applyOrElse$1 = new 
   a: 1
 }));
 /** @constructor */
-function $c_Lscalameta\uff3fast_ScalametaAST$$anonfun$1$$anonfun$applyOrElse$2(outer, x1$2, x9$1) {
+function $c_Lscalameta\uff3fast_ScalametaAST$$anonfun$1$$anonfun$applyOrElse$3(outer, x1$2, x9$1) {
   this.O1 = null;
   this.a10 = null;
   this.O1 = x1$2;
   this.a10 = x9$1;
 }
-$p = $c_Lscalameta\uff3fast_ScalametaAST$$anonfun$1$$anonfun$applyOrElse$2.prototype = new $h_sr_AbstractPartialFunction();
-$p.constructor = $c_Lscalameta\uff3fast_ScalametaAST$$anonfun$1$$anonfun$applyOrElse$2;
+$p = $c_Lscalameta\uff3fast_ScalametaAST$$anonfun$1$$anonfun$applyOrElse$3.prototype = new $h_sr_AbstractPartialFunction();
+$p.constructor = $c_Lscalameta\uff3fast_ScalametaAST$$anonfun$1$$anonfun$applyOrElse$3;
 /** @constructor */
-function $h_Lscalameta\uff3fast_ScalametaAST$$anonfun$1$$anonfun$applyOrElse$2() {
+function $h_Lscalameta\uff3fast_ScalametaAST$$anonfun$1$$anonfun$applyOrElse$3() {
 }
-$h_Lscalameta\uff3fast_ScalametaAST$$anonfun$1$$anonfun$applyOrElse$2.prototype = $p;
+$h_Lscalameta\uff3fast_ScalametaAST$$anonfun$1$$anonfun$applyOrElse$3.prototype = $p;
 $p.OR = (function(x2, default$1) {
   if ((x2 instanceof $c_Lscalameta\uff3fast_AfterExtractor$E1)) {
     var p3 = x2.rr;
@@ -80593,7 +80583,7 @@ $p.e8 = (function(x) {
 $p.dC = (function(x, default$1) {
   return this.OR(x, default$1);
 });
-var $d_Lscalameta\uff3fast_ScalametaAST$$anonfun$1$$anonfun$applyOrElse$2 = new $TypeData().i($c_Lscalameta\uff3fast_ScalametaAST$$anonfun$1$$anonfun$applyOrElse$2, "scalameta_ast.ScalametaAST$$anonfun$1$$anonfun$applyOrElse$2", ({
+var $d_Lscalameta\uff3fast_ScalametaAST$$anonfun$1$$anonfun$applyOrElse$3 = new $TypeData().i($c_Lscalameta\uff3fast_ScalametaAST$$anonfun$1$$anonfun$applyOrElse$3, "scalameta_ast.ScalametaAST$$anonfun$1$$anonfun$applyOrElse$3", ({
   Hj: 1,
   a7: 1,
   r: 1,
@@ -80613,17 +80603,17 @@ $p.constructor = $c_Lscalameta\uff3fast_ScalametaAST$$anonfun$2;
 function $h_Lscalameta\uff3fast_ScalametaAST$$anonfun$2() {
 }
 $h_Lscalameta\uff3fast_ScalametaAST$$anonfun$2.prototype = $p;
-$p.AF = (function(x1, default$1) {
+$p.AG = (function(x1, default$1) {
   return ((x1 instanceof $c_Lscalameta\uff3fast_ScalafixRule) ? new $c_Lscalameta\uff3fast_ParsedValue(new $c_sr_AbstractFunction0_$$Lambda$07eded5776954a9c145e92c329afd52873ad179c((() => $s_Lscalameta\uff3fast_ScalametaAST__scalameta_ast$ScalametaAST$$parsed$1__sr_LazyRef__T__s_meta_Term(this.a11, this.a12))), x1) : default$1.M(x1));
 });
-$p.B1 = (function(x1) {
+$p.B2 = (function(x1) {
   return (x1 instanceof $c_Lscalameta\uff3fast_ScalafixRule);
 });
 $p.e8 = (function(x) {
-  return this.B1(x);
+  return this.B2(x);
 });
 $p.dC = (function(x, default$1) {
-  return this.AF(x, default$1);
+  return this.AG(x, default$1);
 });
 var $d_Lscalameta\uff3fast_ScalametaAST$$anonfun$2 = new $TypeData().i($c_Lscalameta\uff3fast_ScalametaAST$$anonfun$2, "scalameta_ast.ScalametaAST$$anonfun$2", ({
   Hk: 1,
@@ -80643,17 +80633,17 @@ $p.constructor = $c_Lscalameta\uff3fast_ScalametaAST$$anonfun$3;
 function $h_Lscalameta\uff3fast_ScalametaAST$$anonfun$3() {
 }
 $h_Lscalameta\uff3fast_ScalametaAST$$anonfun$3.prototype = $p;
-$p.AF = (function(x2, default$1) {
+$p.AG = (function(x2, default$1) {
   return ((x2 instanceof $c_Lscalameta\uff3fast_ScalafixRule) ? new $c_Lscalameta\uff3fast_ParsedValue(new $c_sr_AbstractFunction0_$$Lambda$07eded5776954a9c145e92c329afd52873ad179c((() => this.a13)), x2) : default$1.M(x2));
 });
-$p.B1 = (function(x2) {
+$p.B2 = (function(x2) {
   return (x2 instanceof $c_Lscalameta\uff3fast_ScalafixRule);
 });
 $p.e8 = (function(x) {
-  return this.B1(x);
+  return this.B2(x);
 });
 $p.dC = (function(x, default$1) {
-  return this.AF(x, default$1);
+  return this.AG(x, default$1);
 });
 var $d_Lscalameta\uff3fast_ScalametaAST$$anonfun$3 = new $TypeData().i($c_Lscalameta\uff3fast_ScalametaAST$$anonfun$3, "scalameta_ast.ScalametaAST$$anonfun$3", ({
   Hl: 1,
@@ -80673,17 +80663,17 @@ $p.constructor = $c_Lscalameta\uff3fast_ScalametaAST$$anonfun$4;
 function $h_Lscalameta\uff3fast_ScalametaAST$$anonfun$4() {
 }
 $h_Lscalameta\uff3fast_ScalametaAST$$anonfun$4.prototype = $p;
-$p.AF = (function(x3, default$1) {
+$p.AG = (function(x3, default$1) {
   return ((x3 instanceof $c_Lscalameta\uff3fast_ScalafixRule) ? new $c_Lscalameta\uff3fast_ParsedValue(new $c_sr_AbstractFunction0_$$Lambda$07eded5776954a9c145e92c329afd52873ad179c((() => this.a14)), x3) : default$1.M(x3));
 });
-$p.B1 = (function(x3) {
+$p.B2 = (function(x3) {
   return (x3 instanceof $c_Lscalameta\uff3fast_ScalafixRule);
 });
 $p.e8 = (function(x) {
-  return this.B1(x);
+  return this.B2(x);
 });
 $p.dC = (function(x, default$1) {
-  return this.AF(x, default$1);
+  return this.AG(x, default$1);
 });
 var $d_Lscalameta\uff3fast_ScalametaAST$$anonfun$4 = new $TypeData().i($c_Lscalameta\uff3fast_ScalametaAST$$anonfun$4, "scalameta_ast.ScalametaAST$$anonfun$4", ({
   Hm: 1,
@@ -80853,10 +80843,10 @@ var $d_Lscalameta\uff3fast_ScalametaAST$$anonfun$6 = new $TypeData().i($c_Lscala
 }));
 /** @constructor */
 function $c_Lscalameta\uff3fast_ScalametaAST$$anonfun$patchCode$4(outer, wildcardImport$1, explanation$1) {
+  this.Hr = false;
   this.Hq = false;
-  this.Hp = false;
-  this.Hq = wildcardImport$1;
-  this.Hp = explanation$1;
+  this.Hr = wildcardImport$1;
+  this.Hq = explanation$1;
 }
 $p = $c_Lscalameta\uff3fast_ScalametaAST$$anonfun$patchCode$4.prototype = new $h_sr_AbstractPartialFunction();
 $p.constructor = $c_Lscalameta\uff3fast_ScalametaAST$$anonfun$patchCode$4;
@@ -80867,15 +80857,15 @@ $h_Lscalameta\uff3fast_ScalametaAST$$anonfun$patchCode$4.prototype = $p;
 $p.a99 = (function(x1, default$1) {
   switch (x1) {
     case "lint": {
-      return $s_Lscalameta\uff3fast_ScalametaAST__scalameta_ast$ScalametaAST$$lint$1__s_Option__Z__Z__Lscalameta\uff3fast_PatchValue($m_s_None$(), this.Hq, this.Hp);
+      return $s_Lscalameta\uff3fast_ScalametaAST__scalameta_ast$ScalametaAST$$lint$1__s_Option__Z__Z__Lscalameta\uff3fast_PatchValue($m_s_None$(), this.Hr, this.Hq);
       break;
     }
     case "error": {
-      return $s_Lscalameta\uff3fast_ScalametaAST__scalameta_ast$ScalametaAST$$lint$1__s_Option__Z__Z__Lscalameta\uff3fast_PatchValue(new $c_s_Some("Error"), this.Hq, this.Hp);
+      return $s_Lscalameta\uff3fast_ScalametaAST__scalameta_ast$ScalametaAST$$lint$1__s_Option__Z__Z__Lscalameta\uff3fast_PatchValue(new $c_s_Some("Error"), this.Hr, this.Hq);
       break;
     }
     case "info": {
-      return $s_Lscalameta\uff3fast_ScalametaAST__scalameta_ast$ScalametaAST$$lint$1__s_Option__Z__Z__Lscalameta\uff3fast_PatchValue(new $c_s_Some("Info"), this.Hq, this.Hp);
+      return $s_Lscalameta\uff3fast_ScalametaAST__scalameta_ast$ScalametaAST$$lint$1__s_Option__Z__Z__Lscalameta\uff3fast_PatchValue(new $c_s_Some("Info"), this.Hr, this.Hq);
       break;
     }
     case "left": {
@@ -80980,9 +80970,9 @@ $p.pn = (function(x1, default$1) {
   } else if ((x1 instanceof $c_s_meta_tokens_Token$Comment)) {
     return ("Comment" + $s_Lscalameta\uff3fast_TokensToString$__scalameta_ast$TokensToString$$q$1__T__T(x1.yQ));
   } else if ((x1 instanceof $c_s_meta_tokens_Token$Interpolation$Id)) {
-    return ("Interpolation.Id" + $s_Lscalameta\uff3fast_TokensToString$__scalameta_ast$TokensToString$$q$1__T__T(x1.FE));
+    return ("Interpolation.Id" + $s_Lscalameta\uff3fast_TokensToString$__scalameta_ast$TokensToString$$q$1__T__T(x1.FF));
   } else if ((x1 instanceof $c_s_meta_tokens_Token$Interpolation$Part)) {
-    return ("Interpolation.Part" + $s_Lscalameta\uff3fast_TokensToString$__scalameta_ast$TokensToString$$q$1__T__T(x1.FI));
+    return ("Interpolation.Part" + $s_Lscalameta\uff3fast_TokensToString$__scalameta_ast$TokensToString$$q$1__T__T(x1.FJ));
   } else if ((x1 instanceof $c_s_meta_tokens_Token$Interpolation$Start)) {
     return ("Interpolation." + this.kn);
   } else if ((x1 instanceof $c_s_meta_tokens_Token$Interpolation$SpliceStart)) {
@@ -80993,24 +80983,24 @@ $p.pn = (function(x1, default$1) {
     return ("Interpolation." + this.kn);
   } else if ((x1 instanceof $c_s_meta_tokens_Token$Constant)) {
     if ((x1 instanceof $c_s_meta_tokens_Token$Constant$Int)) {
-      return (("Constant.Int(BigInt" + $s_Lscalameta\uff3fast_TokensToString$__scalameta_ast$TokensToString$$q$1__T__T(x1.F6.n())) + ")");
+      return (("Constant.Int(BigInt" + $s_Lscalameta\uff3fast_TokensToString$__scalameta_ast$TokensToString$$q$1__T__T(x1.F7.n())) + ")");
     } else if ((x1 instanceof $c_s_meta_tokens_Token$Constant$Long)) {
-      return (("Constant.Long(BigInt" + $s_Lscalameta\uff3fast_TokensToString$__scalameta_ast$TokensToString$$q$1__T__T(x1.Fa.n())) + ")");
+      return (("Constant.Long(BigInt" + $s_Lscalameta\uff3fast_TokensToString$__scalameta_ast$TokensToString$$q$1__T__T(x1.Fb.n())) + ")");
     } else if ((x1 instanceof $c_s_meta_tokens_Token$Constant$Float)) {
-      return (("Constant.Float(BigDecimal" + $s_Lscalameta\uff3fast_TokensToString$__scalameta_ast$TokensToString$$q$1__T__T(x1.F2.dl.n())) + ")");
+      return (("Constant.Float(BigDecimal" + $s_Lscalameta\uff3fast_TokensToString$__scalameta_ast$TokensToString$$q$1__T__T(x1.F3.dl.n())) + ")");
     } else if ((x1 instanceof $c_s_meta_tokens_Token$Constant$Double)) {
-      return (("Constant.Double(BigDecimal" + $s_Lscalameta\uff3fast_TokensToString$__scalameta_ast$TokensToString$$q$1__T__T(x1.EY.dl.n())) + ")");
+      return (("Constant.Double(BigDecimal" + $s_Lscalameta\uff3fast_TokensToString$__scalameta_ast$TokensToString$$q$1__T__T(x1.EZ.dl.n())) + ")");
     } else if ((x1 instanceof $c_s_meta_tokens_Token$Constant$Char)) {
-      return (("Constant.Char('" + $cToS(x1.EU)) + "')");
+      return (("Constant.Char('" + $cToS(x1.EV)) + "')");
     } else if ((x1 instanceof $c_s_meta_tokens_Token$Constant$Symbol)) {
-      return (("Constant.Symbol(scala.Symbol" + $s_Lscalameta\uff3fast_TokensToString$__scalameta_ast$TokensToString$$q$1__T__T(x1.Fi.oa)) + ")");
+      return (("Constant.Symbol(scala.Symbol" + $s_Lscalameta\uff3fast_TokensToString$__scalameta_ast$TokensToString$$q$1__T__T(x1.Fj.oa)) + ")");
     } else if ((x1 instanceof $c_s_meta_tokens_Token$Constant$String)) {
-      return ("Constant.String" + $s_Lscalameta\uff3fast_TokensToString$__scalameta_ast$TokensToString$$q$1__T__T(x1.Fe));
+      return ("Constant.String" + $s_Lscalameta\uff3fast_TokensToString$__scalameta_ast$TokensToString$$q$1__T__T(x1.Ff));
     } else {
       throw new $c_s_MatchError(x1);
     }
   } else {
-    return ((x1 instanceof $c_s_meta_tokens_Token$Xml$Start) ? ("Xml." + this.kn) : ((x1 instanceof $c_s_meta_tokens_Token$Xml$Part) ? ("Xml.Part" + $s_Lscalameta\uff3fast_TokensToString$__scalameta_ast$TokensToString$$q$1__T__T(x1.H6)) : ((x1 instanceof $c_s_meta_tokens_Token$Xml$SpliceStart) ? ("Xml." + this.kn) : ((x1 instanceof $c_s_meta_tokens_Token$Xml$SpliceEnd) ? ("Xml." + this.kn) : ((x1 instanceof $c_s_meta_tokens_Token$Xml$End) ? ("Xml." + this.kn) : ((x1 instanceof $c_s_meta_tokens_Token$Indentation$Indent) ? ("Indentation." + this.kn) : ((x1 instanceof $c_s_meta_tokens_Token$Indentation$Outdent) ? ("Indentation." + this.kn) : default$1.M(x1))))))));
+    return ((x1 instanceof $c_s_meta_tokens_Token$Xml$Start) ? ("Xml." + this.kn) : ((x1 instanceof $c_s_meta_tokens_Token$Xml$Part) ? ("Xml.Part" + $s_Lscalameta\uff3fast_TokensToString$__scalameta_ast$TokensToString$$q$1__T__T(x1.H7)) : ((x1 instanceof $c_s_meta_tokens_Token$Xml$SpliceStart) ? ("Xml." + this.kn) : ((x1 instanceof $c_s_meta_tokens_Token$Xml$SpliceEnd) ? ("Xml." + this.kn) : ((x1 instanceof $c_s_meta_tokens_Token$Xml$End) ? ("Xml." + this.kn) : ((x1 instanceof $c_s_meta_tokens_Token$Indentation$Indent) ? ("Indentation." + this.kn) : ((x1 instanceof $c_s_meta_tokens_Token$Indentation$Outdent) ? ("Indentation." + this.kn) : default$1.M(x1))))))));
   }
 });
 $p.px = (function(x1) {
@@ -81487,7 +81477,7 @@ $p.constructor = $c_ju_AbstractList;
 function $h_ju_AbstractList() {
 }
 $h_ju_AbstractList.prototype = $p;
-$p.B7 = (function(index) {
+$p.B8 = (function(index) {
   var length = this.bq();
   if (((index >>> 0) > (length >>> 0))) {
     $m_jl_BoundsChecks$().a41(index, length);
@@ -81498,8 +81488,8 @@ $p.l = (function(o) {
   if ((o === this)) {
     return true;
   } else if ($is_ju_List(o)) {
-    var oIter = o.B7(0);
-    var _\uff3fself = this.B7(0);
+    var oIter = o.B8(0);
+    var _\uff3fself = this.B8(0);
     _return: {
       while (_\uff3fself.ak()) {
         var t = _\uff3fself.Z();
@@ -81526,7 +81516,7 @@ $p.l = (function(o) {
   }
 });
 $p.u = (function() {
-  var _\uff3fself = this.B7(0);
+  var _\uff3fself = this.B8(0);
   var result = 1;
   while (_\uff3fself.ak()) {
     var t = result;
@@ -81677,9 +81667,9 @@ function $c_T2$mcIZ$sp(_1$mcI$sp, _2$mcZ$sp) {
   this.c = null;
   this.p = null;
   this.JK = 0;
-  this.BQ = false;
+  this.BR = false;
   this.JK = _1$mcI$sp;
-  this.BQ = _2$mcZ$sp;
+  this.BR = _2$mcZ$sp;
   $ct_T2__O__O__(this, null, null);
 }
 $p = $c_T2$mcIZ$sp.prototype = new $h_T2();
@@ -81691,14 +81681,14 @@ $h_T2$mcIZ$sp.prototype = $p;
 $p.aK = (function() {
   return this.JK;
 });
-$p.Hw = (function() {
-  return this.BQ;
+$p.Hx = (function() {
+  return this.BR;
 });
 $p.HR = (function() {
-  return this.BQ;
+  return this.BR;
 });
 $p.a5 = (function() {
-  return this.BQ;
+  return this.BR;
 });
 $p.av = (function() {
   return this.JK;
@@ -81777,7 +81767,7 @@ $p.d5 = (function(f) {
 $p.j0 = (function(p) {
   return $f_sc_IterableOnceOps__forall__F1__Z(this, p);
 });
-$p.fP = (function(p) {
+$p.fK = (function(p) {
   return $f_sc_IterableOnceOps__exists__F1__Z(this, p);
 });
 $p.si = (function(z, op) {
@@ -82133,10 +82123,10 @@ function $p_sci_ArraySeq$__emptyImpl__sci_ArraySeq$ofRef($thiz) {
 /** @constructor */
 function $c_sci_ArraySeq$() {
   this.Kg = null;
-  this.C8 = null;
+  this.C9 = null;
   this.Kf = false;
   $n_sci_ArraySeq$ = this;
-  this.C8 = new $c_sc_ClassTagSeqFactory$AnySeqDelegate(this);
+  this.C9 = new $c_sc_ClassTagSeqFactory$AnySeqDelegate(this);
 }
 $p = $c_sci_ArraySeq$.prototype = new $h_O();
 $p.constructor = $c_sci_ArraySeq$;
@@ -82219,12 +82209,12 @@ $p.constructor = $c_sci_HashMapBuilder$$anon$1;
 function $h_sci_HashMapBuilder$$anon$1() {
 }
 $h_sci_HashMapBuilder$$anon$1.prototype = $p;
-$p.Ba = (function() {
+$p.Bb = (function() {
   $m_sc_Iterator$().bx.Z();
   throw new $c_jl_ClassCastException();
 });
 $p.Z = (function() {
-  this.Ba();
+  this.Bb();
 });
 var $d_sci_HashMapBuilder$$anon$1 = new $TypeData().i($c_sci_HashMapBuilder$$anon$1, "scala.collection.immutable.HashMapBuilder$$anon$1", ({
   oY: 1,
@@ -82255,12 +82245,12 @@ $p.constructor = $c_sci_HashSetBuilder$$anon$1;
 function $h_sci_HashSetBuilder$$anon$1() {
 }
 $h_sci_HashSetBuilder$$anon$1.prototype = $p;
-$p.Ba = (function() {
+$p.Bb = (function() {
   $m_sc_Iterator$().bx.Z();
   throw new $c_jl_ClassCastException();
 });
 $p.Z = (function() {
-  this.Ba();
+  this.Bb();
 });
 var $d_sci_HashSetBuilder$$anon$1 = new $TypeData().i($c_sci_HashSetBuilder$$anon$1, "scala.collection.immutable.HashSetBuilder$$anon$1", ({
   p1: 1,
@@ -83347,7 +83337,7 @@ function $p_s_meta_inputs_Input$Slice__scala$meta$internal$inputs$InternalInput$
 }
 function $p_s_meta_inputs_Input$Slice__chars$lzycompute__AC($thiz) {
   if (((((1 & $thiz.jw) << 24) >> 24) === 0)) {
-    $thiz.L4 = $m_sc_ArrayOps$().Bm($thiz.nw.ff(), $thiz.nx, $thiz.oU);
+    $thiz.L4 = $m_sc_ArrayOps$().Bn($thiz.nw.ff(), $thiz.nx, $thiz.oU);
     $thiz.jw = (((1 | $thiz.jw) << 24) >> 24);
   }
   return $thiz.L4;
@@ -83803,7 +83793,7 @@ class $c_s_meta_parsers_ParseException extends $c_jl_Exception {
     }
   }
   n() {
-    return this.By;
+    return this.Bz;
   }
   u() {
     return $m_s_util_hashing_MurmurHash3$().ax(this, (-889275714), ($m_s_util_hashing_MurmurHash3$(), null));
@@ -83860,10 +83850,10 @@ var $d_s_meta_parsers_ParseException = new $TypeData().i($c_s_meta_parsers_Parse
 function $c_s_meta_parsers_Parsed$Error(pos, message, details) {
   this.yz = null;
   this.Md = null;
-  this.EH = null;
+  this.EI = null;
   this.yz = pos;
   this.Md = message;
-  this.EH = details;
+  this.EI = details;
   var result$macro$2 = (pos !== null);
   var x1 = (result$macro$2 ? $ct_T2__O__O__(new $c_T2(), true, $m_sci_Nil$()) : $ct_T2__O__O__(new $c_T2(), false, $m_sci_Nil$().d($ct_sjsr_WrappedVarArgs__sjs_js_Array__(new $c_sjsr_WrappedVarArgs(), ["this.pos is equal to null"]))));
   matchEnd8: {
@@ -83911,7 +83901,7 @@ function $h_s_meta_parsers_Parsed$Error() {
 }
 $h_s_meta_parsers_Parsed$Error.prototype = $p;
 $p.n = (function() {
-  return this.EH.n();
+  return this.EI.n();
 });
 $p.u = (function() {
   return $m_s_util_hashing_MurmurHash3$().ax(this, (-889275714), ($m_s_util_hashing_MurmurHash3$(), null));
@@ -83945,7 +83935,7 @@ $p.E = (function(n) {
       break;
     }
     case 2: {
-      return this.EH;
+      return this.EI;
       break;
     }
     default: {
@@ -84059,7 +84049,7 @@ class $c_s_meta_tokenizers_TokenizeException extends $c_jl_Exception {
     }
   }
   n() {
-    return this.By;
+    return this.Bz;
   }
   u() {
     return $m_s_util_hashing_MurmurHash3$().ax(this, (-889275714), ($m_s_util_hashing_MurmurHash3$(), null));
@@ -84116,10 +84106,10 @@ var $d_s_meta_tokenizers_TokenizeException = new $TypeData().i($c_s_meta_tokeniz
 function $c_s_meta_tokenizers_Tokenized$Error(pos, message, details) {
   this.a0H = null;
   this.a0G = null;
-  this.EI = null;
+  this.EJ = null;
   this.a0H = pos;
   this.a0G = message;
-  this.EI = details;
+  this.EJ = details;
   var result$macro$2 = (pos !== null);
   var x1 = (result$macro$2 ? $ct_T2__O__O__(new $c_T2(), true, $m_sci_Nil$()) : $ct_T2__O__O__(new $c_T2(), false, $m_sci_Nil$().d($ct_sjsr_WrappedVarArgs__sjs_js_Array__(new $c_sjsr_WrappedVarArgs(), ["this.pos is equal to null"]))));
   matchEnd8: {
@@ -84167,7 +84157,7 @@ function $h_s_meta_tokenizers_Tokenized$Error() {
 }
 $h_s_meta_tokenizers_Tokenized$Error.prototype = $p;
 $p.n = (function() {
-  return this.EI.n();
+  return this.EJ.n();
 });
 $p.u = (function() {
   return $m_s_util_hashing_MurmurHash3$().ax(this, (-889275714), ($m_s_util_hashing_MurmurHash3$(), null));
@@ -84201,7 +84191,7 @@ $p.E = (function(n) {
       break;
     }
     case 2: {
-      return this.EI;
+      return this.EJ;
       break;
     }
     default: {
@@ -84351,7 +84341,7 @@ $h_Lscalameta\uff3fast_Args$Raw.prototype = $p;
 $p.sE = (function() {
   return this.ry;
 });
-$p.AQ = (function() {
+$p.AR = (function() {
   return this.ru;
 });
 $p.Q2 = (function() {
@@ -84360,7 +84350,7 @@ $p.Q2 = (function() {
 $p.Pv = (function() {
   return this.rv;
 });
-$p.Bk = (function() {
+$p.Bl = (function() {
   return this.rx;
 });
 $p.D = (function() {
@@ -84760,9 +84750,9 @@ function $c_T2$mcII$sp(_1$mcI$sp, _2$mcI$sp) {
   this.c = null;
   this.p = null;
   this.JJ = 0;
-  this.BP = 0;
+  this.BQ = 0;
   this.JJ = _1$mcI$sp;
-  this.BP = _2$mcI$sp;
+  this.BQ = _2$mcI$sp;
   $ct_T2__O__O__(this, null, null);
 }
 $p = $c_T2$mcII$sp.prototype = new $h_T2();
@@ -84775,13 +84765,13 @@ $p.aK = (function() {
   return this.JJ;
 });
 $p.nC = (function() {
-  return this.BP;
+  return this.BQ;
 });
 $p.HR = (function() {
-  return this.BP;
+  return this.BQ;
 });
 $p.a5 = (function() {
-  return this.BP;
+  return this.BQ;
 });
 $p.av = (function() {
   return this.JJ;
@@ -85670,7 +85660,7 @@ $p.r = (function() {
   return $d_s_meta_Importer.l();
 });
 $p.aw = (function(rank, tree) {
-  return $m_s_meta_Importer$Quasi$().HA(rank, tree);
+  return $m_s_meta_Importer$Quasi$().HB(rank, tree);
 });
 var $d_s_meta_internal_parsers_ScalametaParser$$anon$102 = new $TypeData().i($c_s_meta_internal_parsers_ScalametaParser$$anon$102, "scala.meta.internal.parsers.ScalametaParser$$anon$102", ({
   za: 1,
@@ -85709,7 +85699,7 @@ $p.r = (function() {
   return $d_s_meta_Importer.l();
 });
 $p.aw = (function(rank, tree) {
-  return $m_s_meta_Importer$Quasi$().HA(rank, tree);
+  return $m_s_meta_Importer$Quasi$().HB(rank, tree);
 });
 var $d_s_meta_internal_parsers_ScalametaParser$$anon$104 = new $TypeData().i($c_s_meta_internal_parsers_ScalametaParser$$anon$104, "scala.meta.internal.parsers.ScalametaParser$$anon$104", ({
   zc: 1,
@@ -86099,7 +86089,7 @@ $p.r = (function() {
   return $d_s_meta_Term$Name.l();
 });
 $p.aw = (function(rank, tree) {
-  return $m_s_meta_Term$Name$Quasi$().HB(rank, tree);
+  return $m_s_meta_Term$Name$Quasi$().HC(rank, tree);
 });
 var $d_s_meta_internal_parsers_ScalametaParser$$anon$125 = new $TypeData().i($c_s_meta_internal_parsers_ScalametaParser$$anon$125, "scala.meta.internal.parsers.ScalametaParser$$anon$125", ({
   zz: 1,
@@ -86879,7 +86869,7 @@ $p.r = (function() {
   return $d_s_meta_Term$Name.l();
 });
 $p.aw = (function(rank, tree) {
-  return $m_s_meta_Term$Name$Quasi$().HB(rank, tree);
+  return $m_s_meta_Term$Name$Quasi$().HC(rank, tree);
 });
 var $d_s_meta_internal_parsers_ScalametaParser$$anon$30 = new $TypeData().i($c_s_meta_internal_parsers_ScalametaParser$$anon$30, "scala.meta.internal.parsers.ScalametaParser$$anon$30", ({
   A5: 1,
@@ -87152,7 +87142,7 @@ $p.r = (function() {
   return $d_s_meta_Term$Name.l();
 });
 $p.aw = (function(rank, tree) {
-  return $m_s_meta_Term$Name$Quasi$().HB(rank, tree);
+  return $m_s_meta_Term$Name$Quasi$().HC(rank, tree);
 });
 var $d_s_meta_internal_parsers_ScalametaParser$$anon$57 = new $TypeData().i($c_s_meta_internal_parsers_ScalametaParser$$anon$57, "scala.meta.internal.parsers.ScalametaParser$$anon$57", ({
   Ax: 1,
@@ -88049,7 +88039,7 @@ $p.r = (function() {
   return $d_s_meta_Type$Param.l();
 });
 $p.aw = (function(rank, tree) {
-  return $m_s_meta_Type$Param$Quasi$().HC(rank, tree);
+  return $m_s_meta_Type$Param$Quasi$().HD(rank, tree);
 });
 var $d_s_meta_internal_parsers_ScalametaParser$$anon$96 = new $TypeData().i($c_s_meta_internal_parsers_ScalametaParser$$anon$96, "scala.meta.internal.parsers.ScalametaParser$$anon$96", ({
   B8: 1,
@@ -88088,7 +88078,7 @@ $p.r = (function() {
   return $d_s_meta_Type$Param.l();
 });
 $p.aw = (function(rank, tree) {
-  return $m_s_meta_Type$Param$Quasi$().HC(rank, tree);
+  return $m_s_meta_Type$Param$Quasi$().HD(rank, tree);
 });
 var $d_s_meta_internal_parsers_ScalametaParser$$anon$97 = new $TypeData().i($c_s_meta_internal_parsers_ScalametaParser$$anon$97, "scala.meta.internal.parsers.ScalametaParser$$anon$97", ({
   B9: 1,
@@ -88166,7 +88156,7 @@ $p.r = (function() {
   return $d_s_meta_Type$Param.l();
 });
 $p.aw = (function(rank, tree) {
-  return $m_s_meta_Type$Param$Quasi$().HC(rank, tree);
+  return $m_s_meta_Type$Param$Quasi$().HD(rank, tree);
 });
 var $d_s_meta_internal_parsers_ScalametaParser$$anon$99 = new $TypeData().i($c_s_meta_internal_parsers_ScalametaParser$$anon$99, "scala.meta.internal.parsers.ScalametaParser$$anon$99", ({
   Bb: 1,
@@ -88941,7 +88931,7 @@ $p.fJ = (function() {
 $p.z = (function() {
   return new $c_s_Product$$anon$1(this);
 });
-$p.fL = (function() {
+$p.fM = (function() {
   return 2.5;
 });
 $p.D = (function() {
@@ -88990,7 +88980,7 @@ $p.fJ = (function() {
 $p.z = (function() {
   return new $c_s_Product$$anon$1(this);
 });
-$p.fL = (function() {
+$p.fM = (function() {
   return 0.0;
 });
 $p.D = (function() {
@@ -89039,7 +89029,7 @@ $p.fJ = (function() {
 $p.z = (function() {
   return new $c_s_Product$$anon$1(this);
 });
-$p.fL = (function() {
+$p.fM = (function() {
   return 1.0;
 });
 $p.D = (function() {
@@ -89088,7 +89078,7 @@ $p.fJ = (function() {
 $p.z = (function() {
   return new $c_s_Product$$anon$1(this);
 });
-$p.fL = (function() {
+$p.fM = (function() {
   return 2.0;
 });
 $p.D = (function() {
@@ -89149,7 +89139,7 @@ $h_s_meta_internal_prettyprinters_TreeSyntax$SyntaxInstances$SyntacticGroup$Pat$
 $p.fJ = (function() {
   return $f_s_meta_internal_prettyprinters_TreeSyntax$SyntaxInstances$SyntacticGroup$Pat__categories__sci_List(this);
 });
-$p.fL = (function() {
+$p.fM = (function() {
   return 3.0;
 });
 $p.n = (function() {
@@ -89213,7 +89203,7 @@ $p.fJ = (function() {
 $p.z = (function() {
   return new $c_s_Product$$anon$1(this);
 });
-$p.fL = (function() {
+$p.fM = (function() {
   return 6.0;
 });
 $p.D = (function() {
@@ -89262,7 +89252,7 @@ $p.fJ = (function() {
 $p.z = (function() {
   return new $c_s_Product$$anon$1(this);
 });
-$p.fL = (function() {
+$p.fM = (function() {
   return 0.0;
 });
 $p.D = (function() {
@@ -89311,7 +89301,7 @@ $p.fJ = (function() {
 $p.z = (function() {
   return new $c_s_Product$$anon$1(this);
 });
-$p.fL = (function() {
+$p.fM = (function() {
   return 1.0;
 });
 $p.D = (function() {
@@ -89372,7 +89362,7 @@ $h_s_meta_internal_prettyprinters_TreeSyntax$SyntaxInstances$SyntacticGroup$Term
 $p.fJ = (function() {
   return $f_s_meta_internal_prettyprinters_TreeSyntax$SyntaxInstances$SyntacticGroup$Term__categories__sci_List(this);
 });
-$p.fL = (function() {
+$p.fM = (function() {
   return 3.0;
 });
 $p.n = (function() {
@@ -89436,7 +89426,7 @@ $p.fJ = (function() {
 $p.z = (function() {
   return new $c_s_Product$$anon$1(this);
 });
-$p.fL = (function() {
+$p.fM = (function() {
   return 2.0;
 });
 $p.D = (function() {
@@ -89485,7 +89475,7 @@ $p.fJ = (function() {
 $p.z = (function() {
   return new $c_s_Product$$anon$1(this);
 });
-$p.fL = (function() {
+$p.fM = (function() {
   return 4.0;
 });
 $p.D = (function() {
@@ -89534,7 +89524,7 @@ $p.fJ = (function() {
 $p.z = (function() {
   return new $c_s_Product$$anon$1(this);
 });
-$p.fL = (function() {
+$p.fM = (function() {
   return 5.0;
 });
 $p.D = (function() {
@@ -89583,7 +89573,7 @@ $p.fJ = (function() {
 $p.z = (function() {
   return new $c_s_Product$$anon$1(this);
 });
-$p.fL = (function() {
+$p.fM = (function() {
   return 6.0;
 });
 $p.D = (function() {
@@ -89632,7 +89622,7 @@ $p.fJ = (function() {
 $p.z = (function() {
   return new $c_s_Product$$anon$1(this);
 });
-$p.fL = (function() {
+$p.fM = (function() {
   return 4.0;
 });
 $p.D = (function() {
@@ -89681,7 +89671,7 @@ $p.fJ = (function() {
 $p.z = (function() {
   return new $c_s_Product$$anon$1(this);
 });
-$p.fL = (function() {
+$p.fM = (function() {
   return 1.5;
 });
 $p.D = (function() {
@@ -89742,7 +89732,7 @@ $h_s_meta_internal_prettyprinters_TreeSyntax$SyntaxInstances$SyntacticGroup$Type
 $p.fJ = (function() {
   return $f_s_meta_internal_prettyprinters_TreeSyntax$SyntaxInstances$SyntacticGroup$Type__categories__sci_List(this);
 });
-$p.fL = (function() {
+$p.fM = (function() {
   return 2.0;
 });
 $p.n = (function() {
@@ -89806,7 +89796,7 @@ $p.fJ = (function() {
 $p.z = (function() {
   return new $c_s_Product$$anon$1(this);
 });
-$p.fL = (function() {
+$p.fM = (function() {
   return 0.0;
 });
 $p.D = (function() {
@@ -89855,7 +89845,7 @@ $p.fJ = (function() {
 $p.z = (function() {
   return new $c_s_Product$$anon$1(this);
 });
-$p.fL = (function() {
+$p.fM = (function() {
   return 3.0;
 });
 $p.D = (function() {
@@ -89904,7 +89894,7 @@ $p.fJ = (function() {
 $p.z = (function() {
   return new $c_s_Product$$anon$1(this);
 });
-$p.fL = (function() {
+$p.fM = (function() {
   return 6.0;
 });
 $p.D = (function() {
@@ -89953,7 +89943,7 @@ $p.fJ = (function() {
 $p.z = (function() {
   return new $c_s_Product$$anon$1(this);
 });
-$p.fL = (function() {
+$p.fM = (function() {
   return 1.0;
 });
 $p.D = (function() {
@@ -90002,7 +89992,7 @@ $p.fJ = (function() {
 $p.z = (function() {
   return new $c_s_Product$$anon$1(this);
 });
-$p.fL = (function() {
+$p.fM = (function() {
   return 3.5;
 });
 $p.D = (function() {
@@ -90318,7 +90308,7 @@ $h_Lscalameta\uff3fast_Args$Semantic.prototype = $p;
 $p.sE = (function() {
   return this.rI;
 });
-$p.AQ = (function() {
+$p.AR = (function() {
   return this.rz;
 });
 $p.Q2 = (function() {
@@ -90345,7 +90335,7 @@ $p.a3a = (function() {
 $p.a4B = (function() {
   return this.rE;
 });
-$p.Bk = (function() {
+$p.Bl = (function() {
   return this.rH;
 });
 $p.a2Y = (function() {
@@ -90517,7 +90507,7 @@ $h_Lscalameta\uff3fast_Args$Syntactic.prototype = $p;
 $p.sE = (function() {
   return this.rT;
 });
-$p.AQ = (function() {
+$p.AR = (function() {
   return this.rK;
 });
 $p.Q2 = (function() {
@@ -90544,7 +90534,7 @@ $p.a3a = (function() {
 $p.a4B = (function() {
   return this.rP;
 });
-$p.Bk = (function() {
+$p.Bl = (function() {
   return this.rS;
 });
 $p.a2Y = (function() {
@@ -90777,13 +90767,13 @@ function $p_s_math_BigDecimal__computeHashCode__V($thiz) {
     var temp = $thiz.dl.a5k();
     var $x_1 = $m_s_util_hashing_MurmurHash3$().jO(temp.adt(temp.bM).IT().u(), temp.bM);
   }
-  $thiz.Cf = $x_1;
+  $thiz.Cg = $x_1;
 }
 /** @constructor */
 function $c_s_math_BigDecimal(bigDecimal, mc) {
   this.dl = null;
   this.KD = null;
-  this.Cf = 0;
+  this.Cg = 0;
   this.dl = bigDecimal;
   this.KD = mc;
   if ((bigDecimal === null)) {
@@ -90792,7 +90782,7 @@ function $c_s_math_BigDecimal(bigDecimal, mc) {
   if ((mc === null)) {
     throw $ct_jl_IllegalArgumentException__T__(new $c_jl_IllegalArgumentException(), "null MathContext for BigDecimal");
   }
-  this.Cf = 1565550863;
+  this.Cg = 1565550863;
 }
 $p = $c_s_math_BigDecimal.prototype = new $h_s_math_ScalaNumber();
 $p.constructor = $c_s_math_BigDecimal;
@@ -90804,10 +90794,10 @@ $p.nH = (function(that) {
   return this.dl.HP(that.dl);
 });
 $p.u = (function() {
-  if ((this.Cf === 1565550863)) {
+  if ((this.Cg === 1565550863)) {
     $p_s_math_BigDecimal__computeHashCode__V(this);
   }
-  return this.Cf;
+  return this.Cg;
 });
 $p.l = (function(that) {
   if ((that instanceof $c_s_math_BigDecimal)) {
@@ -90840,7 +90830,7 @@ $p.l = (function(that) {
   } else if ($isFloat(that)) {
     var x5 = Math.fround(that);
     if ((!((x5 === Infinity) || (x5 === (-Infinity))))) {
-      var f = this.dl.AV();
+      var f = this.dl.AW();
       if (((!((f === Infinity) || (f === (-Infinity)))) && (f === x5))) {
         var this$16 = $m_s_math_BigDecimal$();
         return this.HW(this$16.pq(f, this$16.l1));
@@ -90851,7 +90841,7 @@ $p.l = (function(that) {
       return false;
     }
   } else {
-    return (this.B3() && $f_s_math_ScalaNumericAnyConversions__unifiedPrimitiveEquals__O__Z(this, that));
+    return (this.B4() && $f_s_math_ScalaNumericAnyConversions__unifiedPrimitiveEquals__O__Z(this, that));
   }
 });
 $p.a3S = (function() {
@@ -90893,7 +90883,7 @@ $p.PL = (function() {
     }
   }
 });
-$p.B3 = (function() {
+$p.B4 = (function() {
   try {
     $p_Ljava_math_BigDecimal__valueExact__I__J(this.dl, 64);
     return true;
@@ -90935,8 +90925,8 @@ $p.j3 = (function() {
 $p.j5 = (function() {
   return this.dl.j5();
 });
-$p.AV = (function() {
-  return this.dl.AV();
+$p.AW = (function() {
+  return this.dl.AW();
 });
 $p.nK = (function() {
   return this.dl.nK();
@@ -91036,7 +91026,7 @@ $p.iY = (function() {
   }
 });
 $p.u = (function() {
-  return (this.B3() ? $f_s_math_ScalaNumericAnyConversions__unifiedPrimitiveHashcode__I(this) : $m_sr_Statics$().U(this.iY()));
+  return (this.B4() ? $f_s_math_ScalaNumericAnyConversions__unifiedPrimitiveHashcode__I(this) : $m_sr_Statics$().U(this.iY()));
 });
 $p.l = (function(that) {
   if ((that instanceof $c_s_math_BigInt)) {
@@ -91048,9 +91038,9 @@ $p.l = (function(that) {
     return (this.abM() && (this.nK() === x4));
   } else if ($isFloat(that)) {
     var x5 = Math.fround(that);
-    return (this.abN() && ($m_jl_Float$().B4($m_Ljava_math_Conversion$().mE(this.iY())) === x5));
+    return (this.abN() && ($m_jl_Float$().B5($m_Ljava_math_Conversion$().mE(this.iY())) === x5));
   } else {
-    return (this.B3() && $f_s_math_ScalaNumericAnyConversions__unifiedPrimitiveEquals__O__Z(this, that));
+    return (this.B4() && $f_s_math_ScalaNumericAnyConversions__unifiedPrimitiveEquals__O__Z(this, that));
   }
 });
 $p.a3S = (function() {
@@ -91097,7 +91087,7 @@ $p.PL = (function() {
     return false;
   }
 });
-$p.B3 = (function() {
+$p.B4 = (function() {
   return ($p_s_math_BigInt__longEncoding__Z(this) || $m_sr_BoxesRunTime$().Pa(this.iI, $m_s_math_BigInt$().KF));
 });
 $p.abN = (function() {
@@ -91266,11 +91256,11 @@ $p.j5 = (function() {
     return this.iI.j5();
   }
 });
-$p.AV = (function() {
-  return $m_jl_Float$().B4($m_Ljava_math_Conversion$().mE(this.iY()));
+$p.AW = (function() {
+  return $m_jl_Float$().B5($m_Ljava_math_Conversion$().mE(this.iY()));
 });
 $p.nK = (function() {
-  if (this.B3()) {
+  if (this.B4()) {
     var x_$_lo = this.el;
     var x_$_hi = this.em;
     if ((x_$_hi >= (-2097152))) {
@@ -94504,7 +94494,7 @@ function $isArrayOf_s_meta_internal_trees_Quasi(obj, depth) {
   return (!(!(((obj && obj.$classData) && (obj.$classData.D === depth)) && obj.$classData.B.n.a3)));
 }
 function $ct_s_meta_tokens_Token$BOF__s_meta_inputs_Input__s_meta_Dialect__I__($thiz, input, dialect, start) {
-  $thiz.EK = input;
+  $thiz.EL = input;
   $thiz.Mh = dialect;
   $thiz.rk = start;
   var result$macro$2 = (input !== null);
@@ -94541,7 +94531,7 @@ function $ct_s_meta_tokens_Token$BOF__s_meta_inputs_Input__s_meta_Dialect__($thi
 }
 /** @constructor */
 function $c_s_meta_tokens_Token$BOF() {
-  this.EK = null;
+  this.EL = null;
   this.Mh = null;
   this.rk = 0;
 }
@@ -94552,7 +94542,7 @@ function $h_s_meta_tokens_Token$BOF() {
 }
 $h_s_meta_tokens_Token$BOF.prototype = $p;
 $p.aN = (function() {
-  return this.EK;
+  return this.EL;
 });
 $p.aT = (function() {
   return this.Mh;
@@ -94564,7 +94554,7 @@ $p.a7 = (function() {
   return this.rk;
 });
 $p.a4 = (function() {
-  return new $c_s_meta_inputs_Position$Range(this.EK, this.rk, this.rk);
+  return new $c_s_meta_inputs_Position$Range(this.EL, this.rk, this.rk);
 });
 $p.n = (function() {
   return $m_s_meta_internal_prettyprinters_TokenToString$().b0(this);
@@ -94596,7 +94586,7 @@ $p.y = (function() {
 $p.E = (function(n) {
   switch (n) {
     case 0: {
-      return this.EK;
+      return this.EL;
       break;
     }
     case 1: {
@@ -94629,7 +94619,7 @@ var $d_s_meta_tokens_Token$BOF = new $TypeData().i($c_s_meta_tokens_Token$BOF, "
   a: 1
 }));
 function $ct_s_meta_tokens_Token$EOF__s_meta_inputs_Input__s_meta_Dialect__I__($thiz, input, dialect, start) {
-  $thiz.Fl = input;
+  $thiz.Fm = input;
   $thiz.Mv = dialect;
   $thiz.rl = start;
   var result$macro$2 = (input !== null);
@@ -94666,7 +94656,7 @@ function $ct_s_meta_tokens_Token$EOF__s_meta_inputs_Input__s_meta_Dialect__($thi
 }
 /** @constructor */
 function $c_s_meta_tokens_Token$EOF() {
-  this.Fl = null;
+  this.Fm = null;
   this.Mv = null;
   this.rl = 0;
 }
@@ -94677,7 +94667,7 @@ function $h_s_meta_tokens_Token$EOF() {
 }
 $h_s_meta_tokens_Token$EOF.prototype = $p;
 $p.aN = (function() {
-  return this.Fl;
+  return this.Fm;
 });
 $p.aT = (function() {
   return this.Mv;
@@ -94689,7 +94679,7 @@ $p.a7 = (function() {
   return this.rl;
 });
 $p.a4 = (function() {
-  return new $c_s_meta_inputs_Position$Range(this.Fl, this.rl, this.rl);
+  return new $c_s_meta_inputs_Position$Range(this.Fm, this.rl, this.rl);
 });
 $p.n = (function() {
   return $m_s_meta_internal_prettyprinters_TokenToString$().b0(this);
@@ -94721,7 +94711,7 @@ $p.y = (function() {
 $p.E = (function(n) {
   switch (n) {
     case 0: {
-      return this.Fl;
+      return this.Fm;
       break;
     }
     case 1: {
@@ -94885,15 +94875,15 @@ var $d_s_meta_tokens_Token$Ellipsis = new $TypeData().i($c_s_meta_tokens_Token$E
 }));
 /** @constructor */
 function $c_s_meta_tokens_Token$Ident(input, dialect, start, end, value) {
-  this.Fq = null;
+  this.Fr = null;
   this.MA = null;
-  this.Fr = 0;
-  this.Fp = 0;
+  this.Fs = 0;
+  this.Fq = 0;
   this.pa = null;
-  this.Fq = input;
+  this.Fr = input;
   this.MA = dialect;
-  this.Fr = start;
-  this.Fp = end;
+  this.Fs = start;
+  this.Fq = end;
   this.pa = value;
   var result$macro$2 = (input !== null);
   var x1 = (result$macro$2 ? $ct_T2__O__O__(new $c_T2(), true, $m_sci_Nil$()) : $ct_T2__O__O__(new $c_T2(), false, $m_sci_Nil$().d($ct_sjsr_WrappedVarArgs__sjs_js_Array__(new $c_sjsr_WrappedVarArgs(), ["this.input is equal to null"]))));
@@ -94942,19 +94932,19 @@ function $h_s_meta_tokens_Token$Ident() {
 }
 $h_s_meta_tokens_Token$Ident.prototype = $p;
 $p.aN = (function() {
-  return this.Fq;
+  return this.Fr;
 });
 $p.aT = (function() {
   return this.MA;
 });
 $p.aH = (function() {
-  return this.Fr;
+  return this.Fs;
 });
 $p.a7 = (function() {
-  return this.Fp;
+  return this.Fq;
 });
 $p.a4 = (function() {
-  return new $c_s_meta_inputs_Position$Range(this.Fq, this.Fr, this.Fp);
+  return new $c_s_meta_inputs_Position$Range(this.Fr, this.Fs, this.Fq);
 });
 $p.n = (function() {
   return $m_s_meta_internal_prettyprinters_TokenToString$().b0(this);
@@ -94986,7 +94976,7 @@ $p.y = (function() {
 $p.E = (function(n) {
   switch (n) {
     case 0: {
-      return this.Fq;
+      return this.Fr;
       break;
     }
     case 1: {
@@ -94994,11 +94984,11 @@ $p.E = (function(n) {
       break;
     }
     case 2: {
-      return this.Fr;
+      return this.Fs;
       break;
     }
     case 3: {
-      return this.Fp;
+      return this.Fq;
       break;
     }
     case 4: {
@@ -95028,14 +95018,14 @@ var $d_s_meta_tokens_Token$Ident = new $TypeData().i($c_s_meta_tokens_Token$Iden
 }));
 /** @constructor */
 function $c_s_meta_tokens_Token$Indentation$Indent(input, dialect, start, end) {
-  this.Ft = null;
+  this.Fu = null;
   this.MB = null;
-  this.Fu = 0;
-  this.Fs = 0;
-  this.Ft = input;
+  this.Fv = 0;
+  this.Ft = 0;
+  this.Fu = input;
   this.MB = dialect;
-  this.Fu = start;
-  this.Fs = end;
+  this.Fv = start;
+  this.Ft = end;
   var result$macro$2 = (input !== null);
   var x1 = (result$macro$2 ? $ct_T2__O__O__(new $c_T2(), true, $m_sci_Nil$()) : $ct_T2__O__O__(new $c_T2(), false, $m_sci_Nil$().d($ct_sjsr_WrappedVarArgs__sjs_js_Array__(new $c_sjsr_WrappedVarArgs(), ["this.input is equal to null"]))));
   matchEnd8: {
@@ -95070,19 +95060,19 @@ function $h_s_meta_tokens_Token$Indentation$Indent() {
 }
 $h_s_meta_tokens_Token$Indentation$Indent.prototype = $p;
 $p.aN = (function() {
-  return this.Ft;
+  return this.Fu;
 });
 $p.aT = (function() {
   return this.MB;
 });
 $p.aH = (function() {
-  return this.Fu;
+  return this.Fv;
 });
 $p.a7 = (function() {
-  return this.Fs;
+  return this.Ft;
 });
 $p.a4 = (function() {
-  return new $c_s_meta_inputs_Position$Range(this.Ft, this.Fu, this.Fs);
+  return new $c_s_meta_inputs_Position$Range(this.Fu, this.Fv, this.Ft);
 });
 $p.n = (function() {
   return $m_s_meta_internal_prettyprinters_TokenToString$().b0(this);
@@ -95114,7 +95104,7 @@ $p.y = (function() {
 $p.E = (function(n) {
   switch (n) {
     case 0: {
-      return this.Ft;
+      return this.Fu;
       break;
     }
     case 1: {
@@ -95122,11 +95112,11 @@ $p.E = (function(n) {
       break;
     }
     case 2: {
-      return this.Fu;
+      return this.Fv;
       break;
     }
     case 3: {
-      return this.Fs;
+      return this.Ft;
       break;
     }
     default: {
@@ -95152,14 +95142,14 @@ var $d_s_meta_tokens_Token$Indentation$Indent = new $TypeData().i($c_s_meta_toke
 }));
 /** @constructor */
 function $c_s_meta_tokens_Token$Indentation$Outdent(input, dialect, start, end) {
-  this.Fw = null;
+  this.Fx = null;
   this.MC = null;
-  this.Fx = 0;
-  this.Fv = 0;
-  this.Fw = input;
+  this.Fy = 0;
+  this.Fw = 0;
+  this.Fx = input;
   this.MC = dialect;
-  this.Fx = start;
-  this.Fv = end;
+  this.Fy = start;
+  this.Fw = end;
   var result$macro$2 = (input !== null);
   var x1 = (result$macro$2 ? $ct_T2__O__O__(new $c_T2(), true, $m_sci_Nil$()) : $ct_T2__O__O__(new $c_T2(), false, $m_sci_Nil$().d($ct_sjsr_WrappedVarArgs__sjs_js_Array__(new $c_sjsr_WrappedVarArgs(), ["this.input is equal to null"]))));
   matchEnd8: {
@@ -95194,19 +95184,19 @@ function $h_s_meta_tokens_Token$Indentation$Outdent() {
 }
 $h_s_meta_tokens_Token$Indentation$Outdent.prototype = $p;
 $p.aN = (function() {
-  return this.Fw;
+  return this.Fx;
 });
 $p.aT = (function() {
   return this.MC;
 });
 $p.aH = (function() {
-  return this.Fx;
+  return this.Fy;
 });
 $p.a7 = (function() {
-  return this.Fv;
+  return this.Fw;
 });
 $p.a4 = (function() {
-  return new $c_s_meta_inputs_Position$Range(this.Fw, this.Fx, this.Fv);
+  return new $c_s_meta_inputs_Position$Range(this.Fx, this.Fy, this.Fw);
 });
 $p.n = (function() {
   return $m_s_meta_internal_prettyprinters_TokenToString$().b0(this);
@@ -95238,7 +95228,7 @@ $p.y = (function() {
 $p.E = (function(n) {
   switch (n) {
     case 0: {
-      return this.Fw;
+      return this.Fx;
       break;
     }
     case 1: {
@@ -95246,11 +95236,11 @@ $p.E = (function(n) {
       break;
     }
     case 2: {
-      return this.Fx;
+      return this.Fy;
       break;
     }
     case 3: {
-      return this.Fv;
+      return this.Fw;
       break;
     }
     default: {
@@ -95276,14 +95266,14 @@ var $d_s_meta_tokens_Token$Indentation$Outdent = new $TypeData().i($c_s_meta_tok
 }));
 /** @constructor */
 function $c_s_meta_tokens_Token$Interpolation$End(input, dialect, start, end) {
-  this.Fz = null;
+  this.FA = null;
   this.MD = null;
-  this.FA = 0;
-  this.Fy = 0;
-  this.Fz = input;
+  this.FB = 0;
+  this.Fz = 0;
+  this.FA = input;
   this.MD = dialect;
-  this.FA = start;
-  this.Fy = end;
+  this.FB = start;
+  this.Fz = end;
   var result$macro$2 = (input !== null);
   var x1 = (result$macro$2 ? $ct_T2__O__O__(new $c_T2(), true, $m_sci_Nil$()) : $ct_T2__O__O__(new $c_T2(), false, $m_sci_Nil$().d($ct_sjsr_WrappedVarArgs__sjs_js_Array__(new $c_sjsr_WrappedVarArgs(), ["this.input is equal to null"]))));
   matchEnd8: {
@@ -95318,19 +95308,19 @@ function $h_s_meta_tokens_Token$Interpolation$End() {
 }
 $h_s_meta_tokens_Token$Interpolation$End.prototype = $p;
 $p.aN = (function() {
-  return this.Fz;
+  return this.FA;
 });
 $p.aT = (function() {
   return this.MD;
 });
 $p.aH = (function() {
-  return this.FA;
+  return this.FB;
 });
 $p.a7 = (function() {
-  return this.Fy;
+  return this.Fz;
 });
 $p.a4 = (function() {
-  return new $c_s_meta_inputs_Position$Range(this.Fz, this.FA, this.Fy);
+  return new $c_s_meta_inputs_Position$Range(this.FA, this.FB, this.Fz);
 });
 $p.n = (function() {
   return $m_s_meta_internal_prettyprinters_TokenToString$().b0(this);
@@ -95362,7 +95352,7 @@ $p.y = (function() {
 $p.E = (function(n) {
   switch (n) {
     case 0: {
-      return this.Fz;
+      return this.FA;
       break;
     }
     case 1: {
@@ -95370,11 +95360,11 @@ $p.E = (function(n) {
       break;
     }
     case 2: {
-      return this.FA;
+      return this.FB;
       break;
     }
     case 3: {
-      return this.Fy;
+      return this.Fz;
       break;
     }
     default: {
@@ -95400,16 +95390,16 @@ var $d_s_meta_tokens_Token$Interpolation$End = new $TypeData().i($c_s_meta_token
 }));
 /** @constructor */
 function $c_s_meta_tokens_Token$Interpolation$Id(input, dialect, start, end, value) {
-  this.FC = null;
+  this.FD = null;
   this.ME = null;
-  this.FD = 0;
-  this.FB = 0;
-  this.FE = null;
-  this.FC = input;
+  this.FE = 0;
+  this.FC = 0;
+  this.FF = null;
+  this.FD = input;
   this.ME = dialect;
-  this.FD = start;
-  this.FB = end;
-  this.FE = value;
+  this.FE = start;
+  this.FC = end;
+  this.FF = value;
   var result$macro$2 = (input !== null);
   var x1 = (result$macro$2 ? $ct_T2__O__O__(new $c_T2(), true, $m_sci_Nil$()) : $ct_T2__O__O__(new $c_T2(), false, $m_sci_Nil$().d($ct_sjsr_WrappedVarArgs__sjs_js_Array__(new $c_sjsr_WrappedVarArgs(), ["this.input is equal to null"]))));
   matchEnd8: {
@@ -95457,19 +95447,19 @@ function $h_s_meta_tokens_Token$Interpolation$Id() {
 }
 $h_s_meta_tokens_Token$Interpolation$Id.prototype = $p;
 $p.aN = (function() {
-  return this.FC;
+  return this.FD;
 });
 $p.aT = (function() {
   return this.ME;
 });
 $p.aH = (function() {
-  return this.FD;
+  return this.FE;
 });
 $p.a7 = (function() {
-  return this.FB;
+  return this.FC;
 });
 $p.a4 = (function() {
-  return new $c_s_meta_inputs_Position$Range(this.FC, this.FD, this.FB);
+  return new $c_s_meta_inputs_Position$Range(this.FD, this.FE, this.FC);
 });
 $p.n = (function() {
   return $m_s_meta_internal_prettyprinters_TokenToString$().b0(this);
@@ -95501,7 +95491,7 @@ $p.y = (function() {
 $p.E = (function(n) {
   switch (n) {
     case 0: {
-      return this.FC;
+      return this.FD;
       break;
     }
     case 1: {
@@ -95509,15 +95499,15 @@ $p.E = (function(n) {
       break;
     }
     case 2: {
-      return this.FD;
+      return this.FE;
       break;
     }
     case 3: {
-      return this.FB;
+      return this.FC;
       break;
     }
     case 4: {
-      return this.FE;
+      return this.FF;
       break;
     }
     default: {
@@ -95543,16 +95533,16 @@ var $d_s_meta_tokens_Token$Interpolation$Id = new $TypeData().i($c_s_meta_tokens
 }));
 /** @constructor */
 function $c_s_meta_tokens_Token$Interpolation$Part(input, dialect, start, end, value) {
-  this.FG = null;
+  this.FH = null;
   this.MF = null;
-  this.FH = 0;
-  this.FF = 0;
-  this.FI = null;
-  this.FG = input;
+  this.FI = 0;
+  this.FG = 0;
+  this.FJ = null;
+  this.FH = input;
   this.MF = dialect;
-  this.FH = start;
-  this.FF = end;
-  this.FI = value;
+  this.FI = start;
+  this.FG = end;
+  this.FJ = value;
   var result$macro$2 = (input !== null);
   var x1 = (result$macro$2 ? $ct_T2__O__O__(new $c_T2(), true, $m_sci_Nil$()) : $ct_T2__O__O__(new $c_T2(), false, $m_sci_Nil$().d($ct_sjsr_WrappedVarArgs__sjs_js_Array__(new $c_sjsr_WrappedVarArgs(), ["this.input is equal to null"]))));
   matchEnd8: {
@@ -95600,19 +95590,19 @@ function $h_s_meta_tokens_Token$Interpolation$Part() {
 }
 $h_s_meta_tokens_Token$Interpolation$Part.prototype = $p;
 $p.aN = (function() {
-  return this.FG;
+  return this.FH;
 });
 $p.aT = (function() {
   return this.MF;
 });
 $p.aH = (function() {
-  return this.FH;
+  return this.FI;
 });
 $p.a7 = (function() {
-  return this.FF;
+  return this.FG;
 });
 $p.a4 = (function() {
-  return new $c_s_meta_inputs_Position$Range(this.FG, this.FH, this.FF);
+  return new $c_s_meta_inputs_Position$Range(this.FH, this.FI, this.FG);
 });
 $p.n = (function() {
   return $m_s_meta_internal_prettyprinters_TokenToString$().b0(this);
@@ -95644,7 +95634,7 @@ $p.y = (function() {
 $p.E = (function(n) {
   switch (n) {
     case 0: {
-      return this.FG;
+      return this.FH;
       break;
     }
     case 1: {
@@ -95652,15 +95642,15 @@ $p.E = (function(n) {
       break;
     }
     case 2: {
-      return this.FH;
+      return this.FI;
       break;
     }
     case 3: {
-      return this.FF;
+      return this.FG;
       break;
     }
     case 4: {
-      return this.FI;
+      return this.FJ;
       break;
     }
     default: {
@@ -95686,14 +95676,14 @@ var $d_s_meta_tokens_Token$Interpolation$Part = new $TypeData().i($c_s_meta_toke
 }));
 /** @constructor */
 function $c_s_meta_tokens_Token$Interpolation$SpliceEnd(input, dialect, start, end) {
-  this.FK = null;
+  this.FL = null;
   this.MG = null;
-  this.FL = 0;
-  this.FJ = 0;
-  this.FK = input;
+  this.FM = 0;
+  this.FK = 0;
+  this.FL = input;
   this.MG = dialect;
-  this.FL = start;
-  this.FJ = end;
+  this.FM = start;
+  this.FK = end;
   var result$macro$2 = (input !== null);
   var x1 = (result$macro$2 ? $ct_T2__O__O__(new $c_T2(), true, $m_sci_Nil$()) : $ct_T2__O__O__(new $c_T2(), false, $m_sci_Nil$().d($ct_sjsr_WrappedVarArgs__sjs_js_Array__(new $c_sjsr_WrappedVarArgs(), ["this.input is equal to null"]))));
   matchEnd8: {
@@ -95728,19 +95718,19 @@ function $h_s_meta_tokens_Token$Interpolation$SpliceEnd() {
 }
 $h_s_meta_tokens_Token$Interpolation$SpliceEnd.prototype = $p;
 $p.aN = (function() {
-  return this.FK;
+  return this.FL;
 });
 $p.aT = (function() {
   return this.MG;
 });
 $p.aH = (function() {
-  return this.FL;
+  return this.FM;
 });
 $p.a7 = (function() {
-  return this.FJ;
+  return this.FK;
 });
 $p.a4 = (function() {
-  return new $c_s_meta_inputs_Position$Range(this.FK, this.FL, this.FJ);
+  return new $c_s_meta_inputs_Position$Range(this.FL, this.FM, this.FK);
 });
 $p.n = (function() {
   return $m_s_meta_internal_prettyprinters_TokenToString$().b0(this);
@@ -95772,7 +95762,7 @@ $p.y = (function() {
 $p.E = (function(n) {
   switch (n) {
     case 0: {
-      return this.FK;
+      return this.FL;
       break;
     }
     case 1: {
@@ -95780,11 +95770,11 @@ $p.E = (function(n) {
       break;
     }
     case 2: {
-      return this.FL;
+      return this.FM;
       break;
     }
     case 3: {
-      return this.FJ;
+      return this.FK;
       break;
     }
     default: {
@@ -95810,14 +95800,14 @@ var $d_s_meta_tokens_Token$Interpolation$SpliceEnd = new $TypeData().i($c_s_meta
 }));
 /** @constructor */
 function $c_s_meta_tokens_Token$Interpolation$SpliceStart(input, dialect, start, end) {
-  this.FN = null;
+  this.FO = null;
   this.MH = null;
-  this.FO = 0;
-  this.FM = 0;
-  this.FN = input;
+  this.FP = 0;
+  this.FN = 0;
+  this.FO = input;
   this.MH = dialect;
-  this.FO = start;
-  this.FM = end;
+  this.FP = start;
+  this.FN = end;
   var result$macro$2 = (input !== null);
   var x1 = (result$macro$2 ? $ct_T2__O__O__(new $c_T2(), true, $m_sci_Nil$()) : $ct_T2__O__O__(new $c_T2(), false, $m_sci_Nil$().d($ct_sjsr_WrappedVarArgs__sjs_js_Array__(new $c_sjsr_WrappedVarArgs(), ["this.input is equal to null"]))));
   matchEnd8: {
@@ -95852,19 +95842,19 @@ function $h_s_meta_tokens_Token$Interpolation$SpliceStart() {
 }
 $h_s_meta_tokens_Token$Interpolation$SpliceStart.prototype = $p;
 $p.aN = (function() {
-  return this.FN;
+  return this.FO;
 });
 $p.aT = (function() {
   return this.MH;
 });
 $p.aH = (function() {
-  return this.FO;
+  return this.FP;
 });
 $p.a7 = (function() {
-  return this.FM;
+  return this.FN;
 });
 $p.a4 = (function() {
-  return new $c_s_meta_inputs_Position$Range(this.FN, this.FO, this.FM);
+  return new $c_s_meta_inputs_Position$Range(this.FO, this.FP, this.FN);
 });
 $p.n = (function() {
   return $m_s_meta_internal_prettyprinters_TokenToString$().b0(this);
@@ -95896,7 +95886,7 @@ $p.y = (function() {
 $p.E = (function(n) {
   switch (n) {
     case 0: {
-      return this.FN;
+      return this.FO;
       break;
     }
     case 1: {
@@ -95904,11 +95894,11 @@ $p.E = (function(n) {
       break;
     }
     case 2: {
-      return this.FO;
+      return this.FP;
       break;
     }
     case 3: {
-      return this.FM;
+      return this.FN;
       break;
     }
     default: {
@@ -95934,14 +95924,14 @@ var $d_s_meta_tokens_Token$Interpolation$SpliceStart = new $TypeData().i($c_s_me
 }));
 /** @constructor */
 function $c_s_meta_tokens_Token$Interpolation$Start(input, dialect, start, end) {
-  this.FQ = null;
+  this.FR = null;
   this.MI = null;
-  this.FR = 0;
-  this.FP = 0;
-  this.FQ = input;
+  this.FS = 0;
+  this.FQ = 0;
+  this.FR = input;
   this.MI = dialect;
-  this.FR = start;
-  this.FP = end;
+  this.FS = start;
+  this.FQ = end;
   var result$macro$2 = (input !== null);
   var x1 = (result$macro$2 ? $ct_T2__O__O__(new $c_T2(), true, $m_sci_Nil$()) : $ct_T2__O__O__(new $c_T2(), false, $m_sci_Nil$().d($ct_sjsr_WrappedVarArgs__sjs_js_Array__(new $c_sjsr_WrappedVarArgs(), ["this.input is equal to null"]))));
   matchEnd8: {
@@ -95976,19 +95966,19 @@ function $h_s_meta_tokens_Token$Interpolation$Start() {
 }
 $h_s_meta_tokens_Token$Interpolation$Start.prototype = $p;
 $p.aN = (function() {
-  return this.FQ;
+  return this.FR;
 });
 $p.aT = (function() {
   return this.MI;
 });
 $p.aH = (function() {
-  return this.FR;
+  return this.FS;
 });
 $p.a7 = (function() {
-  return this.FP;
+  return this.FQ;
 });
 $p.a4 = (function() {
-  return new $c_s_meta_inputs_Position$Range(this.FQ, this.FR, this.FP);
+  return new $c_s_meta_inputs_Position$Range(this.FR, this.FS, this.FQ);
 });
 $p.n = (function() {
   return $m_s_meta_internal_prettyprinters_TokenToString$().b0(this);
@@ -96020,7 +96010,7 @@ $p.y = (function() {
 $p.E = (function(n) {
   switch (n) {
     case 0: {
-      return this.FQ;
+      return this.FR;
       break;
     }
     case 1: {
@@ -96028,11 +96018,11 @@ $p.E = (function(n) {
       break;
     }
     case 2: {
-      return this.FR;
+      return this.FS;
       break;
     }
     case 3: {
-      return this.FP;
+      return this.FQ;
       break;
     }
     default: {
@@ -96194,14 +96184,14 @@ var $d_s_meta_tokens_Token$Unquote = new $TypeData().i($c_s_meta_tokens_Token$Un
 }));
 /** @constructor */
 function $c_s_meta_tokens_Token$Xml$End(input, dialect, start, end) {
-  this.H1 = null;
+  this.H2 = null;
   this.NM = null;
-  this.H2 = 0;
-  this.H0 = 0;
-  this.H1 = input;
+  this.H3 = 0;
+  this.H1 = 0;
+  this.H2 = input;
   this.NM = dialect;
-  this.H2 = start;
-  this.H0 = end;
+  this.H3 = start;
+  this.H1 = end;
   var result$macro$2 = (input !== null);
   var x1 = (result$macro$2 ? $ct_T2__O__O__(new $c_T2(), true, $m_sci_Nil$()) : $ct_T2__O__O__(new $c_T2(), false, $m_sci_Nil$().d($ct_sjsr_WrappedVarArgs__sjs_js_Array__(new $c_sjsr_WrappedVarArgs(), ["this.input is equal to null"]))));
   matchEnd8: {
@@ -96236,19 +96226,19 @@ function $h_s_meta_tokens_Token$Xml$End() {
 }
 $h_s_meta_tokens_Token$Xml$End.prototype = $p;
 $p.aN = (function() {
-  return this.H1;
+  return this.H2;
 });
 $p.aT = (function() {
   return this.NM;
 });
 $p.aH = (function() {
-  return this.H2;
+  return this.H3;
 });
 $p.a7 = (function() {
-  return this.H0;
+  return this.H1;
 });
 $p.a4 = (function() {
-  return new $c_s_meta_inputs_Position$Range(this.H1, this.H2, this.H0);
+  return new $c_s_meta_inputs_Position$Range(this.H2, this.H3, this.H1);
 });
 $p.n = (function() {
   return $m_s_meta_internal_prettyprinters_TokenToString$().b0(this);
@@ -96280,7 +96270,7 @@ $p.y = (function() {
 $p.E = (function(n) {
   switch (n) {
     case 0: {
-      return this.H1;
+      return this.H2;
       break;
     }
     case 1: {
@@ -96288,11 +96278,11 @@ $p.E = (function(n) {
       break;
     }
     case 2: {
-      return this.H2;
+      return this.H3;
       break;
     }
     case 3: {
-      return this.H0;
+      return this.H1;
       break;
     }
     default: {
@@ -96318,16 +96308,16 @@ var $d_s_meta_tokens_Token$Xml$End = new $TypeData().i($c_s_meta_tokens_Token$Xm
 }));
 /** @constructor */
 function $c_s_meta_tokens_Token$Xml$Part(input, dialect, start, end, value) {
-  this.H4 = null;
+  this.H5 = null;
   this.NN = null;
-  this.H5 = 0;
-  this.H3 = 0;
-  this.H6 = null;
-  this.H4 = input;
+  this.H6 = 0;
+  this.H4 = 0;
+  this.H7 = null;
+  this.H5 = input;
   this.NN = dialect;
-  this.H5 = start;
-  this.H3 = end;
-  this.H6 = value;
+  this.H6 = start;
+  this.H4 = end;
+  this.H7 = value;
   var result$macro$2 = (input !== null);
   var x1 = (result$macro$2 ? $ct_T2__O__O__(new $c_T2(), true, $m_sci_Nil$()) : $ct_T2__O__O__(new $c_T2(), false, $m_sci_Nil$().d($ct_sjsr_WrappedVarArgs__sjs_js_Array__(new $c_sjsr_WrappedVarArgs(), ["this.input is equal to null"]))));
   matchEnd8: {
@@ -96375,19 +96365,19 @@ function $h_s_meta_tokens_Token$Xml$Part() {
 }
 $h_s_meta_tokens_Token$Xml$Part.prototype = $p;
 $p.aN = (function() {
-  return this.H4;
+  return this.H5;
 });
 $p.aT = (function() {
   return this.NN;
 });
 $p.aH = (function() {
-  return this.H5;
+  return this.H6;
 });
 $p.a7 = (function() {
-  return this.H3;
+  return this.H4;
 });
 $p.a4 = (function() {
-  return new $c_s_meta_inputs_Position$Range(this.H4, this.H5, this.H3);
+  return new $c_s_meta_inputs_Position$Range(this.H5, this.H6, this.H4);
 });
 $p.n = (function() {
   return $m_s_meta_internal_prettyprinters_TokenToString$().b0(this);
@@ -96419,7 +96409,7 @@ $p.y = (function() {
 $p.E = (function(n) {
   switch (n) {
     case 0: {
-      return this.H4;
+      return this.H5;
       break;
     }
     case 1: {
@@ -96427,15 +96417,15 @@ $p.E = (function(n) {
       break;
     }
     case 2: {
-      return this.H5;
+      return this.H6;
       break;
     }
     case 3: {
-      return this.H3;
+      return this.H4;
       break;
     }
     case 4: {
-      return this.H6;
+      return this.H7;
       break;
     }
     default: {
@@ -96461,14 +96451,14 @@ var $d_s_meta_tokens_Token$Xml$Part = new $TypeData().i($c_s_meta_tokens_Token$X
 }));
 /** @constructor */
 function $c_s_meta_tokens_Token$Xml$SpliceEnd(input, dialect, start, end) {
-  this.H8 = null;
+  this.H9 = null;
   this.NO = null;
-  this.H9 = 0;
-  this.H7 = 0;
-  this.H8 = input;
+  this.Ha = 0;
+  this.H8 = 0;
+  this.H9 = input;
   this.NO = dialect;
-  this.H9 = start;
-  this.H7 = end;
+  this.Ha = start;
+  this.H8 = end;
   var result$macro$2 = (input !== null);
   var x1 = (result$macro$2 ? $ct_T2__O__O__(new $c_T2(), true, $m_sci_Nil$()) : $ct_T2__O__O__(new $c_T2(), false, $m_sci_Nil$().d($ct_sjsr_WrappedVarArgs__sjs_js_Array__(new $c_sjsr_WrappedVarArgs(), ["this.input is equal to null"]))));
   matchEnd8: {
@@ -96503,19 +96493,19 @@ function $h_s_meta_tokens_Token$Xml$SpliceEnd() {
 }
 $h_s_meta_tokens_Token$Xml$SpliceEnd.prototype = $p;
 $p.aN = (function() {
-  return this.H8;
+  return this.H9;
 });
 $p.aT = (function() {
   return this.NO;
 });
 $p.aH = (function() {
-  return this.H9;
+  return this.Ha;
 });
 $p.a7 = (function() {
-  return this.H7;
+  return this.H8;
 });
 $p.a4 = (function() {
-  return new $c_s_meta_inputs_Position$Range(this.H8, this.H9, this.H7);
+  return new $c_s_meta_inputs_Position$Range(this.H9, this.Ha, this.H8);
 });
 $p.n = (function() {
   return $m_s_meta_internal_prettyprinters_TokenToString$().b0(this);
@@ -96547,7 +96537,7 @@ $p.y = (function() {
 $p.E = (function(n) {
   switch (n) {
     case 0: {
-      return this.H8;
+      return this.H9;
       break;
     }
     case 1: {
@@ -96555,11 +96545,11 @@ $p.E = (function(n) {
       break;
     }
     case 2: {
-      return this.H9;
+      return this.Ha;
       break;
     }
     case 3: {
-      return this.H7;
+      return this.H8;
       break;
     }
     default: {
@@ -96585,14 +96575,14 @@ var $d_s_meta_tokens_Token$Xml$SpliceEnd = new $TypeData().i($c_s_meta_tokens_To
 }));
 /** @constructor */
 function $c_s_meta_tokens_Token$Xml$SpliceStart(input, dialect, start, end) {
-  this.Hb = null;
+  this.Hc = null;
   this.NP = null;
-  this.Hc = 0;
-  this.Ha = 0;
-  this.Hb = input;
+  this.Hd = 0;
+  this.Hb = 0;
+  this.Hc = input;
   this.NP = dialect;
-  this.Hc = start;
-  this.Ha = end;
+  this.Hd = start;
+  this.Hb = end;
   var result$macro$2 = (input !== null);
   var x1 = (result$macro$2 ? $ct_T2__O__O__(new $c_T2(), true, $m_sci_Nil$()) : $ct_T2__O__O__(new $c_T2(), false, $m_sci_Nil$().d($ct_sjsr_WrappedVarArgs__sjs_js_Array__(new $c_sjsr_WrappedVarArgs(), ["this.input is equal to null"]))));
   matchEnd8: {
@@ -96627,19 +96617,19 @@ function $h_s_meta_tokens_Token$Xml$SpliceStart() {
 }
 $h_s_meta_tokens_Token$Xml$SpliceStart.prototype = $p;
 $p.aN = (function() {
-  return this.Hb;
+  return this.Hc;
 });
 $p.aT = (function() {
   return this.NP;
 });
 $p.aH = (function() {
-  return this.Hc;
+  return this.Hd;
 });
 $p.a7 = (function() {
-  return this.Ha;
+  return this.Hb;
 });
 $p.a4 = (function() {
-  return new $c_s_meta_inputs_Position$Range(this.Hb, this.Hc, this.Ha);
+  return new $c_s_meta_inputs_Position$Range(this.Hc, this.Hd, this.Hb);
 });
 $p.n = (function() {
   return $m_s_meta_internal_prettyprinters_TokenToString$().b0(this);
@@ -96671,7 +96661,7 @@ $p.y = (function() {
 $p.E = (function(n) {
   switch (n) {
     case 0: {
-      return this.Hb;
+      return this.Hc;
       break;
     }
     case 1: {
@@ -96679,11 +96669,11 @@ $p.E = (function(n) {
       break;
     }
     case 2: {
-      return this.Hc;
+      return this.Hd;
       break;
     }
     case 3: {
-      return this.Ha;
+      return this.Hb;
       break;
     }
     default: {
@@ -96709,14 +96699,14 @@ var $d_s_meta_tokens_Token$Xml$SpliceStart = new $TypeData().i($c_s_meta_tokens_
 }));
 /** @constructor */
 function $c_s_meta_tokens_Token$Xml$Start(input, dialect, start, end) {
-  this.He = null;
+  this.Hf = null;
   this.NQ = null;
-  this.Hf = 0;
-  this.Hd = 0;
-  this.He = input;
+  this.Hg = 0;
+  this.He = 0;
+  this.Hf = input;
   this.NQ = dialect;
-  this.Hf = start;
-  this.Hd = end;
+  this.Hg = start;
+  this.He = end;
   var result$macro$2 = (input !== null);
   var x1 = (result$macro$2 ? $ct_T2__O__O__(new $c_T2(), true, $m_sci_Nil$()) : $ct_T2__O__O__(new $c_T2(), false, $m_sci_Nil$().d($ct_sjsr_WrappedVarArgs__sjs_js_Array__(new $c_sjsr_WrappedVarArgs(), ["this.input is equal to null"]))));
   matchEnd8: {
@@ -96751,19 +96741,19 @@ function $h_s_meta_tokens_Token$Xml$Start() {
 }
 $h_s_meta_tokens_Token$Xml$Start.prototype = $p;
 $p.aN = (function() {
-  return this.He;
+  return this.Hf;
 });
 $p.aT = (function() {
   return this.NQ;
 });
 $p.aH = (function() {
-  return this.Hf;
+  return this.Hg;
 });
 $p.a7 = (function() {
-  return this.Hd;
+  return this.He;
 });
 $p.a4 = (function() {
-  return new $c_s_meta_inputs_Position$Range(this.He, this.Hf, this.Hd);
+  return new $c_s_meta_inputs_Position$Range(this.Hf, this.Hg, this.He);
 });
 $p.n = (function() {
   return $m_s_meta_internal_prettyprinters_TokenToString$().b0(this);
@@ -96795,7 +96785,7 @@ $p.y = (function() {
 $p.E = (function(n) {
   switch (n) {
     case 0: {
-      return this.He;
+      return this.Hf;
       break;
     }
     case 1: {
@@ -96803,11 +96793,11 @@ $p.E = (function(n) {
       break;
     }
     case 2: {
-      return this.Hf;
+      return this.Hg;
       break;
     }
     case 3: {
-      return this.Hd;
+      return this.He;
       break;
     }
     default: {
@@ -98509,7 +98499,7 @@ $p.z = (function() {
 $p.fJ = (function() {
   return $m_sci_Nil$().d($ct_sjsr_WrappedVarArgs__sjs_js_Array__(new $c_sjsr_WrappedVarArgs(), ["Term", "Pat", "Type"]));
 });
-$p.fL = (function() {
+$p.fM = (function() {
   return 6.0;
 });
 $p.D = (function() {
@@ -98560,7 +98550,7 @@ $p.z = (function() {
 $p.fJ = (function() {
   return $m_sci_Nil$().d($ct_sjsr_WrappedVarArgs__sjs_js_Array__(new $c_sjsr_WrappedVarArgs(), ["Type", "Term", "Pat"]));
 });
-$p.fL = (function() {
+$p.fM = (function() {
   return 6.0;
 });
 $p.D = (function() {
@@ -98598,15 +98588,15 @@ function $m_s_meta_internal_prettyprinters_TreeSyntax$SyntaxInstances$SyntacticG
 }
 /** @constructor */
 function $c_s_meta_tokens_Token$Comment(input, dialect, start, end, value) {
-  this.EP = null;
+  this.EQ = null;
   this.Ml = null;
-  this.EQ = 0;
-  this.EO = 0;
+  this.ER = 0;
+  this.EP = 0;
   this.yQ = null;
-  this.EP = input;
+  this.EQ = input;
   this.Ml = dialect;
-  this.EQ = start;
-  this.EO = end;
+  this.ER = start;
+  this.EP = end;
   this.yQ = value;
   var result$macro$2 = (input !== null);
   var x1 = (result$macro$2 ? $ct_T2__O__O__(new $c_T2(), true, $m_sci_Nil$()) : $ct_T2__O__O__(new $c_T2(), false, $m_sci_Nil$().d($ct_sjsr_WrappedVarArgs__sjs_js_Array__(new $c_sjsr_WrappedVarArgs(), ["this.input is equal to null"]))));
@@ -98655,19 +98645,19 @@ function $h_s_meta_tokens_Token$Comment() {
 }
 $h_s_meta_tokens_Token$Comment.prototype = $p;
 $p.aN = (function() {
-  return this.EP;
+  return this.EQ;
 });
 $p.aT = (function() {
   return this.Ml;
 });
 $p.aH = (function() {
-  return this.EQ;
+  return this.ER;
 });
 $p.a7 = (function() {
-  return this.EO;
+  return this.EP;
 });
 $p.a4 = (function() {
-  return new $c_s_meta_inputs_Position$Range(this.EP, this.EQ, this.EO);
+  return new $c_s_meta_inputs_Position$Range(this.EQ, this.ER, this.EP);
 });
 $p.n = (function() {
   return $m_s_meta_internal_prettyprinters_TokenToString$().b0(this);
@@ -98699,7 +98689,7 @@ $p.y = (function() {
 $p.E = (function(n) {
   switch (n) {
     case 0: {
-      return this.EP;
+      return this.EQ;
       break;
     }
     case 1: {
@@ -98707,11 +98697,11 @@ $p.E = (function(n) {
       break;
     }
     case 2: {
-      return this.EQ;
+      return this.ER;
       break;
     }
     case 3: {
-      return this.EO;
+      return this.EP;
       break;
     }
     case 4: {
@@ -98754,10 +98744,10 @@ function $isArrayOf_s_meta_tokens_Token$Constant(obj, depth) {
 }
 /** @constructor */
 function $c_s_meta_tokens_Token$KwCase(input, dialect, start) {
-  this.FT = null;
+  this.FU = null;
   this.MK = null;
   this.yX = 0;
-  this.FT = input;
+  this.FU = input;
   this.MK = dialect;
   this.yX = start;
   var result$macro$2 = (input !== null);
@@ -98794,7 +98784,7 @@ function $h_s_meta_tokens_Token$KwCase() {
 }
 $h_s_meta_tokens_Token$KwCase.prototype = $p;
 $p.aN = (function() {
-  return this.FT;
+  return this.FU;
 });
 $p.aT = (function() {
   return this.MK;
@@ -98803,7 +98793,7 @@ $p.aH = (function() {
   return this.yX;
 });
 $p.a4 = (function() {
-  return new $c_s_meta_inputs_Position$Range(this.FT, this.yX, this.a7());
+  return new $c_s_meta_inputs_Position$Range(this.FU, this.yX, this.a7());
 });
 $p.n = (function() {
   return $m_s_meta_internal_prettyprinters_TokenToString$().b0(this);
@@ -98838,7 +98828,7 @@ $p.y = (function() {
 $p.E = (function(n) {
   switch (n) {
     case 0: {
-      return this.FT;
+      return this.FU;
       break;
     }
     case 1: {
@@ -98873,10 +98863,10 @@ var $d_s_meta_tokens_Token$KwCase = new $TypeData().i($c_s_meta_tokens_Token$KwC
 }));
 /** @constructor */
 function $c_s_meta_tokens_Token$KwCatch(input, dialect, start) {
-  this.FU = null;
+  this.FV = null;
   this.ML = null;
   this.yY = 0;
-  this.FU = input;
+  this.FV = input;
   this.ML = dialect;
   this.yY = start;
   var result$macro$2 = (input !== null);
@@ -98913,7 +98903,7 @@ function $h_s_meta_tokens_Token$KwCatch() {
 }
 $h_s_meta_tokens_Token$KwCatch.prototype = $p;
 $p.aN = (function() {
-  return this.FU;
+  return this.FV;
 });
 $p.aT = (function() {
   return this.ML;
@@ -98922,7 +98912,7 @@ $p.aH = (function() {
   return this.yY;
 });
 $p.a4 = (function() {
-  return new $c_s_meta_inputs_Position$Range(this.FU, this.yY, this.a7());
+  return new $c_s_meta_inputs_Position$Range(this.FV, this.yY, this.a7());
 });
 $p.n = (function() {
   return $m_s_meta_internal_prettyprinters_TokenToString$().b0(this);
@@ -98957,7 +98947,7 @@ $p.y = (function() {
 $p.E = (function(n) {
   switch (n) {
     case 0: {
-      return this.FU;
+      return this.FV;
       break;
     }
     case 1: {
@@ -98992,10 +98982,10 @@ var $d_s_meta_tokens_Token$KwCatch = new $TypeData().i($c_s_meta_tokens_Token$Kw
 }));
 /** @constructor */
 function $c_s_meta_tokens_Token$KwClass(input, dialect, start) {
-  this.FV = null;
+  this.FW = null;
   this.MM = null;
   this.yZ = 0;
-  this.FV = input;
+  this.FW = input;
   this.MM = dialect;
   this.yZ = start;
   var result$macro$2 = (input !== null);
@@ -99032,7 +99022,7 @@ function $h_s_meta_tokens_Token$KwClass() {
 }
 $h_s_meta_tokens_Token$KwClass.prototype = $p;
 $p.aN = (function() {
-  return this.FV;
+  return this.FW;
 });
 $p.aT = (function() {
   return this.MM;
@@ -99041,7 +99031,7 @@ $p.aH = (function() {
   return this.yZ;
 });
 $p.a4 = (function() {
-  return new $c_s_meta_inputs_Position$Range(this.FV, this.yZ, this.a7());
+  return new $c_s_meta_inputs_Position$Range(this.FW, this.yZ, this.a7());
 });
 $p.n = (function() {
   return $m_s_meta_internal_prettyprinters_TokenToString$().b0(this);
@@ -99076,7 +99066,7 @@ $p.y = (function() {
 $p.E = (function(n) {
   switch (n) {
     case 0: {
-      return this.FV;
+      return this.FW;
       break;
     }
     case 1: {
@@ -99111,10 +99101,10 @@ var $d_s_meta_tokens_Token$KwClass = new $TypeData().i($c_s_meta_tokens_Token$Kw
 }));
 /** @constructor */
 function $c_s_meta_tokens_Token$KwDef(input, dialect, start) {
-  this.FW = null;
+  this.FX = null;
   this.MN = null;
   this.z0 = 0;
-  this.FW = input;
+  this.FX = input;
   this.MN = dialect;
   this.z0 = start;
   var result$macro$2 = (input !== null);
@@ -99151,7 +99141,7 @@ function $h_s_meta_tokens_Token$KwDef() {
 }
 $h_s_meta_tokens_Token$KwDef.prototype = $p;
 $p.aN = (function() {
-  return this.FW;
+  return this.FX;
 });
 $p.aT = (function() {
   return this.MN;
@@ -99160,7 +99150,7 @@ $p.aH = (function() {
   return this.z0;
 });
 $p.a4 = (function() {
-  return new $c_s_meta_inputs_Position$Range(this.FW, this.z0, this.a7());
+  return new $c_s_meta_inputs_Position$Range(this.FX, this.z0, this.a7());
 });
 $p.n = (function() {
   return $m_s_meta_internal_prettyprinters_TokenToString$().b0(this);
@@ -99195,7 +99185,7 @@ $p.y = (function() {
 $p.E = (function(n) {
   switch (n) {
     case 0: {
-      return this.FW;
+      return this.FX;
       break;
     }
     case 1: {
@@ -99230,10 +99220,10 @@ var $d_s_meta_tokens_Token$KwDef = new $TypeData().i($c_s_meta_tokens_Token$KwDe
 }));
 /** @constructor */
 function $c_s_meta_tokens_Token$KwDo(input, dialect, start) {
-  this.FX = null;
+  this.FY = null;
   this.MO = null;
   this.z1 = 0;
-  this.FX = input;
+  this.FY = input;
   this.MO = dialect;
   this.z1 = start;
   var result$macro$2 = (input !== null);
@@ -99270,7 +99260,7 @@ function $h_s_meta_tokens_Token$KwDo() {
 }
 $h_s_meta_tokens_Token$KwDo.prototype = $p;
 $p.aN = (function() {
-  return this.FX;
+  return this.FY;
 });
 $p.aT = (function() {
   return this.MO;
@@ -99279,7 +99269,7 @@ $p.aH = (function() {
   return this.z1;
 });
 $p.a4 = (function() {
-  return new $c_s_meta_inputs_Position$Range(this.FX, this.z1, this.a7());
+  return new $c_s_meta_inputs_Position$Range(this.FY, this.z1, this.a7());
 });
 $p.n = (function() {
   return $m_s_meta_internal_prettyprinters_TokenToString$().b0(this);
@@ -99314,7 +99304,7 @@ $p.y = (function() {
 $p.E = (function(n) {
   switch (n) {
     case 0: {
-      return this.FX;
+      return this.FY;
       break;
     }
     case 1: {
@@ -99349,10 +99339,10 @@ var $d_s_meta_tokens_Token$KwDo = new $TypeData().i($c_s_meta_tokens_Token$KwDo,
 }));
 /** @constructor */
 function $c_s_meta_tokens_Token$KwElse(input, dialect, start) {
-  this.FY = null;
+  this.FZ = null;
   this.MP = null;
   this.z2 = 0;
-  this.FY = input;
+  this.FZ = input;
   this.MP = dialect;
   this.z2 = start;
   var result$macro$2 = (input !== null);
@@ -99389,7 +99379,7 @@ function $h_s_meta_tokens_Token$KwElse() {
 }
 $h_s_meta_tokens_Token$KwElse.prototype = $p;
 $p.aN = (function() {
-  return this.FY;
+  return this.FZ;
 });
 $p.aT = (function() {
   return this.MP;
@@ -99398,7 +99388,7 @@ $p.aH = (function() {
   return this.z2;
 });
 $p.a4 = (function() {
-  return new $c_s_meta_inputs_Position$Range(this.FY, this.z2, this.a7());
+  return new $c_s_meta_inputs_Position$Range(this.FZ, this.z2, this.a7());
 });
 $p.n = (function() {
   return $m_s_meta_internal_prettyprinters_TokenToString$().b0(this);
@@ -99433,7 +99423,7 @@ $p.y = (function() {
 $p.E = (function(n) {
   switch (n) {
     case 0: {
-      return this.FY;
+      return this.FZ;
       break;
     }
     case 1: {
@@ -99468,10 +99458,10 @@ var $d_s_meta_tokens_Token$KwElse = new $TypeData().i($c_s_meta_tokens_Token$KwE
 }));
 /** @constructor */
 function $c_s_meta_tokens_Token$KwEnum(input, dialect, start) {
-  this.FZ = null;
+  this.G0 = null;
   this.MQ = null;
   this.z3 = 0;
-  this.FZ = input;
+  this.G0 = input;
   this.MQ = dialect;
   this.z3 = start;
   var result$macro$2 = (input !== null);
@@ -99508,7 +99498,7 @@ function $h_s_meta_tokens_Token$KwEnum() {
 }
 $h_s_meta_tokens_Token$KwEnum.prototype = $p;
 $p.aN = (function() {
-  return this.FZ;
+  return this.G0;
 });
 $p.aT = (function() {
   return this.MQ;
@@ -99517,7 +99507,7 @@ $p.aH = (function() {
   return this.z3;
 });
 $p.a4 = (function() {
-  return new $c_s_meta_inputs_Position$Range(this.FZ, this.z3, this.a7());
+  return new $c_s_meta_inputs_Position$Range(this.G0, this.z3, this.a7());
 });
 $p.n = (function() {
   return $m_s_meta_internal_prettyprinters_TokenToString$().b0(this);
@@ -99552,7 +99542,7 @@ $p.y = (function() {
 $p.E = (function(n) {
   switch (n) {
     case 0: {
-      return this.FZ;
+      return this.G0;
       break;
     }
     case 1: {
@@ -99587,10 +99577,10 @@ var $d_s_meta_tokens_Token$KwEnum = new $TypeData().i($c_s_meta_tokens_Token$KwE
 }));
 /** @constructor */
 function $c_s_meta_tokens_Token$KwExport(input, dialect, start) {
-  this.G0 = null;
+  this.G1 = null;
   this.MR = null;
   this.z4 = 0;
-  this.G0 = input;
+  this.G1 = input;
   this.MR = dialect;
   this.z4 = start;
   var result$macro$2 = (input !== null);
@@ -99627,7 +99617,7 @@ function $h_s_meta_tokens_Token$KwExport() {
 }
 $h_s_meta_tokens_Token$KwExport.prototype = $p;
 $p.aN = (function() {
-  return this.G0;
+  return this.G1;
 });
 $p.aT = (function() {
   return this.MR;
@@ -99636,7 +99626,7 @@ $p.aH = (function() {
   return this.z4;
 });
 $p.a4 = (function() {
-  return new $c_s_meta_inputs_Position$Range(this.G0, this.z4, this.a7());
+  return new $c_s_meta_inputs_Position$Range(this.G1, this.z4, this.a7());
 });
 $p.n = (function() {
   return $m_s_meta_internal_prettyprinters_TokenToString$().b0(this);
@@ -99671,7 +99661,7 @@ $p.y = (function() {
 $p.E = (function(n) {
   switch (n) {
     case 0: {
-      return this.G0;
+      return this.G1;
       break;
     }
     case 1: {
@@ -99706,10 +99696,10 @@ var $d_s_meta_tokens_Token$KwExport = new $TypeData().i($c_s_meta_tokens_Token$K
 }));
 /** @constructor */
 function $c_s_meta_tokens_Token$KwExtends(input, dialect, start) {
-  this.G1 = null;
+  this.G2 = null;
   this.MS = null;
   this.z5 = 0;
-  this.G1 = input;
+  this.G2 = input;
   this.MS = dialect;
   this.z5 = start;
   var result$macro$2 = (input !== null);
@@ -99746,7 +99736,7 @@ function $h_s_meta_tokens_Token$KwExtends() {
 }
 $h_s_meta_tokens_Token$KwExtends.prototype = $p;
 $p.aN = (function() {
-  return this.G1;
+  return this.G2;
 });
 $p.aT = (function() {
   return this.MS;
@@ -99755,7 +99745,7 @@ $p.aH = (function() {
   return this.z5;
 });
 $p.a4 = (function() {
-  return new $c_s_meta_inputs_Position$Range(this.G1, this.z5, this.a7());
+  return new $c_s_meta_inputs_Position$Range(this.G2, this.z5, this.a7());
 });
 $p.n = (function() {
   return $m_s_meta_internal_prettyprinters_TokenToString$().b0(this);
@@ -99790,7 +99780,7 @@ $p.y = (function() {
 $p.E = (function(n) {
   switch (n) {
     case 0: {
-      return this.G1;
+      return this.G2;
       break;
     }
     case 1: {
@@ -99825,10 +99815,10 @@ var $d_s_meta_tokens_Token$KwExtends = new $TypeData().i($c_s_meta_tokens_Token$
 }));
 /** @constructor */
 function $c_s_meta_tokens_Token$KwFalse(input, dialect, start) {
-  this.G2 = null;
+  this.G3 = null;
   this.MT = null;
   this.z6 = 0;
-  this.G2 = input;
+  this.G3 = input;
   this.MT = dialect;
   this.z6 = start;
   var result$macro$2 = (input !== null);
@@ -99865,7 +99855,7 @@ function $h_s_meta_tokens_Token$KwFalse() {
 }
 $h_s_meta_tokens_Token$KwFalse.prototype = $p;
 $p.aN = (function() {
-  return this.G2;
+  return this.G3;
 });
 $p.aT = (function() {
   return this.MT;
@@ -99874,7 +99864,7 @@ $p.aH = (function() {
   return this.z6;
 });
 $p.a4 = (function() {
-  return new $c_s_meta_inputs_Position$Range(this.G2, this.z6, this.a7());
+  return new $c_s_meta_inputs_Position$Range(this.G3, this.z6, this.a7());
 });
 $p.n = (function() {
   return $m_s_meta_internal_prettyprinters_TokenToString$().b0(this);
@@ -99909,7 +99899,7 @@ $p.y = (function() {
 $p.E = (function(n) {
   switch (n) {
     case 0: {
-      return this.G2;
+      return this.G3;
       break;
     }
     case 1: {
@@ -99944,10 +99934,10 @@ var $d_s_meta_tokens_Token$KwFalse = new $TypeData().i($c_s_meta_tokens_Token$Kw
 }));
 /** @constructor */
 function $c_s_meta_tokens_Token$KwFinally(input, dialect, start) {
-  this.G4 = null;
+  this.G5 = null;
   this.MV = null;
   this.z8 = 0;
-  this.G4 = input;
+  this.G5 = input;
   this.MV = dialect;
   this.z8 = start;
   var result$macro$2 = (input !== null);
@@ -99984,7 +99974,7 @@ function $h_s_meta_tokens_Token$KwFinally() {
 }
 $h_s_meta_tokens_Token$KwFinally.prototype = $p;
 $p.aN = (function() {
-  return this.G4;
+  return this.G5;
 });
 $p.aT = (function() {
   return this.MV;
@@ -99993,7 +99983,7 @@ $p.aH = (function() {
   return this.z8;
 });
 $p.a4 = (function() {
-  return new $c_s_meta_inputs_Position$Range(this.G4, this.z8, this.a7());
+  return new $c_s_meta_inputs_Position$Range(this.G5, this.z8, this.a7());
 });
 $p.n = (function() {
   return $m_s_meta_internal_prettyprinters_TokenToString$().b0(this);
@@ -100028,7 +100018,7 @@ $p.y = (function() {
 $p.E = (function(n) {
   switch (n) {
     case 0: {
-      return this.G4;
+      return this.G5;
       break;
     }
     case 1: {
@@ -100063,10 +100053,10 @@ var $d_s_meta_tokens_Token$KwFinally = new $TypeData().i($c_s_meta_tokens_Token$
 }));
 /** @constructor */
 function $c_s_meta_tokens_Token$KwFor(input, dialect, start) {
-  this.G5 = null;
+  this.G6 = null;
   this.MW = null;
   this.z9 = 0;
-  this.G5 = input;
+  this.G6 = input;
   this.MW = dialect;
   this.z9 = start;
   var result$macro$2 = (input !== null);
@@ -100103,7 +100093,7 @@ function $h_s_meta_tokens_Token$KwFor() {
 }
 $h_s_meta_tokens_Token$KwFor.prototype = $p;
 $p.aN = (function() {
-  return this.G5;
+  return this.G6;
 });
 $p.aT = (function() {
   return this.MW;
@@ -100112,7 +100102,7 @@ $p.aH = (function() {
   return this.z9;
 });
 $p.a4 = (function() {
-  return new $c_s_meta_inputs_Position$Range(this.G5, this.z9, this.a7());
+  return new $c_s_meta_inputs_Position$Range(this.G6, this.z9, this.a7());
 });
 $p.n = (function() {
   return $m_s_meta_internal_prettyprinters_TokenToString$().b0(this);
@@ -100147,7 +100137,7 @@ $p.y = (function() {
 $p.E = (function(n) {
   switch (n) {
     case 0: {
-      return this.G5;
+      return this.G6;
       break;
     }
     case 1: {
@@ -100182,10 +100172,10 @@ var $d_s_meta_tokens_Token$KwFor = new $TypeData().i($c_s_meta_tokens_Token$KwFo
 }));
 /** @constructor */
 function $c_s_meta_tokens_Token$KwForsome(input, dialect, start) {
-  this.G6 = null;
+  this.G7 = null;
   this.MX = null;
   this.za = 0;
-  this.G6 = input;
+  this.G7 = input;
   this.MX = dialect;
   this.za = start;
   var result$macro$2 = (input !== null);
@@ -100222,7 +100212,7 @@ function $h_s_meta_tokens_Token$KwForsome() {
 }
 $h_s_meta_tokens_Token$KwForsome.prototype = $p;
 $p.aN = (function() {
-  return this.G6;
+  return this.G7;
 });
 $p.aT = (function() {
   return this.MX;
@@ -100231,7 +100221,7 @@ $p.aH = (function() {
   return this.za;
 });
 $p.a4 = (function() {
-  return new $c_s_meta_inputs_Position$Range(this.G6, this.za, this.a7());
+  return new $c_s_meta_inputs_Position$Range(this.G7, this.za, this.a7());
 });
 $p.n = (function() {
   return $m_s_meta_internal_prettyprinters_TokenToString$().b0(this);
@@ -100266,7 +100256,7 @@ $p.y = (function() {
 $p.E = (function(n) {
   switch (n) {
     case 0: {
-      return this.G6;
+      return this.G7;
       break;
     }
     case 1: {
@@ -100301,10 +100291,10 @@ var $d_s_meta_tokens_Token$KwForsome = new $TypeData().i($c_s_meta_tokens_Token$
 }));
 /** @constructor */
 function $c_s_meta_tokens_Token$KwGiven(input, dialect, start) {
-  this.G7 = null;
+  this.G8 = null;
   this.MY = null;
   this.zb = 0;
-  this.G7 = input;
+  this.G8 = input;
   this.MY = dialect;
   this.zb = start;
   var result$macro$2 = (input !== null);
@@ -100341,7 +100331,7 @@ function $h_s_meta_tokens_Token$KwGiven() {
 }
 $h_s_meta_tokens_Token$KwGiven.prototype = $p;
 $p.aN = (function() {
-  return this.G7;
+  return this.G8;
 });
 $p.aT = (function() {
   return this.MY;
@@ -100350,7 +100340,7 @@ $p.aH = (function() {
   return this.zb;
 });
 $p.a4 = (function() {
-  return new $c_s_meta_inputs_Position$Range(this.G7, this.zb, this.a7());
+  return new $c_s_meta_inputs_Position$Range(this.G8, this.zb, this.a7());
 });
 $p.n = (function() {
   return $m_s_meta_internal_prettyprinters_TokenToString$().b0(this);
@@ -100385,7 +100375,7 @@ $p.y = (function() {
 $p.E = (function(n) {
   switch (n) {
     case 0: {
-      return this.G7;
+      return this.G8;
       break;
     }
     case 1: {
@@ -100420,10 +100410,10 @@ var $d_s_meta_tokens_Token$KwGiven = new $TypeData().i($c_s_meta_tokens_Token$Kw
 }));
 /** @constructor */
 function $c_s_meta_tokens_Token$KwIf(input, dialect, start) {
-  this.G8 = null;
+  this.G9 = null;
   this.MZ = null;
   this.zc = 0;
-  this.G8 = input;
+  this.G9 = input;
   this.MZ = dialect;
   this.zc = start;
   var result$macro$2 = (input !== null);
@@ -100460,7 +100450,7 @@ function $h_s_meta_tokens_Token$KwIf() {
 }
 $h_s_meta_tokens_Token$KwIf.prototype = $p;
 $p.aN = (function() {
-  return this.G8;
+  return this.G9;
 });
 $p.aT = (function() {
   return this.MZ;
@@ -100469,7 +100459,7 @@ $p.aH = (function() {
   return this.zc;
 });
 $p.a4 = (function() {
-  return new $c_s_meta_inputs_Position$Range(this.G8, this.zc, this.a7());
+  return new $c_s_meta_inputs_Position$Range(this.G9, this.zc, this.a7());
 });
 $p.n = (function() {
   return $m_s_meta_internal_prettyprinters_TokenToString$().b0(this);
@@ -100504,7 +100494,7 @@ $p.y = (function() {
 $p.E = (function(n) {
   switch (n) {
     case 0: {
-      return this.G8;
+      return this.G9;
       break;
     }
     case 1: {
@@ -100539,10 +100529,10 @@ var $d_s_meta_tokens_Token$KwIf = new $TypeData().i($c_s_meta_tokens_Token$KwIf,
 }));
 /** @constructor */
 function $c_s_meta_tokens_Token$KwImport(input, dialect, start) {
-  this.Ga = null;
+  this.Gb = null;
   this.N1 = null;
   this.ze = 0;
-  this.Ga = input;
+  this.Gb = input;
   this.N1 = dialect;
   this.ze = start;
   var result$macro$2 = (input !== null);
@@ -100579,7 +100569,7 @@ function $h_s_meta_tokens_Token$KwImport() {
 }
 $h_s_meta_tokens_Token$KwImport.prototype = $p;
 $p.aN = (function() {
-  return this.Ga;
+  return this.Gb;
 });
 $p.aT = (function() {
   return this.N1;
@@ -100588,7 +100578,7 @@ $p.aH = (function() {
   return this.ze;
 });
 $p.a4 = (function() {
-  return new $c_s_meta_inputs_Position$Range(this.Ga, this.ze, this.a7());
+  return new $c_s_meta_inputs_Position$Range(this.Gb, this.ze, this.a7());
 });
 $p.n = (function() {
   return $m_s_meta_internal_prettyprinters_TokenToString$().b0(this);
@@ -100623,7 +100613,7 @@ $p.y = (function() {
 $p.E = (function(n) {
   switch (n) {
     case 0: {
-      return this.Ga;
+      return this.Gb;
       break;
     }
     case 1: {
@@ -100658,10 +100648,10 @@ var $d_s_meta_tokens_Token$KwImport = new $TypeData().i($c_s_meta_tokens_Token$K
 }));
 /** @constructor */
 function $c_s_meta_tokens_Token$KwMacro(input, dialect, start) {
-  this.Gc = null;
+  this.Gd = null;
   this.N3 = null;
   this.zg = 0;
-  this.Gc = input;
+  this.Gd = input;
   this.N3 = dialect;
   this.zg = start;
   var result$macro$2 = (input !== null);
@@ -100698,7 +100688,7 @@ function $h_s_meta_tokens_Token$KwMacro() {
 }
 $h_s_meta_tokens_Token$KwMacro.prototype = $p;
 $p.aN = (function() {
-  return this.Gc;
+  return this.Gd;
 });
 $p.aT = (function() {
   return this.N3;
@@ -100707,7 +100697,7 @@ $p.aH = (function() {
   return this.zg;
 });
 $p.a4 = (function() {
-  return new $c_s_meta_inputs_Position$Range(this.Gc, this.zg, this.a7());
+  return new $c_s_meta_inputs_Position$Range(this.Gd, this.zg, this.a7());
 });
 $p.n = (function() {
   return $m_s_meta_internal_prettyprinters_TokenToString$().b0(this);
@@ -100742,7 +100732,7 @@ $p.y = (function() {
 $p.E = (function(n) {
   switch (n) {
     case 0: {
-      return this.Gc;
+      return this.Gd;
       break;
     }
     case 1: {
@@ -100777,10 +100767,10 @@ var $d_s_meta_tokens_Token$KwMacro = new $TypeData().i($c_s_meta_tokens_Token$Kw
 }));
 /** @constructor */
 function $c_s_meta_tokens_Token$KwMatch(input, dialect, start) {
-  this.Gd = null;
+  this.Ge = null;
   this.N4 = null;
   this.zh = 0;
-  this.Gd = input;
+  this.Ge = input;
   this.N4 = dialect;
   this.zh = start;
   var result$macro$2 = (input !== null);
@@ -100817,7 +100807,7 @@ function $h_s_meta_tokens_Token$KwMatch() {
 }
 $h_s_meta_tokens_Token$KwMatch.prototype = $p;
 $p.aN = (function() {
-  return this.Gd;
+  return this.Ge;
 });
 $p.aT = (function() {
   return this.N4;
@@ -100826,7 +100816,7 @@ $p.aH = (function() {
   return this.zh;
 });
 $p.a4 = (function() {
-  return new $c_s_meta_inputs_Position$Range(this.Gd, this.zh, this.a7());
+  return new $c_s_meta_inputs_Position$Range(this.Ge, this.zh, this.a7());
 });
 $p.n = (function() {
   return $m_s_meta_internal_prettyprinters_TokenToString$().b0(this);
@@ -100861,7 +100851,7 @@ $p.y = (function() {
 $p.E = (function(n) {
   switch (n) {
     case 0: {
-      return this.Gd;
+      return this.Ge;
       break;
     }
     case 1: {
@@ -100896,10 +100886,10 @@ var $d_s_meta_tokens_Token$KwMatch = new $TypeData().i($c_s_meta_tokens_Token$Kw
 }));
 /** @constructor */
 function $c_s_meta_tokens_Token$KwNew(input, dialect, start) {
-  this.Ge = null;
+  this.Gf = null;
   this.N5 = null;
   this.zi = 0;
-  this.Ge = input;
+  this.Gf = input;
   this.N5 = dialect;
   this.zi = start;
   var result$macro$2 = (input !== null);
@@ -100936,7 +100926,7 @@ function $h_s_meta_tokens_Token$KwNew() {
 }
 $h_s_meta_tokens_Token$KwNew.prototype = $p;
 $p.aN = (function() {
-  return this.Ge;
+  return this.Gf;
 });
 $p.aT = (function() {
   return this.N5;
@@ -100945,7 +100935,7 @@ $p.aH = (function() {
   return this.zi;
 });
 $p.a4 = (function() {
-  return new $c_s_meta_inputs_Position$Range(this.Ge, this.zi, this.a7());
+  return new $c_s_meta_inputs_Position$Range(this.Gf, this.zi, this.a7());
 });
 $p.n = (function() {
   return $m_s_meta_internal_prettyprinters_TokenToString$().b0(this);
@@ -100980,7 +100970,7 @@ $p.y = (function() {
 $p.E = (function(n) {
   switch (n) {
     case 0: {
-      return this.Ge;
+      return this.Gf;
       break;
     }
     case 1: {
@@ -101015,10 +101005,10 @@ var $d_s_meta_tokens_Token$KwNew = new $TypeData().i($c_s_meta_tokens_Token$KwNe
 }));
 /** @constructor */
 function $c_s_meta_tokens_Token$KwNull(input, dialect, start) {
-  this.Gf = null;
+  this.Gg = null;
   this.N6 = null;
   this.zj = 0;
-  this.Gf = input;
+  this.Gg = input;
   this.N6 = dialect;
   this.zj = start;
   var result$macro$2 = (input !== null);
@@ -101055,7 +101045,7 @@ function $h_s_meta_tokens_Token$KwNull() {
 }
 $h_s_meta_tokens_Token$KwNull.prototype = $p;
 $p.aN = (function() {
-  return this.Gf;
+  return this.Gg;
 });
 $p.aT = (function() {
   return this.N6;
@@ -101064,7 +101054,7 @@ $p.aH = (function() {
   return this.zj;
 });
 $p.a4 = (function() {
-  return new $c_s_meta_inputs_Position$Range(this.Gf, this.zj, this.a7());
+  return new $c_s_meta_inputs_Position$Range(this.Gg, this.zj, this.a7());
 });
 $p.n = (function() {
   return $m_s_meta_internal_prettyprinters_TokenToString$().b0(this);
@@ -101099,7 +101089,7 @@ $p.y = (function() {
 $p.E = (function(n) {
   switch (n) {
     case 0: {
-      return this.Gf;
+      return this.Gg;
       break;
     }
     case 1: {
@@ -101134,10 +101124,10 @@ var $d_s_meta_tokens_Token$KwNull = new $TypeData().i($c_s_meta_tokens_Token$KwN
 }));
 /** @constructor */
 function $c_s_meta_tokens_Token$KwObject(input, dialect, start) {
-  this.Gg = null;
+  this.Gh = null;
   this.N7 = null;
   this.zk = 0;
-  this.Gg = input;
+  this.Gh = input;
   this.N7 = dialect;
   this.zk = start;
   var result$macro$2 = (input !== null);
@@ -101174,7 +101164,7 @@ function $h_s_meta_tokens_Token$KwObject() {
 }
 $h_s_meta_tokens_Token$KwObject.prototype = $p;
 $p.aN = (function() {
-  return this.Gg;
+  return this.Gh;
 });
 $p.aT = (function() {
   return this.N7;
@@ -101183,7 +101173,7 @@ $p.aH = (function() {
   return this.zk;
 });
 $p.a4 = (function() {
-  return new $c_s_meta_inputs_Position$Range(this.Gg, this.zk, this.a7());
+  return new $c_s_meta_inputs_Position$Range(this.Gh, this.zk, this.a7());
 });
 $p.n = (function() {
   return $m_s_meta_internal_prettyprinters_TokenToString$().b0(this);
@@ -101218,7 +101208,7 @@ $p.y = (function() {
 $p.E = (function(n) {
   switch (n) {
     case 0: {
-      return this.Gg;
+      return this.Gh;
       break;
     }
     case 1: {
@@ -101253,10 +101243,10 @@ var $d_s_meta_tokens_Token$KwObject = new $TypeData().i($c_s_meta_tokens_Token$K
 }));
 /** @constructor */
 function $c_s_meta_tokens_Token$KwPackage(input, dialect, start) {
-  this.Gi = null;
+  this.Gj = null;
   this.N9 = null;
   this.zm = 0;
-  this.Gi = input;
+  this.Gj = input;
   this.N9 = dialect;
   this.zm = start;
   var result$macro$2 = (input !== null);
@@ -101293,7 +101283,7 @@ function $h_s_meta_tokens_Token$KwPackage() {
 }
 $h_s_meta_tokens_Token$KwPackage.prototype = $p;
 $p.aN = (function() {
-  return this.Gi;
+  return this.Gj;
 });
 $p.aT = (function() {
   return this.N9;
@@ -101302,7 +101292,7 @@ $p.aH = (function() {
   return this.zm;
 });
 $p.a4 = (function() {
-  return new $c_s_meta_inputs_Position$Range(this.Gi, this.zm, this.a7());
+  return new $c_s_meta_inputs_Position$Range(this.Gj, this.zm, this.a7());
 });
 $p.n = (function() {
   return $m_s_meta_internal_prettyprinters_TokenToString$().b0(this);
@@ -101337,7 +101327,7 @@ $p.y = (function() {
 $p.E = (function(n) {
   switch (n) {
     case 0: {
-      return this.Gi;
+      return this.Gj;
       break;
     }
     case 1: {
@@ -101372,10 +101362,10 @@ var $d_s_meta_tokens_Token$KwPackage = new $TypeData().i($c_s_meta_tokens_Token$
 }));
 /** @constructor */
 function $c_s_meta_tokens_Token$KwReturn(input, dialect, start) {
-  this.Gl = null;
+  this.Gm = null;
   this.Nc = null;
   this.zp = 0;
-  this.Gl = input;
+  this.Gm = input;
   this.Nc = dialect;
   this.zp = start;
   var result$macro$2 = (input !== null);
@@ -101412,7 +101402,7 @@ function $h_s_meta_tokens_Token$KwReturn() {
 }
 $h_s_meta_tokens_Token$KwReturn.prototype = $p;
 $p.aN = (function() {
-  return this.Gl;
+  return this.Gm;
 });
 $p.aT = (function() {
   return this.Nc;
@@ -101421,7 +101411,7 @@ $p.aH = (function() {
   return this.zp;
 });
 $p.a4 = (function() {
-  return new $c_s_meta_inputs_Position$Range(this.Gl, this.zp, this.a7());
+  return new $c_s_meta_inputs_Position$Range(this.Gm, this.zp, this.a7());
 });
 $p.n = (function() {
   return $m_s_meta_internal_prettyprinters_TokenToString$().b0(this);
@@ -101456,7 +101446,7 @@ $p.y = (function() {
 $p.E = (function(n) {
   switch (n) {
     case 0: {
-      return this.Gl;
+      return this.Gm;
       break;
     }
     case 1: {
@@ -101491,10 +101481,10 @@ var $d_s_meta_tokens_Token$KwReturn = new $TypeData().i($c_s_meta_tokens_Token$K
 }));
 /** @constructor */
 function $c_s_meta_tokens_Token$KwSuper(input, dialect, start) {
-  this.Gn = null;
+  this.Go = null;
   this.Ne = null;
   this.zr = 0;
-  this.Gn = input;
+  this.Go = input;
   this.Ne = dialect;
   this.zr = start;
   var result$macro$2 = (input !== null);
@@ -101531,7 +101521,7 @@ function $h_s_meta_tokens_Token$KwSuper() {
 }
 $h_s_meta_tokens_Token$KwSuper.prototype = $p;
 $p.aN = (function() {
-  return this.Gn;
+  return this.Go;
 });
 $p.aT = (function() {
   return this.Ne;
@@ -101540,7 +101530,7 @@ $p.aH = (function() {
   return this.zr;
 });
 $p.a4 = (function() {
-  return new $c_s_meta_inputs_Position$Range(this.Gn, this.zr, this.a7());
+  return new $c_s_meta_inputs_Position$Range(this.Go, this.zr, this.a7());
 });
 $p.n = (function() {
   return $m_s_meta_internal_prettyprinters_TokenToString$().b0(this);
@@ -101575,7 +101565,7 @@ $p.y = (function() {
 $p.E = (function(n) {
   switch (n) {
     case 0: {
-      return this.Gn;
+      return this.Go;
       break;
     }
     case 1: {
@@ -101610,10 +101600,10 @@ var $d_s_meta_tokens_Token$KwSuper = new $TypeData().i($c_s_meta_tokens_Token$Kw
 }));
 /** @constructor */
 function $c_s_meta_tokens_Token$KwThen(input, dialect, start) {
-  this.Go = null;
+  this.Gp = null;
   this.Nf = null;
   this.zs = 0;
-  this.Go = input;
+  this.Gp = input;
   this.Nf = dialect;
   this.zs = start;
   var result$macro$2 = (input !== null);
@@ -101650,7 +101640,7 @@ function $h_s_meta_tokens_Token$KwThen() {
 }
 $h_s_meta_tokens_Token$KwThen.prototype = $p;
 $p.aN = (function() {
-  return this.Go;
+  return this.Gp;
 });
 $p.aT = (function() {
   return this.Nf;
@@ -101659,7 +101649,7 @@ $p.aH = (function() {
   return this.zs;
 });
 $p.a4 = (function() {
-  return new $c_s_meta_inputs_Position$Range(this.Go, this.zs, this.a7());
+  return new $c_s_meta_inputs_Position$Range(this.Gp, this.zs, this.a7());
 });
 $p.n = (function() {
   return $m_s_meta_internal_prettyprinters_TokenToString$().b0(this);
@@ -101694,7 +101684,7 @@ $p.y = (function() {
 $p.E = (function(n) {
   switch (n) {
     case 0: {
-      return this.Go;
+      return this.Gp;
       break;
     }
     case 1: {
@@ -101729,10 +101719,10 @@ var $d_s_meta_tokens_Token$KwThen = new $TypeData().i($c_s_meta_tokens_Token$KwT
 }));
 /** @constructor */
 function $c_s_meta_tokens_Token$KwThis(input, dialect, start) {
-  this.Gp = null;
+  this.Gq = null;
   this.Ng = null;
   this.zt = 0;
-  this.Gp = input;
+  this.Gq = input;
   this.Ng = dialect;
   this.zt = start;
   var result$macro$2 = (input !== null);
@@ -101769,7 +101759,7 @@ function $h_s_meta_tokens_Token$KwThis() {
 }
 $h_s_meta_tokens_Token$KwThis.prototype = $p;
 $p.aN = (function() {
-  return this.Gp;
+  return this.Gq;
 });
 $p.aT = (function() {
   return this.Ng;
@@ -101778,7 +101768,7 @@ $p.aH = (function() {
   return this.zt;
 });
 $p.a4 = (function() {
-  return new $c_s_meta_inputs_Position$Range(this.Gp, this.zt, this.a7());
+  return new $c_s_meta_inputs_Position$Range(this.Gq, this.zt, this.a7());
 });
 $p.n = (function() {
   return $m_s_meta_internal_prettyprinters_TokenToString$().b0(this);
@@ -101813,7 +101803,7 @@ $p.y = (function() {
 $p.E = (function(n) {
   switch (n) {
     case 0: {
-      return this.Gp;
+      return this.Gq;
       break;
     }
     case 1: {
@@ -101848,10 +101838,10 @@ var $d_s_meta_tokens_Token$KwThis = new $TypeData().i($c_s_meta_tokens_Token$KwT
 }));
 /** @constructor */
 function $c_s_meta_tokens_Token$KwThrow(input, dialect, start) {
-  this.Gq = null;
+  this.Gr = null;
   this.Nh = null;
   this.zu = 0;
-  this.Gq = input;
+  this.Gr = input;
   this.Nh = dialect;
   this.zu = start;
   var result$macro$2 = (input !== null);
@@ -101888,7 +101878,7 @@ function $h_s_meta_tokens_Token$KwThrow() {
 }
 $h_s_meta_tokens_Token$KwThrow.prototype = $p;
 $p.aN = (function() {
-  return this.Gq;
+  return this.Gr;
 });
 $p.aT = (function() {
   return this.Nh;
@@ -101897,7 +101887,7 @@ $p.aH = (function() {
   return this.zu;
 });
 $p.a4 = (function() {
-  return new $c_s_meta_inputs_Position$Range(this.Gq, this.zu, this.a7());
+  return new $c_s_meta_inputs_Position$Range(this.Gr, this.zu, this.a7());
 });
 $p.n = (function() {
   return $m_s_meta_internal_prettyprinters_TokenToString$().b0(this);
@@ -101932,7 +101922,7 @@ $p.y = (function() {
 $p.E = (function(n) {
   switch (n) {
     case 0: {
-      return this.Gq;
+      return this.Gr;
       break;
     }
     case 1: {
@@ -101967,10 +101957,10 @@ var $d_s_meta_tokens_Token$KwThrow = new $TypeData().i($c_s_meta_tokens_Token$Kw
 }));
 /** @constructor */
 function $c_s_meta_tokens_Token$KwTrait(input, dialect, start) {
-  this.Gr = null;
+  this.Gs = null;
   this.Ni = null;
   this.zv = 0;
-  this.Gr = input;
+  this.Gs = input;
   this.Ni = dialect;
   this.zv = start;
   var result$macro$2 = (input !== null);
@@ -102007,7 +101997,7 @@ function $h_s_meta_tokens_Token$KwTrait() {
 }
 $h_s_meta_tokens_Token$KwTrait.prototype = $p;
 $p.aN = (function() {
-  return this.Gr;
+  return this.Gs;
 });
 $p.aT = (function() {
   return this.Ni;
@@ -102016,7 +102006,7 @@ $p.aH = (function() {
   return this.zv;
 });
 $p.a4 = (function() {
-  return new $c_s_meta_inputs_Position$Range(this.Gr, this.zv, this.a7());
+  return new $c_s_meta_inputs_Position$Range(this.Gs, this.zv, this.a7());
 });
 $p.n = (function() {
   return $m_s_meta_internal_prettyprinters_TokenToString$().b0(this);
@@ -102051,7 +102041,7 @@ $p.y = (function() {
 $p.E = (function(n) {
   switch (n) {
     case 0: {
-      return this.Gr;
+      return this.Gs;
       break;
     }
     case 1: {
@@ -102086,10 +102076,10 @@ var $d_s_meta_tokens_Token$KwTrait = new $TypeData().i($c_s_meta_tokens_Token$Kw
 }));
 /** @constructor */
 function $c_s_meta_tokens_Token$KwTrue(input, dialect, start) {
-  this.Gs = null;
+  this.Gt = null;
   this.Nj = null;
   this.zw = 0;
-  this.Gs = input;
+  this.Gt = input;
   this.Nj = dialect;
   this.zw = start;
   var result$macro$2 = (input !== null);
@@ -102126,7 +102116,7 @@ function $h_s_meta_tokens_Token$KwTrue() {
 }
 $h_s_meta_tokens_Token$KwTrue.prototype = $p;
 $p.aN = (function() {
-  return this.Gs;
+  return this.Gt;
 });
 $p.aT = (function() {
   return this.Nj;
@@ -102135,7 +102125,7 @@ $p.aH = (function() {
   return this.zw;
 });
 $p.a4 = (function() {
-  return new $c_s_meta_inputs_Position$Range(this.Gs, this.zw, this.a7());
+  return new $c_s_meta_inputs_Position$Range(this.Gt, this.zw, this.a7());
 });
 $p.n = (function() {
   return $m_s_meta_internal_prettyprinters_TokenToString$().b0(this);
@@ -102170,7 +102160,7 @@ $p.y = (function() {
 $p.E = (function(n) {
   switch (n) {
     case 0: {
-      return this.Gs;
+      return this.Gt;
       break;
     }
     case 1: {
@@ -102205,10 +102195,10 @@ var $d_s_meta_tokens_Token$KwTrue = new $TypeData().i($c_s_meta_tokens_Token$KwT
 }));
 /** @constructor */
 function $c_s_meta_tokens_Token$KwTry(input, dialect, start) {
-  this.Gt = null;
+  this.Gu = null;
   this.Nk = null;
   this.zx = 0;
-  this.Gt = input;
+  this.Gu = input;
   this.Nk = dialect;
   this.zx = start;
   var result$macro$2 = (input !== null);
@@ -102245,7 +102235,7 @@ function $h_s_meta_tokens_Token$KwTry() {
 }
 $h_s_meta_tokens_Token$KwTry.prototype = $p;
 $p.aN = (function() {
-  return this.Gt;
+  return this.Gu;
 });
 $p.aT = (function() {
   return this.Nk;
@@ -102254,7 +102244,7 @@ $p.aH = (function() {
   return this.zx;
 });
 $p.a4 = (function() {
-  return new $c_s_meta_inputs_Position$Range(this.Gt, this.zx, this.a7());
+  return new $c_s_meta_inputs_Position$Range(this.Gu, this.zx, this.a7());
 });
 $p.n = (function() {
   return $m_s_meta_internal_prettyprinters_TokenToString$().b0(this);
@@ -102289,7 +102279,7 @@ $p.y = (function() {
 $p.E = (function(n) {
   switch (n) {
     case 0: {
-      return this.Gt;
+      return this.Gu;
       break;
     }
     case 1: {
@@ -102324,10 +102314,10 @@ var $d_s_meta_tokens_Token$KwTry = new $TypeData().i($c_s_meta_tokens_Token$KwTr
 }));
 /** @constructor */
 function $c_s_meta_tokens_Token$KwType(input, dialect, start) {
-  this.Gu = null;
+  this.Gv = null;
   this.Nl = null;
   this.zy = 0;
-  this.Gu = input;
+  this.Gv = input;
   this.Nl = dialect;
   this.zy = start;
   var result$macro$2 = (input !== null);
@@ -102364,7 +102354,7 @@ function $h_s_meta_tokens_Token$KwType() {
 }
 $h_s_meta_tokens_Token$KwType.prototype = $p;
 $p.aN = (function() {
-  return this.Gu;
+  return this.Gv;
 });
 $p.aT = (function() {
   return this.Nl;
@@ -102373,7 +102363,7 @@ $p.aH = (function() {
   return this.zy;
 });
 $p.a4 = (function() {
-  return new $c_s_meta_inputs_Position$Range(this.Gu, this.zy, this.a7());
+  return new $c_s_meta_inputs_Position$Range(this.Gv, this.zy, this.a7());
 });
 $p.n = (function() {
   return $m_s_meta_internal_prettyprinters_TokenToString$().b0(this);
@@ -102408,7 +102398,7 @@ $p.y = (function() {
 $p.E = (function(n) {
   switch (n) {
     case 0: {
-      return this.Gu;
+      return this.Gv;
       break;
     }
     case 1: {
@@ -102443,10 +102433,10 @@ var $d_s_meta_tokens_Token$KwType = new $TypeData().i($c_s_meta_tokens_Token$KwT
 }));
 /** @constructor */
 function $c_s_meta_tokens_Token$KwVal(input, dialect, start) {
-  this.Gv = null;
+  this.Gw = null;
   this.Nm = null;
   this.zz = 0;
-  this.Gv = input;
+  this.Gw = input;
   this.Nm = dialect;
   this.zz = start;
   var result$macro$2 = (input !== null);
@@ -102483,7 +102473,7 @@ function $h_s_meta_tokens_Token$KwVal() {
 }
 $h_s_meta_tokens_Token$KwVal.prototype = $p;
 $p.aN = (function() {
-  return this.Gv;
+  return this.Gw;
 });
 $p.aT = (function() {
   return this.Nm;
@@ -102492,7 +102482,7 @@ $p.aH = (function() {
   return this.zz;
 });
 $p.a4 = (function() {
-  return new $c_s_meta_inputs_Position$Range(this.Gv, this.zz, this.a7());
+  return new $c_s_meta_inputs_Position$Range(this.Gw, this.zz, this.a7());
 });
 $p.n = (function() {
   return $m_s_meta_internal_prettyprinters_TokenToString$().b0(this);
@@ -102527,7 +102517,7 @@ $p.y = (function() {
 $p.E = (function(n) {
   switch (n) {
     case 0: {
-      return this.Gv;
+      return this.Gw;
       break;
     }
     case 1: {
@@ -102562,10 +102552,10 @@ var $d_s_meta_tokens_Token$KwVal = new $TypeData().i($c_s_meta_tokens_Token$KwVa
 }));
 /** @constructor */
 function $c_s_meta_tokens_Token$KwVar(input, dialect, start) {
-  this.Gw = null;
+  this.Gx = null;
   this.Nn = null;
   this.zA = 0;
-  this.Gw = input;
+  this.Gx = input;
   this.Nn = dialect;
   this.zA = start;
   var result$macro$2 = (input !== null);
@@ -102602,7 +102592,7 @@ function $h_s_meta_tokens_Token$KwVar() {
 }
 $h_s_meta_tokens_Token$KwVar.prototype = $p;
 $p.aN = (function() {
-  return this.Gw;
+  return this.Gx;
 });
 $p.aT = (function() {
   return this.Nn;
@@ -102611,7 +102601,7 @@ $p.aH = (function() {
   return this.zA;
 });
 $p.a4 = (function() {
-  return new $c_s_meta_inputs_Position$Range(this.Gw, this.zA, this.a7());
+  return new $c_s_meta_inputs_Position$Range(this.Gx, this.zA, this.a7());
 });
 $p.n = (function() {
   return $m_s_meta_internal_prettyprinters_TokenToString$().b0(this);
@@ -102646,7 +102636,7 @@ $p.y = (function() {
 $p.E = (function(n) {
   switch (n) {
     case 0: {
-      return this.Gw;
+      return this.Gx;
       break;
     }
     case 1: {
@@ -102681,10 +102671,10 @@ var $d_s_meta_tokens_Token$KwVar = new $TypeData().i($c_s_meta_tokens_Token$KwVa
 }));
 /** @constructor */
 function $c_s_meta_tokens_Token$KwWhile(input, dialect, start) {
-  this.Gx = null;
+  this.Gy = null;
   this.No = null;
   this.zB = 0;
-  this.Gx = input;
+  this.Gy = input;
   this.No = dialect;
   this.zB = start;
   var result$macro$2 = (input !== null);
@@ -102721,7 +102711,7 @@ function $h_s_meta_tokens_Token$KwWhile() {
 }
 $h_s_meta_tokens_Token$KwWhile.prototype = $p;
 $p.aN = (function() {
-  return this.Gx;
+  return this.Gy;
 });
 $p.aT = (function() {
   return this.No;
@@ -102730,7 +102720,7 @@ $p.aH = (function() {
   return this.zB;
 });
 $p.a4 = (function() {
-  return new $c_s_meta_inputs_Position$Range(this.Gx, this.zB, this.a7());
+  return new $c_s_meta_inputs_Position$Range(this.Gy, this.zB, this.a7());
 });
 $p.n = (function() {
   return $m_s_meta_internal_prettyprinters_TokenToString$().b0(this);
@@ -102765,7 +102755,7 @@ $p.y = (function() {
 $p.E = (function(n) {
   switch (n) {
     case 0: {
-      return this.Gx;
+      return this.Gy;
       break;
     }
     case 1: {
@@ -102800,10 +102790,10 @@ var $d_s_meta_tokens_Token$KwWhile = new $TypeData().i($c_s_meta_tokens_Token$Kw
 }));
 /** @constructor */
 function $c_s_meta_tokens_Token$KwWith(input, dialect, start) {
-  this.Gy = null;
+  this.Gz = null;
   this.Np = null;
   this.zC = 0;
-  this.Gy = input;
+  this.Gz = input;
   this.Np = dialect;
   this.zC = start;
   var result$macro$2 = (input !== null);
@@ -102840,7 +102830,7 @@ function $h_s_meta_tokens_Token$KwWith() {
 }
 $h_s_meta_tokens_Token$KwWith.prototype = $p;
 $p.aN = (function() {
-  return this.Gy;
+  return this.Gz;
 });
 $p.aT = (function() {
   return this.Np;
@@ -102849,7 +102839,7 @@ $p.aH = (function() {
   return this.zC;
 });
 $p.a4 = (function() {
-  return new $c_s_meta_inputs_Position$Range(this.Gy, this.zC, this.a7());
+  return new $c_s_meta_inputs_Position$Range(this.Gz, this.zC, this.a7());
 });
 $p.n = (function() {
   return $m_s_meta_internal_prettyprinters_TokenToString$().b0(this);
@@ -102884,7 +102874,7 @@ $p.y = (function() {
 $p.E = (function(n) {
   switch (n) {
     case 0: {
-      return this.Gy;
+      return this.Gz;
       break;
     }
     case 1: {
@@ -102919,10 +102909,10 @@ var $d_s_meta_tokens_Token$KwWith = new $TypeData().i($c_s_meta_tokens_Token$KwW
 }));
 /** @constructor */
 function $c_s_meta_tokens_Token$KwYield(input, dialect, start) {
-  this.Gz = null;
+  this.GA = null;
   this.Nq = null;
   this.zD = 0;
-  this.Gz = input;
+  this.GA = input;
   this.Nq = dialect;
   this.zD = start;
   var result$macro$2 = (input !== null);
@@ -102959,7 +102949,7 @@ function $h_s_meta_tokens_Token$KwYield() {
 }
 $h_s_meta_tokens_Token$KwYield.prototype = $p;
 $p.aN = (function() {
-  return this.Gz;
+  return this.GA;
 });
 $p.aT = (function() {
   return this.Nq;
@@ -102968,7 +102958,7 @@ $p.aH = (function() {
   return this.zD;
 });
 $p.a4 = (function() {
-  return new $c_s_meta_inputs_Position$Range(this.Gz, this.zD, this.a7());
+  return new $c_s_meta_inputs_Position$Range(this.GA, this.zD, this.a7());
 });
 $p.n = (function() {
   return $m_s_meta_internal_prettyprinters_TokenToString$().b0(this);
@@ -103003,7 +102993,7 @@ $p.y = (function() {
 $p.E = (function(n) {
   switch (n) {
     case 0: {
-      return this.Gz;
+      return this.GA;
       break;
     }
     case 1: {
@@ -103450,7 +103440,7 @@ function $m_s_reflect_ManifestFactory$UnitManifest$() {
   return $n_s_reflect_ManifestFactory$UnitManifest$;
 }
 function $ct_ju_ArrayList__O__I__($thiz, innerInit, _size) {
-  $thiz.BD = innerInit;
+  $thiz.BE = innerInit;
   return $thiz;
 }
 function $ct_ju_ArrayList__I__($thiz, initialCapacity) {
@@ -103466,7 +103456,7 @@ function $ct_ju_ArrayList__($thiz) {
 }
 /** @constructor */
 function $c_ju_ArrayList() {
-  this.BD = null;
+  this.BE = null;
 }
 $p = $c_ju_ArrayList.prototype = new $h_ju_AbstractList();
 $p.constructor = $c_ju_ArrayList;
@@ -103475,17 +103465,17 @@ function $h_ju_ArrayList() {
 }
 $h_ju_ArrayList.prototype = $p;
 $p.bq = (function() {
-  return (this.BD.length | 0);
+  return (this.BE.length | 0);
 });
 $p.I2 = (function(index) {
   var length = this.bq();
   if (((index >>> 0) >= (length >>> 0))) {
     $m_jl_BoundsChecks$().a40(index, length);
   }
-  return this.BD[index];
+  return this.BE[index];
 });
 $p.h3 = (function(e) {
-  this.BD.push(e);
+  this.BE.push(e);
   return true;
 });
 var $d_ju_ArrayList = new $TypeData().i($c_ju_ArrayList, "java.util.ArrayList", ({
@@ -103606,7 +103596,7 @@ $p.eo = (function(f) {
 $p.d5 = (function(f) {
   $f_sc_IterableOnceOps__foreach__F1__V(this, f);
 });
-$p.fP = (function(p) {
+$p.fK = (function(p) {
   return $f_sc_IterableOnceOps__exists__F1__Z(this, p);
 });
 $p.f2 = (function(dest, start, n) {
@@ -103658,7 +103648,7 @@ $p.Qp = (function(ord1) {
   }
 });
 $p.h6 = (function(coll) {
-  return $m_sc_View$().AX(coll);
+  return $m_sc_View$().AY(coll);
 });
 $p.cV = (function(n) {
   return $ct_sc_SeqView$DropRight__sc_SeqOps__I__(new $c_sc_SeqView$DropRight(), this, n);
@@ -103749,7 +103739,7 @@ $p.eo = (function(f) {
 $p.d5 = (function(f) {
   $f_sc_IterableOnceOps__foreach__F1__V(this, f);
 });
-$p.fP = (function(p) {
+$p.fK = (function(p) {
   return $f_sc_IterableOnceOps__exists__F1__Z(this, p);
 });
 $p.f2 = (function(dest, start, n) {
@@ -103794,7 +103784,7 @@ $p.Qp = (function(ord1) {
   }
 });
 $p.h6 = (function(coll) {
-  return $m_sc_View$().AX(coll);
+  return $m_sc_View$().AY(coll);
 });
 $p.cV = (function(n) {
   return $ct_sc_SeqView$DropRight__sc_SeqOps__I__(new $c_sc_SeqView$DropRight(), this, n);
@@ -103848,10 +103838,10 @@ var $d_sc_View$$anon$1 = new $TypeData().i($c_sc_View$$anon$1, "scala.collection
 }));
 /** @constructor */
 function $c_sc_View$Concat(prefix, suffix) {
-  this.C3 = null;
   this.C4 = null;
-  this.C3 = prefix;
-  this.C4 = suffix;
+  this.C5 = null;
+  this.C4 = prefix;
+  this.C5 = suffix;
 }
 $p = $c_sc_View$Concat.prototype = new $h_sc_AbstractView();
 $p.constructor = $c_sc_View$Concat;
@@ -103860,19 +103850,19 @@ function $h_sc_View$Concat() {
 }
 $h_sc_View$Concat.prototype = $p;
 $p.a1 = (function() {
-  return this.C3.a1().nJ(new $c_sr_AbstractFunction0_$$Lambda$07eded5776954a9c145e92c329afd52873ad179c((() => this.C4.a1())));
+  return this.C4.a1().nJ(new $c_sr_AbstractFunction0_$$Lambda$07eded5776954a9c145e92c329afd52873ad179c((() => this.C5.a1())));
 });
 $p.aP = (function() {
-  var prefixSize = this.C3.aP();
+  var prefixSize = this.C4.aP();
   if ((prefixSize >= 0)) {
-    var suffixSize = this.C4.aP();
+    var suffixSize = this.C5.aP();
     return ((suffixSize >= 0) ? ((prefixSize + suffixSize) | 0) : (-1));
   } else {
     return (-1);
   }
 });
 $p.g = (function() {
-  return (this.C3.g() && this.C4.g());
+  return (this.C4.g() && this.C5.g());
 });
 var $d_sc_View$Concat = new $TypeData().i($c_sc_View$Concat, "scala.collection.View$Concat", ({
   oI: 1,
@@ -103888,9 +103878,9 @@ var $d_sc_View$Concat = new $TypeData().i($c_sc_View$Concat, "scala.collection.V
 }));
 /** @constructor */
 function $c_sc_View$DistinctBy(underlying, f) {
-  this.C5 = null;
+  this.C6 = null;
   this.Sj = null;
-  this.C5 = underlying;
+  this.C6 = underlying;
   this.Sj = f;
 }
 $p = $c_sc_View$DistinctBy.prototype = new $h_sc_AbstractView();
@@ -103900,13 +103890,13 @@ function $h_sc_View$DistinctBy() {
 }
 $h_sc_View$DistinctBy.prototype = $p;
 $p.a1 = (function() {
-  return new $c_sc_Iterator$$anon$8(this.C5.a1(), this.Sj);
+  return new $c_sc_Iterator$$anon$8(this.C6.a1(), this.Sj);
 });
 $p.aP = (function() {
-  return ((this.C5.aP() === 0) ? 0 : (-1));
+  return ((this.C6.aP() === 0) ? 0 : (-1));
 });
 $p.g = (function() {
-  return this.C5.g();
+  return this.C6.g();
 });
 var $d_sc_View$DistinctBy = new $TypeData().i($c_sc_View$DistinctBy, "scala.collection.View$DistinctBy", ({
   oJ: 1,
@@ -104135,8 +104125,8 @@ function $h_sc_View$Prepended() {
 $h_sc_View$Prepended.prototype = $p;
 /** @constructor */
 function $c_sc_View$ZipWithIndex(underlying) {
-  this.C7 = null;
-  this.C7 = underlying;
+  this.C8 = null;
+  this.C8 = underlying;
 }
 $p = $c_sc_View$ZipWithIndex.prototype = new $h_sc_AbstractView();
 $p.constructor = $c_sc_View$ZipWithIndex;
@@ -104145,13 +104135,13 @@ function $h_sc_View$ZipWithIndex() {
 }
 $h_sc_View$ZipWithIndex.prototype = $p;
 $p.a1 = (function() {
-  return new $c_sc_Iterator$$anon$16(this.C7.a1());
+  return new $c_sc_Iterator$$anon$16(this.C8.a1());
 });
 $p.aP = (function() {
-  return this.C7.aP();
+  return this.C8.aP();
 });
 $p.g = (function() {
-  return this.C7.g();
+  return this.C8.g();
 });
 var $d_sc_View$ZipWithIndex = new $TypeData().i($c_sc_View$ZipWithIndex, "scala.collection.View$ZipWithIndex", ({
   oP: 1,
@@ -104213,12 +104203,12 @@ $p.e0 = (function() {
   }
   return this.tu;
 });
-$p.AN = (function() {
+$p.AO = (function() {
   if ((this.tt === null)) {
     if ((!(this.lX !== null))) {
       throw $ct_jl_IllegalArgumentException__T__(new $c_jl_IllegalArgumentException(), "requirement failed: internal error when initializing CaseImpl.cond");
     }
-    var this$2 = this.lX.AN();
+    var this$2 = this.lX.AO();
     if (this$2.g()) {
       var $x_1 = $m_s_None$();
     } else {
@@ -104251,7 +104241,7 @@ $p.ai = (function() {
   return null;
 });
 $p.ae = (function() {
-  return $m_sci_Nil$().d($ct_sjsr_WrappedVarArgs__sjs_js_Array__(new $c_sjsr_WrappedVarArgs(), [this.e0()])).L(this.AN().bl()).L($m_sci_Nil$().d($ct_sjsr_WrappedVarArgs__sjs_js_Array__(new $c_sjsr_WrappedVarArgs(), [this.aS()])));
+  return $m_sci_Nil$().d($ct_sjsr_WrappedVarArgs__sjs_js_Array__(new $c_sjsr_WrappedVarArgs(), [this.e0()])).L(this.AO().bl()).L($m_sci_Nil$().d($ct_sjsr_WrappedVarArgs__sjs_js_Array__(new $c_sjsr_WrappedVarArgs(), [this.aS()])));
 });
 $p.D = (function() {
   return "Case";
@@ -104266,7 +104256,7 @@ $p.E = (function(n) {
       break;
     }
     case 1: {
-      return this.AN();
+      return this.AO();
       break;
     }
     case 2: {
@@ -104534,11 +104524,11 @@ var $d_s_meta_Enumerator$Generator$EnumeratorGeneratorImpl = new $TypeData().i($
 }));
 /** @constructor */
 function $c_s_meta_Enumerator$Guard$EnumeratorGuardImpl(privatePrototype, privateParent, privateOrigin, _cond) {
-  this.Ch = null;
+  this.Ci = null;
   this.TG = null;
   this.TF = null;
   this.v4 = null;
-  this.Ch = privatePrototype;
+  this.Ci = privatePrototype;
   this.TG = privateParent;
   this.TF = privateOrigin;
   this.v4 = _cond;
@@ -104566,11 +104556,11 @@ $p.j = (function() {
 });
 $p.kt = (function() {
   if ((this.v4 === null)) {
-    if ((!(this.Ch !== null))) {
+    if ((!(this.Ci !== null))) {
       throw $ct_jl_IllegalArgumentException__T__(new $c_jl_IllegalArgumentException(), "requirement failed: internal error when initializing EnumeratorGuardImpl.cond");
     }
-    var qual$3 = this.Ch.kt();
-    var x$9 = this.Ch.kt();
+    var qual$3 = this.Ci.kt();
+    var x$9 = this.Ci.kt();
     var x$12 = qual$3.j();
     this.v4 = qual$3.i(x$9, this, null, x$12);
   }
@@ -105074,11 +105064,11 @@ var $d_s_meta_Mod$Abstract$ModAbstractImpl = new $TypeData().i($c_s_meta_Mod$Abs
 }));
 /** @constructor */
 function $c_s_meta_Mod$Annot$ModAnnotImpl(privatePrototype, privateParent, privateOrigin, _init) {
-  this.Cp = null;
+  this.Cq = null;
   this.UA = null;
   this.Uz = null;
   this.vp = null;
-  this.Cp = privatePrototype;
+  this.Cq = privatePrototype;
   this.UA = privateParent;
   this.Uz = privateOrigin;
   this.vp = _init;
@@ -105106,11 +105096,11 @@ $p.j = (function() {
 });
 $p.fw = (function() {
   if ((this.vp === null)) {
-    if ((!(this.Cp !== null))) {
+    if ((!(this.Cq !== null))) {
       throw $ct_jl_IllegalArgumentException__T__(new $c_jl_IllegalArgumentException(), "requirement failed: internal error when initializing ModAnnotImpl.init");
     }
-    var qual$3 = this.Cp.fw();
-    var x$9 = this.Cp.fw();
+    var qual$3 = this.Cq.fw();
+    var x$9 = this.Cq.fw();
     var x$12 = qual$3.j();
     this.vp = qual$3.i(x$9, this, null, x$12);
   }
@@ -105785,11 +105775,11 @@ var $d_s_meta_Mod$Override$ModOverrideImpl = new $TypeData().i($c_s_meta_Mod$Ove
 }));
 /** @constructor */
 function $c_s_meta_Mod$Private$ModPrivateImpl(privatePrototype, privateParent, privateOrigin, _within) {
-  this.Cr = null;
+  this.Cs = null;
   this.V0 = null;
   this.UZ = null;
   this.vr = null;
-  this.Cr = privatePrototype;
+  this.Cs = privatePrototype;
   this.V0 = privateParent;
   this.UZ = privateOrigin;
   this.vr = _within;
@@ -105817,11 +105807,11 @@ $p.j = (function() {
 });
 $p.ha = (function() {
   if ((this.vr === null)) {
-    if ((!(this.Cr !== null))) {
+    if ((!(this.Cs !== null))) {
       throw $ct_jl_IllegalArgumentException__T__(new $c_jl_IllegalArgumentException(), "requirement failed: internal error when initializing ModPrivateImpl.within");
     }
-    var qual$3 = this.Cr.ha();
-    var x$9 = this.Cr.ha();
+    var qual$3 = this.Cs.ha();
+    var x$9 = this.Cs.ha();
     var x$12 = qual$3.j();
     this.vr = qual$3.i(x$9, this, null, x$12);
   }
@@ -105875,11 +105865,11 @@ var $d_s_meta_Mod$Private$ModPrivateImpl = new $TypeData().i($c_s_meta_Mod$Priva
 }));
 /** @constructor */
 function $c_s_meta_Mod$Protected$ModProtectedImpl(privatePrototype, privateParent, privateOrigin, _within) {
-  this.Cs = null;
+  this.Ct = null;
   this.V2 = null;
   this.V1 = null;
   this.vs = null;
-  this.Cs = privatePrototype;
+  this.Ct = privatePrototype;
   this.V2 = privateParent;
   this.V1 = privateOrigin;
   this.vs = _within;
@@ -105907,11 +105897,11 @@ $p.j = (function() {
 });
 $p.ha = (function() {
   if ((this.vs === null)) {
-    if ((!(this.Cs !== null))) {
+    if ((!(this.Ct !== null))) {
       throw $ct_jl_IllegalArgumentException__T__(new $c_jl_IllegalArgumentException(), "requirement failed: internal error when initializing ModProtectedImpl.within");
     }
-    var qual$3 = this.Cs.ha();
-    var x$9 = this.Cs.ha();
+    var qual$3 = this.Ct.ha();
+    var x$9 = this.Ct.ha();
     var x$12 = qual$3.j();
     this.vs = qual$3.i(x$9, this, null, x$12);
   }
@@ -106718,12 +106708,12 @@ $p.fQ = (function() {
   }
   return this.vC;
 });
-$p.Bh = (function() {
+$p.Bi = (function() {
   if ((this.vD === null)) {
     if ((!(this.m2 !== null))) {
       throw $ct_jl_IllegalArgumentException__T__(new $c_jl_IllegalArgumentException(), "requirement failed: internal error when initializing PatExtractInfixImpl.rhs");
     }
-    var this$3 = this.m2.Bh();
+    var this$3 = this.m2.Bi();
     var f = ((el$2) => el$2.i(el$2, this, null, el$2.j()));
     if ((this$3 === $m_sci_Nil$())) {
       var $x_1 = $m_sci_Nil$();
@@ -106755,7 +106745,7 @@ $p.ai = (function() {
   return null;
 });
 $p.ae = (function() {
-  return $m_sci_Nil$().d($ct_sjsr_WrappedVarArgs__sjs_js_Array__(new $c_sjsr_WrappedVarArgs(), [this.fx(), this.fQ()])).L(this.Bh()).L($m_sci_Nil$());
+  return $m_sci_Nil$().d($ct_sjsr_WrappedVarArgs__sjs_js_Array__(new $c_sjsr_WrappedVarArgs(), [this.fx(), this.fQ()])).L(this.Bi()).L($m_sci_Nil$());
 });
 $p.D = (function() {
   return "Pat.ExtractInfix";
@@ -106774,7 +106764,7 @@ $p.E = (function(n) {
       break;
     }
     case 2: {
-      return this.Bh();
+      return this.Bi();
       break;
     }
     default: {
@@ -106802,11 +106792,11 @@ var $d_s_meta_Pat$ExtractInfix$PatExtractInfixImpl = new $TypeData().i($c_s_meta
 }));
 /** @constructor */
 function $c_s_meta_Pat$Given$PatGivenImpl(privatePrototype, privateParent, privateOrigin, _tpe) {
-  this.Cv = null;
+  this.Cw = null;
   this.Vu = null;
   this.Vt = null;
   this.vE = null;
-  this.Cv = privatePrototype;
+  this.Cw = privatePrototype;
   this.Vu = privateParent;
   this.Vt = privateOrigin;
   this.vE = _tpe;
@@ -106834,11 +106824,11 @@ $p.j = (function() {
 });
 $p.aV = (function() {
   if ((this.vE === null)) {
-    if ((!(this.Cv !== null))) {
+    if ((!(this.Cw !== null))) {
       throw $ct_jl_IllegalArgumentException__T__(new $c_jl_IllegalArgumentException(), "requirement failed: internal error when initializing PatGivenImpl.tpe");
     }
-    var qual$3 = this.Cv.aV();
-    var x$9 = this.Cv.aV();
+    var qual$3 = this.Cw.aV();
+    var x$9 = this.Cw.aV();
     var x$12 = qual$3.j();
     this.vE = qual$3.i(x$9, this, null, x$12);
   }
@@ -107046,11 +107036,11 @@ var $d_s_meta_Pat$Interpolate$PatInterpolateImpl = new $TypeData().i($c_s_meta_P
 }));
 /** @constructor */
 function $c_s_meta_Pat$Macro$PatMacroImpl(privatePrototype, privateParent, privateOrigin, _body) {
-  this.Cw = null;
+  this.Cx = null;
   this.Vy = null;
   this.Vx = null;
   this.vI = null;
-  this.Cw = privatePrototype;
+  this.Cx = privatePrototype;
   this.Vy = privateParent;
   this.Vx = privateOrigin;
   this.vI = _body;
@@ -107078,11 +107068,11 @@ $p.j = (function() {
 });
 $p.aS = (function() {
   if ((this.vI === null)) {
-    if ((!(this.Cw !== null))) {
+    if ((!(this.Cx !== null))) {
       throw $ct_jl_IllegalArgumentException__T__(new $c_jl_IllegalArgumentException(), "requirement failed: internal error when initializing PatMacroImpl.body");
     }
-    var qual$3 = this.Cw.aS();
-    var x$11 = this.Cw.aS();
+    var qual$3 = this.Cx.aS();
+    var x$11 = this.Cx.aS();
     var x$14 = qual$3.j();
     this.vI = qual$3.i(x$11, this, null, x$14);
   }
@@ -107133,11 +107123,11 @@ var $d_s_meta_Pat$Macro$PatMacroImpl = new $TypeData().i($c_s_meta_Pat$Macro$Pat
 }));
 /** @constructor */
 function $c_s_meta_Pat$Repeated$PatRepeatedImpl(privatePrototype, privateParent, privateOrigin, _name) {
-  this.Cy = null;
+  this.Cz = null;
   this.VC = null;
   this.VB = null;
   this.vK = null;
-  this.Cy = privatePrototype;
+  this.Cz = privatePrototype;
   this.VC = privateParent;
   this.VB = privateOrigin;
   this.vK = _name;
@@ -107165,11 +107155,11 @@ $p.j = (function() {
 });
 $p.b4 = (function() {
   if ((this.vK === null)) {
-    if ((!(this.Cy !== null))) {
+    if ((!(this.Cz !== null))) {
       throw $ct_jl_IllegalArgumentException__T__(new $c_jl_IllegalArgumentException(), "requirement failed: internal error when initializing PatRepeatedImpl.name");
     }
-    var qual$3 = this.Cy.b4();
-    var x$9 = this.Cy.b4();
+    var qual$3 = this.Cz.b4();
+    var x$9 = this.Cz.b4();
     var x$12 = qual$3.j();
     this.vK = qual$3.i(x$9, this, null, x$12);
   }
@@ -107454,13 +107444,13 @@ $p.fx = (function() {
   }
   return this.vM;
 });
-$p.fM = (function() {
+$p.fN = (function() {
   if ((this.vN === null)) {
     if ((!(this.oH !== null))) {
       throw $ct_jl_IllegalArgumentException__T__(new $c_jl_IllegalArgumentException(), "requirement failed: internal error when initializing PatTypedImpl.rhs");
     }
-    var qual$4 = this.oH.fM();
-    var x$13 = this.oH.fM();
+    var qual$4 = this.oH.fN();
+    var x$13 = this.oH.fN();
     var x$16 = qual$4.j();
     this.vN = qual$4.i(x$13, this, null, x$16);
   }
@@ -107476,7 +107466,7 @@ $p.ai = (function() {
   return null;
 });
 $p.ae = (function() {
-  return $m_sci_Nil$().d($ct_sjsr_WrappedVarArgs__sjs_js_Array__(new $c_sjsr_WrappedVarArgs(), [this.fx(), this.fM()]));
+  return $m_sci_Nil$().d($ct_sjsr_WrappedVarArgs__sjs_js_Array__(new $c_sjsr_WrappedVarArgs(), [this.fx(), this.fN()]));
 });
 $p.D = (function() {
   return "Pat.Typed";
@@ -107491,7 +107481,7 @@ $p.E = (function(n) {
       break;
     }
     case 1: {
-      return this.fM();
+      return this.fN();
       break;
     }
     default: {
@@ -108448,11 +108438,11 @@ var $d_s_meta_Type$Annotate$TypeAnnotateImpl = new $TypeData().i($c_s_meta_Type$
 }));
 /** @constructor */
 function $c_s_meta_Type$AnonymousLambda$TypeAnonymousLambdaImpl(privatePrototype, privateParent, privateOrigin, _tpe) {
-  this.CW = null;
+  this.CX = null;
   this.XG = null;
   this.XF = null;
   this.xp = null;
-  this.CW = privatePrototype;
+  this.CX = privatePrototype;
   this.XG = privateParent;
   this.XF = privateOrigin;
   this.xp = _tpe;
@@ -108480,11 +108470,11 @@ $p.j = (function() {
 });
 $p.aV = (function() {
   if ((this.xp === null)) {
-    if ((!(this.CW !== null))) {
+    if ((!(this.CX !== null))) {
       throw $ct_jl_IllegalArgumentException__T__(new $c_jl_IllegalArgumentException(), "requirement failed: internal error when initializing TypeAnonymousLambdaImpl.tpe");
     }
-    var qual$3 = this.CW.aV();
-    var x$9 = this.CW.aV();
+    var qual$3 = this.CX.aV();
+    var x$9 = this.CX.aV();
     var x$12 = qual$3.j();
     this.xp = qual$3.i(x$9, this, null, x$12);
   }
@@ -108796,13 +108786,13 @@ $p.my = (function() {
   }
   return this.xu;
 });
-$p.fM = (function() {
+$p.fN = (function() {
   if ((this.xv === null)) {
     if ((!(this.l9 !== null))) {
       throw $ct_jl_IllegalArgumentException__T__(new $c_jl_IllegalArgumentException(), "requirement failed: internal error when initializing TypeApplyInfixImpl.rhs");
     }
-    var qual$5 = this.l9.fM();
-    var x$17 = this.l9.fM();
+    var qual$5 = this.l9.fN();
+    var x$17 = this.l9.fN();
     var x$20 = qual$5.j();
     this.xv = qual$5.i(x$17, this, null, x$20);
   }
@@ -108818,7 +108808,7 @@ $p.ai = (function() {
   return null;
 });
 $p.ae = (function() {
-  return $m_sci_Nil$().d($ct_sjsr_WrappedVarArgs__sjs_js_Array__(new $c_sjsr_WrappedVarArgs(), [this.hi(), this.my(), this.fM()]));
+  return $m_sci_Nil$().d($ct_sjsr_WrappedVarArgs__sjs_js_Array__(new $c_sjsr_WrappedVarArgs(), [this.hi(), this.my(), this.fN()]));
 });
 $p.D = (function() {
   return "Type.ApplyInfix";
@@ -108837,7 +108827,7 @@ $p.E = (function(n) {
       break;
     }
     case 2: {
-      return this.fM();
+      return this.fN();
       break;
     }
     default: {
@@ -108868,11 +108858,11 @@ var $d_s_meta_Type$ApplyInfix$TypeApplyInfixImpl = new $TypeData().i($c_s_meta_T
 }));
 /** @constructor */
 function $c_s_meta_Type$ByName$TypeByNameImpl(privatePrototype, privateParent, privateOrigin, _tpe) {
-  this.CX = null;
+  this.CY = null;
   this.XR = null;
   this.XQ = null;
   this.xz = null;
-  this.CX = privatePrototype;
+  this.CY = privatePrototype;
   this.XR = privateParent;
   this.XQ = privateOrigin;
   this.xz = _tpe;
@@ -108900,11 +108890,11 @@ $p.j = (function() {
 });
 $p.aV = (function() {
   if ((this.xz === null)) {
-    if ((!(this.CX !== null))) {
+    if ((!(this.CY !== null))) {
       throw $ct_jl_IllegalArgumentException__T__(new $c_jl_IllegalArgumentException(), "requirement failed: internal error when initializing TypeByNameImpl.tpe");
     }
-    var qual$3 = this.CX.aV();
-    var x$9 = this.CX.aV();
+    var qual$3 = this.CY.aV();
+    var x$9 = this.CY.aV();
     var x$12 = qual$3.j();
     this.xz = qual$3.i(x$9, this, null, x$12);
   }
@@ -109260,11 +109250,11 @@ var $d_s_meta_Type$Lambda$TypeLambdaImpl = new $TypeData().i($c_s_meta_Type$Lamb
 }));
 /** @constructor */
 function $c_s_meta_Type$Macro$TypeMacroImpl(privatePrototype, privateParent, privateOrigin, _body) {
-  this.CY = null;
+  this.CZ = null;
   this.Y1 = null;
   this.Y0 = null;
   this.xI = null;
-  this.CY = privatePrototype;
+  this.CZ = privatePrototype;
   this.Y1 = privateParent;
   this.Y0 = privateOrigin;
   this.xI = _body;
@@ -109292,11 +109282,11 @@ $p.j = (function() {
 });
 $p.aS = (function() {
   if ((this.xI === null)) {
-    if ((!(this.CY !== null))) {
+    if ((!(this.CZ !== null))) {
       throw $ct_jl_IllegalArgumentException__T__(new $c_jl_IllegalArgumentException(), "requirement failed: internal error when initializing TypeMacroImpl.body");
     }
-    var qual$3 = this.CY.aS();
-    var x$9 = this.CY.aS();
+    var qual$3 = this.CZ.aS();
+    var x$9 = this.CZ.aS();
     var x$12 = qual$3.j();
     this.xI = qual$3.i(x$9, this, null, x$12);
   }
@@ -109397,7 +109387,7 @@ $p.fX = (function() {
       throw $ct_jl_IllegalArgumentException__T__(new $c_jl_IllegalArgumentException(), "requirement failed: internal error when initializing TypeMatchImpl.cases");
     }
     var this$3 = this.qT.fX();
-    var f = ((el$2) => el$2.i(el$2, this, null, el$2.D8));
+    var f = ((el$2) => el$2.i(el$2, this, null, el$2.D9));
     if ((this$3 === $m_sci_Nil$())) {
       var $x_1 = $m_sci_Nil$();
     } else {
@@ -109616,12 +109606,12 @@ $p.sQ = (function() {
   }
   return this.xS;
 });
-$p.AL = (function() {
+$p.AM = (function() {
   if ((this.xN === null)) {
     if ((!(this.hS !== null))) {
       throw $ct_jl_IllegalArgumentException__T__(new $c_jl_IllegalArgumentException(), "requirement failed: internal error when initializing TypeParamImpl.cbounds");
     }
-    var this$3 = this.hS.AL();
+    var this$3 = this.hS.AM();
     var f = ((el$2) => el$2.i(el$2, this, null, el$2.j()));
     if ((this$3 === $m_sci_Nil$())) {
       var $x_1 = $m_sci_Nil$();
@@ -109653,7 +109643,7 @@ $p.ai = (function() {
   return null;
 });
 $p.ae = (function() {
-  return $m_sci_Nil$().L(this.aA()).L($m_sci_Nil$().d($ct_sjsr_WrappedVarArgs__sjs_js_Array__(new $c_sjsr_WrappedVarArgs(), [this.b5()]))).L(this.ba()).L($m_sci_Nil$().d($ct_sjsr_WrappedVarArgs__sjs_js_Array__(new $c_sjsr_WrappedVarArgs(), [this.sH()]))).L(this.sQ()).L($m_sci_Nil$()).L(this.AL()).L($m_sci_Nil$());
+  return $m_sci_Nil$().L(this.aA()).L($m_sci_Nil$().d($ct_sjsr_WrappedVarArgs__sjs_js_Array__(new $c_sjsr_WrappedVarArgs(), [this.b5()]))).L(this.ba()).L($m_sci_Nil$().d($ct_sjsr_WrappedVarArgs__sjs_js_Array__(new $c_sjsr_WrappedVarArgs(), [this.sH()]))).L(this.sQ()).L($m_sci_Nil$()).L(this.AM()).L($m_sci_Nil$());
 });
 $p.D = (function() {
   return "Type.Param";
@@ -109684,7 +109674,7 @@ $p.E = (function(n) {
       break;
     }
     case 5: {
-      return this.AL();
+      return this.AM();
       break;
     }
     default: {
@@ -109941,12 +109931,12 @@ $p.af = (function() {
 $p.j = (function() {
   return this.Ym;
 });
-$p.Bq = (function() {
+$p.Br = (function() {
   if ((this.y0 === null)) {
     if ((!(this.y1 !== null))) {
       throw $ct_jl_IllegalArgumentException__T__(new $c_jl_IllegalArgumentException(), "requirement failed: internal error when initializing TypeRefineImpl.tpe");
     }
-    var this$2 = this.y1.Bq();
+    var this$2 = this.y1.Br();
     if (this$2.g()) {
       var $x_1 = $m_s_None$();
     } else {
@@ -109994,7 +109984,7 @@ $p.ai = (function() {
   return null;
 });
 $p.ae = (function() {
-  return $m_sci_Nil$().L(this.Bq().bl()).L($m_sci_Nil$()).L(this.bp()).L($m_sci_Nil$());
+  return $m_sci_Nil$().L(this.Br().bl()).L($m_sci_Nil$()).L(this.bp()).L($m_sci_Nil$());
 });
 $p.D = (function() {
   return "Type.Refine";
@@ -110005,7 +109995,7 @@ $p.y = (function() {
 $p.E = (function(n) {
   switch (n) {
     case 0: {
-      return this.Bq();
+      return this.Br();
       break;
     }
     case 1: {
@@ -110040,11 +110030,11 @@ var $d_s_meta_Type$Refine$TypeRefineImpl = new $TypeData().i($c_s_meta_Type$Refi
 }));
 /** @constructor */
 function $c_s_meta_Type$Repeated$TypeRepeatedImpl(privatePrototype, privateParent, privateOrigin, _tpe) {
-  this.D4 = null;
+  this.D5 = null;
   this.Yp = null;
   this.Yo = null;
   this.y2 = null;
-  this.D4 = privatePrototype;
+  this.D5 = privatePrototype;
   this.Yp = privateParent;
   this.Yo = privateOrigin;
   this.y2 = _tpe;
@@ -110072,11 +110062,11 @@ $p.j = (function() {
 });
 $p.aV = (function() {
   if ((this.y2 === null)) {
-    if ((!(this.D4 !== null))) {
+    if ((!(this.D5 !== null))) {
       throw $ct_jl_IllegalArgumentException__T__(new $c_jl_IllegalArgumentException(), "requirement failed: internal error when initializing TypeRepeatedImpl.tpe");
     }
-    var qual$3 = this.D4.aV();
-    var x$9 = this.D4.aV();
+    var qual$3 = this.D5.aV();
+    var x$9 = this.D5.aV();
     var x$12 = qual$3.j();
     this.y2 = qual$3.i(x$9, this, null, x$12);
   }
@@ -110303,13 +110293,13 @@ $p.hi = (function() {
   }
   return this.yb;
 });
-$p.fM = (function() {
+$p.fN = (function() {
   if ((this.yc === null)) {
     if ((!(this.oS !== null))) {
       throw $ct_jl_IllegalArgumentException__T__(new $c_jl_IllegalArgumentException(), "requirement failed: internal error when initializing TypeWithImpl.rhs");
     }
-    var qual$4 = this.oS.fM();
-    var x$13 = this.oS.fM();
+    var qual$4 = this.oS.fN();
+    var x$13 = this.oS.fN();
     var x$16 = qual$4.j();
     this.yc = qual$4.i(x$13, this, null, x$16);
   }
@@ -110325,7 +110315,7 @@ $p.ai = (function() {
   return null;
 });
 $p.ae = (function() {
-  return $m_sci_Nil$().d($ct_sjsr_WrappedVarArgs__sjs_js_Array__(new $c_sjsr_WrappedVarArgs(), [this.hi(), this.fM()]));
+  return $m_sci_Nil$().d($ct_sjsr_WrappedVarArgs__sjs_js_Array__(new $c_sjsr_WrappedVarArgs(), [this.hi(), this.fN()]));
 });
 $p.D = (function() {
   return "Type.With";
@@ -110340,7 +110330,7 @@ $p.E = (function(n) {
       break;
     }
     case 1: {
-      return this.fM();
+      return this.fN();
       break;
     }
     default: {
@@ -110373,12 +110363,12 @@ var $d_s_meta_Type$With$TypeWithImpl = new $TypeData().i($c_s_meta_Type$With$Typ
 function $c_s_meta_TypeCase$TypeCaseImpl(privatePrototype, privateParent, privateOrigin, _pat, _body) {
   this.oT = null;
   this.YE = null;
-  this.D8 = null;
+  this.D9 = null;
   this.ye = null;
   this.yd = null;
   this.oT = privatePrototype;
   this.YE = privateParent;
-  this.D8 = privateOrigin;
+  this.D9 = privateOrigin;
   this.ye = _pat;
   this.yd = _body;
 }
@@ -110401,15 +110391,15 @@ $p.af = (function() {
   return this.YE;
 });
 $p.j = (function() {
-  return this.D8;
+  return this.D9;
 });
-$p.Bd = (function() {
+$p.Be = (function() {
   if ((this.ye === null)) {
     if ((!(this.oT !== null))) {
       throw $ct_jl_IllegalArgumentException__T__(new $c_jl_IllegalArgumentException(), "requirement failed: internal error when initializing TypeCaseImpl.pat");
     }
-    var qual$3 = this.oT.Bd();
-    var x$9 = this.oT.Bd();
+    var qual$3 = this.oT.Be();
+    var x$9 = this.oT.Be();
     var x$12 = qual$3.j();
     this.ye = qual$3.i(x$9, this, null, x$12);
   }
@@ -110437,7 +110427,7 @@ $p.ai = (function() {
   return null;
 });
 $p.ae = (function() {
-  return $m_sci_Nil$().d($ct_sjsr_WrappedVarArgs__sjs_js_Array__(new $c_sjsr_WrappedVarArgs(), [this.Bd(), this.kr()]));
+  return $m_sci_Nil$().d($ct_sjsr_WrappedVarArgs__sjs_js_Array__(new $c_sjsr_WrappedVarArgs(), [this.Be(), this.kr()]));
 });
 $p.D = (function() {
   return "TypeCase";
@@ -110448,7 +110438,7 @@ $p.y = (function() {
 $p.E = (function(n) {
   switch (n) {
     case 0: {
-      return this.Bd();
+      return this.Be();
       break;
     }
     case 1: {
@@ -110480,10 +110470,10 @@ var $d_s_meta_TypeCase$TypeCaseImpl = new $TypeData().i($c_s_meta_TypeCase$TypeC
 }));
 /** @constructor */
 function $c_s_meta_tokens_Token$At(input, dialect, start) {
-  this.EJ = null;
+  this.EK = null;
   this.Mg = null;
   this.yM = 0;
-  this.EJ = input;
+  this.EK = input;
   this.Mg = dialect;
   this.yM = start;
   var result$macro$2 = (input !== null);
@@ -110520,7 +110510,7 @@ function $h_s_meta_tokens_Token$At() {
 }
 $h_s_meta_tokens_Token$At.prototype = $p;
 $p.aN = (function() {
-  return this.EJ;
+  return this.EK;
 });
 $p.aT = (function() {
   return this.Mg;
@@ -110529,7 +110519,7 @@ $p.aH = (function() {
   return this.yM;
 });
 $p.a4 = (function() {
-  return new $c_s_meta_inputs_Position$Range(this.EJ, this.yM, this.a7());
+  return new $c_s_meta_inputs_Position$Range(this.EK, this.yM, this.a7());
 });
 $p.n = (function() {
   return $m_s_meta_internal_prettyprinters_TokenToString$().b0(this);
@@ -110564,7 +110554,7 @@ $p.y = (function() {
 $p.E = (function(n) {
   switch (n) {
     case 0: {
-      return this.EJ;
+      return this.EK;
       break;
     }
     case 1: {
@@ -110612,10 +110602,10 @@ function $isArrayOf_s_meta_tokens_Token$CloseDelim(obj, depth) {
 }
 /** @constructor */
 function $c_s_meta_tokens_Token$Colon(input, dialect, start) {
-  this.EM = null;
+  this.EN = null;
   this.Mj = null;
   this.yO = 0;
-  this.EM = input;
+  this.EN = input;
   this.Mj = dialect;
   this.yO = start;
   var result$macro$2 = (input !== null);
@@ -110652,7 +110642,7 @@ function $h_s_meta_tokens_Token$Colon() {
 }
 $h_s_meta_tokens_Token$Colon.prototype = $p;
 $p.aN = (function() {
-  return this.EM;
+  return this.EN;
 });
 $p.aT = (function() {
   return this.Mj;
@@ -110661,7 +110651,7 @@ $p.aH = (function() {
   return this.yO;
 });
 $p.a4 = (function() {
-  return new $c_s_meta_inputs_Position$Range(this.EM, this.yO, this.a7());
+  return new $c_s_meta_inputs_Position$Range(this.EN, this.yO, this.a7());
 });
 $p.n = (function() {
   return $m_s_meta_internal_prettyprinters_TokenToString$().b0(this);
@@ -110696,7 +110686,7 @@ $p.y = (function() {
 $p.E = (function(n) {
   switch (n) {
     case 0: {
-      return this.EM;
+      return this.EN;
       break;
     }
     case 1: {
@@ -110732,10 +110722,10 @@ var $d_s_meta_tokens_Token$Colon = new $TypeData().i($c_s_meta_tokens_Token$Colo
 }));
 /** @constructor */
 function $c_s_meta_tokens_Token$Comma(input, dialect, start) {
-  this.EN = null;
+  this.EO = null;
   this.Mk = null;
   this.yP = 0;
-  this.EN = input;
+  this.EO = input;
   this.Mk = dialect;
   this.yP = start;
   var result$macro$2 = (input !== null);
@@ -110772,7 +110762,7 @@ function $h_s_meta_tokens_Token$Comma() {
 }
 $h_s_meta_tokens_Token$Comma.prototype = $p;
 $p.aN = (function() {
-  return this.EN;
+  return this.EO;
 });
 $p.aT = (function() {
   return this.Mk;
@@ -110781,7 +110771,7 @@ $p.aH = (function() {
   return this.yP;
 });
 $p.a4 = (function() {
-  return new $c_s_meta_inputs_Position$Range(this.EN, this.yP, this.a7());
+  return new $c_s_meta_inputs_Position$Range(this.EO, this.yP, this.a7());
 });
 $p.n = (function() {
   return $m_s_meta_internal_prettyprinters_TokenToString$().b0(this);
@@ -110816,7 +110806,7 @@ $p.y = (function() {
 $p.E = (function(n) {
   switch (n) {
     case 0: {
-      return this.EN;
+      return this.EO;
       break;
     }
     case 1: {
@@ -110852,16 +110842,16 @@ var $d_s_meta_tokens_Token$Comma = new $TypeData().i($c_s_meta_tokens_Token$Comm
 }));
 /** @constructor */
 function $c_s_meta_tokens_Token$Constant$Char(input, dialect, start, end, value) {
-  this.ES = null;
+  this.ET = null;
   this.Mm = null;
-  this.ET = 0;
-  this.ER = 0;
   this.EU = 0;
-  this.ES = input;
+  this.ES = 0;
+  this.EV = 0;
+  this.ET = input;
   this.Mm = dialect;
-  this.ET = start;
-  this.ER = end;
-  this.EU = value;
+  this.EU = start;
+  this.ES = end;
+  this.EV = value;
   var result$macro$2 = (input !== null);
   var x1 = (result$macro$2 ? $ct_T2__O__O__(new $c_T2(), true, $m_sci_Nil$()) : $ct_T2__O__O__(new $c_T2(), false, $m_sci_Nil$().d($ct_sjsr_WrappedVarArgs__sjs_js_Array__(new $c_sjsr_WrappedVarArgs(), ["this.input is equal to null"]))));
   matchEnd8: {
@@ -110896,19 +110886,19 @@ function $h_s_meta_tokens_Token$Constant$Char() {
 }
 $h_s_meta_tokens_Token$Constant$Char.prototype = $p;
 $p.aN = (function() {
-  return this.ES;
+  return this.ET;
 });
 $p.aT = (function() {
   return this.Mm;
 });
 $p.aH = (function() {
-  return this.ET;
+  return this.EU;
 });
 $p.a7 = (function() {
-  return this.ER;
+  return this.ES;
 });
 $p.a4 = (function() {
-  return new $c_s_meta_inputs_Position$Range(this.ES, this.ET, this.ER);
+  return new $c_s_meta_inputs_Position$Range(this.ET, this.EU, this.ES);
 });
 $p.n = (function() {
   return $m_s_meta_internal_prettyprinters_TokenToString$().b0(this);
@@ -110940,7 +110930,7 @@ $p.y = (function() {
 $p.E = (function(n) {
   switch (n) {
     case 0: {
-      return this.ES;
+      return this.ET;
       break;
     }
     case 1: {
@@ -110948,15 +110938,15 @@ $p.E = (function(n) {
       break;
     }
     case 2: {
-      return this.ET;
+      return this.EU;
       break;
     }
     case 3: {
-      return this.ER;
+      return this.ES;
       break;
     }
     case 4: {
-      return $bC(this.EU);
+      return $bC(this.EV);
       break;
     }
     default: {
@@ -110984,16 +110974,16 @@ var $d_s_meta_tokens_Token$Constant$Char = new $TypeData().i($c_s_meta_tokens_To
 }));
 /** @constructor */
 function $c_s_meta_tokens_Token$Constant$String(input, dialect, start, end, value) {
-  this.Fc = null;
+  this.Fd = null;
   this.Mr = null;
-  this.Fd = 0;
-  this.Fb = 0;
-  this.Fe = null;
-  this.Fc = input;
+  this.Fe = 0;
+  this.Fc = 0;
+  this.Ff = null;
+  this.Fd = input;
   this.Mr = dialect;
-  this.Fd = start;
-  this.Fb = end;
-  this.Fe = value;
+  this.Fe = start;
+  this.Fc = end;
+  this.Ff = value;
   var result$macro$2 = (input !== null);
   var x1 = (result$macro$2 ? $ct_T2__O__O__(new $c_T2(), true, $m_sci_Nil$()) : $ct_T2__O__O__(new $c_T2(), false, $m_sci_Nil$().d($ct_sjsr_WrappedVarArgs__sjs_js_Array__(new $c_sjsr_WrappedVarArgs(), ["this.input is equal to null"]))));
   matchEnd8: {
@@ -111041,19 +111031,19 @@ function $h_s_meta_tokens_Token$Constant$String() {
 }
 $h_s_meta_tokens_Token$Constant$String.prototype = $p;
 $p.aN = (function() {
-  return this.Fc;
+  return this.Fd;
 });
 $p.aT = (function() {
   return this.Mr;
 });
 $p.aH = (function() {
-  return this.Fd;
+  return this.Fe;
 });
 $p.a7 = (function() {
-  return this.Fb;
+  return this.Fc;
 });
 $p.a4 = (function() {
-  return new $c_s_meta_inputs_Position$Range(this.Fc, this.Fd, this.Fb);
+  return new $c_s_meta_inputs_Position$Range(this.Fd, this.Fe, this.Fc);
 });
 $p.n = (function() {
   return $m_s_meta_internal_prettyprinters_TokenToString$().b0(this);
@@ -111085,7 +111075,7 @@ $p.y = (function() {
 $p.E = (function(n) {
   switch (n) {
     case 0: {
-      return this.Fc;
+      return this.Fd;
       break;
     }
     case 1: {
@@ -111093,15 +111083,15 @@ $p.E = (function(n) {
       break;
     }
     case 2: {
-      return this.Fd;
+      return this.Fe;
       break;
     }
     case 3: {
-      return this.Fb;
+      return this.Fc;
       break;
     }
     case 4: {
-      return this.Fe;
+      return this.Ff;
       break;
     }
     default: {
@@ -111129,16 +111119,16 @@ var $d_s_meta_tokens_Token$Constant$String = new $TypeData().i($c_s_meta_tokens_
 }));
 /** @constructor */
 function $c_s_meta_tokens_Token$Constant$Symbol(input, dialect, start, end, value) {
-  this.Fg = null;
+  this.Fh = null;
   this.Ms = null;
-  this.Fh = 0;
-  this.Ff = 0;
-  this.Fi = null;
-  this.Fg = input;
+  this.Fi = 0;
+  this.Fg = 0;
+  this.Fj = null;
+  this.Fh = input;
   this.Ms = dialect;
-  this.Fh = start;
-  this.Ff = end;
-  this.Fi = value;
+  this.Fi = start;
+  this.Fg = end;
+  this.Fj = value;
   var result$macro$2 = (input !== null);
   var x1 = (result$macro$2 ? $ct_T2__O__O__(new $c_T2(), true, $m_sci_Nil$()) : $ct_T2__O__O__(new $c_T2(), false, $m_sci_Nil$().d($ct_sjsr_WrappedVarArgs__sjs_js_Array__(new $c_sjsr_WrappedVarArgs(), ["this.input is equal to null"]))));
   matchEnd8: {
@@ -111186,19 +111176,19 @@ function $h_s_meta_tokens_Token$Constant$Symbol() {
 }
 $h_s_meta_tokens_Token$Constant$Symbol.prototype = $p;
 $p.aN = (function() {
-  return this.Fg;
+  return this.Fh;
 });
 $p.aT = (function() {
   return this.Ms;
 });
 $p.aH = (function() {
-  return this.Fh;
+  return this.Fi;
 });
 $p.a7 = (function() {
-  return this.Ff;
+  return this.Fg;
 });
 $p.a4 = (function() {
-  return new $c_s_meta_inputs_Position$Range(this.Fg, this.Fh, this.Ff);
+  return new $c_s_meta_inputs_Position$Range(this.Fh, this.Fi, this.Fg);
 });
 $p.n = (function() {
   return $m_s_meta_internal_prettyprinters_TokenToString$().b0(this);
@@ -111230,7 +111220,7 @@ $p.y = (function() {
 $p.E = (function(n) {
   switch (n) {
     case 0: {
-      return this.Fg;
+      return this.Fh;
       break;
     }
     case 1: {
@@ -111238,15 +111228,15 @@ $p.E = (function(n) {
       break;
     }
     case 2: {
-      return this.Fh;
+      return this.Fi;
       break;
     }
     case 3: {
-      return this.Ff;
+      return this.Fg;
       break;
     }
     case 4: {
-      return this.Fi;
+      return this.Fj;
       break;
     }
     default: {
@@ -111274,10 +111264,10 @@ var $d_s_meta_tokens_Token$Constant$Symbol = new $TypeData().i($c_s_meta_tokens_
 }));
 /** @constructor */
 function $c_s_meta_tokens_Token$ContextArrow(input, dialect, start) {
-  this.Fj = null;
+  this.Fk = null;
   this.Mt = null;
   this.yR = 0;
-  this.Fj = input;
+  this.Fk = input;
   this.Mt = dialect;
   this.yR = start;
   var result$macro$2 = (input !== null);
@@ -111314,7 +111304,7 @@ function $h_s_meta_tokens_Token$ContextArrow() {
 }
 $h_s_meta_tokens_Token$ContextArrow.prototype = $p;
 $p.aN = (function() {
-  return this.Fj;
+  return this.Fk;
 });
 $p.aT = (function() {
   return this.Mt;
@@ -111323,7 +111313,7 @@ $p.aH = (function() {
   return this.yR;
 });
 $p.a4 = (function() {
-  return new $c_s_meta_inputs_Position$Range(this.Fj, this.yR, this.a7());
+  return new $c_s_meta_inputs_Position$Range(this.Fk, this.yR, this.a7());
 });
 $p.n = (function() {
   return $m_s_meta_internal_prettyprinters_TokenToString$().b0(this);
@@ -111358,7 +111348,7 @@ $p.y = (function() {
 $p.E = (function(n) {
   switch (n) {
     case 0: {
-      return this.Fj;
+      return this.Fk;
       break;
     }
     case 1: {
@@ -111394,10 +111384,10 @@ var $d_s_meta_tokens_Token$ContextArrow = new $TypeData().i($c_s_meta_tokens_Tok
 }));
 /** @constructor */
 function $c_s_meta_tokens_Token$Dot(input, dialect, start) {
-  this.Fk = null;
+  this.Fl = null;
   this.Mu = null;
   this.yS = 0;
-  this.Fk = input;
+  this.Fl = input;
   this.Mu = dialect;
   this.yS = start;
   var result$macro$2 = (input !== null);
@@ -111434,7 +111424,7 @@ function $h_s_meta_tokens_Token$Dot() {
 }
 $h_s_meta_tokens_Token$Dot.prototype = $p;
 $p.aN = (function() {
-  return this.Fk;
+  return this.Fl;
 });
 $p.aT = (function() {
   return this.Mu;
@@ -111443,7 +111433,7 @@ $p.aH = (function() {
   return this.yS;
 });
 $p.a4 = (function() {
-  return new $c_s_meta_inputs_Position$Range(this.Fk, this.yS, this.a7());
+  return new $c_s_meta_inputs_Position$Range(this.Fl, this.yS, this.a7());
 });
 $p.n = (function() {
   return $m_s_meta_internal_prettyprinters_TokenToString$().b0(this);
@@ -111478,7 +111468,7 @@ $p.y = (function() {
 $p.E = (function(n) {
   switch (n) {
     case 0: {
-      return this.Fk;
+      return this.Fl;
       break;
     }
     case 1: {
@@ -111514,10 +111504,10 @@ var $d_s_meta_tokens_Token$Dot = new $TypeData().i($c_s_meta_tokens_Token$Dot, "
 }));
 /** @constructor */
 function $c_s_meta_tokens_Token$Equals(input, dialect, start) {
-  this.Fm = null;
+  this.Fn = null;
   this.Mx = null;
   this.yT = 0;
-  this.Fm = input;
+  this.Fn = input;
   this.Mx = dialect;
   this.yT = start;
   var result$macro$2 = (input !== null);
@@ -111554,7 +111544,7 @@ function $h_s_meta_tokens_Token$Equals() {
 }
 $h_s_meta_tokens_Token$Equals.prototype = $p;
 $p.aN = (function() {
-  return this.Fm;
+  return this.Fn;
 });
 $p.aT = (function() {
   return this.Mx;
@@ -111563,7 +111553,7 @@ $p.aH = (function() {
   return this.yT;
 });
 $p.a4 = (function() {
-  return new $c_s_meta_inputs_Position$Range(this.Fm, this.yT, this.a7());
+  return new $c_s_meta_inputs_Position$Range(this.Fn, this.yT, this.a7());
 });
 $p.n = (function() {
   return $m_s_meta_internal_prettyprinters_TokenToString$().b0(this);
@@ -111598,7 +111588,7 @@ $p.y = (function() {
 $p.E = (function(n) {
   switch (n) {
     case 0: {
-      return this.Fm;
+      return this.Fn;
       break;
     }
     case 1: {
@@ -111640,10 +111630,10 @@ function $isArrayOf_s_meta_tokens_Token$HSpace(obj, depth) {
 }
 /** @constructor */
 function $c_s_meta_tokens_Token$Hash(input, dialect, start) {
-  this.Fo = null;
+  this.Fp = null;
   this.Mz = null;
   this.yV = 0;
-  this.Fo = input;
+  this.Fp = input;
   this.Mz = dialect;
   this.yV = start;
   var result$macro$2 = (input !== null);
@@ -111680,7 +111670,7 @@ function $h_s_meta_tokens_Token$Hash() {
 }
 $h_s_meta_tokens_Token$Hash.prototype = $p;
 $p.aN = (function() {
-  return this.Fo;
+  return this.Fp;
 });
 $p.aT = (function() {
   return this.Mz;
@@ -111689,7 +111679,7 @@ $p.aH = (function() {
   return this.yV;
 });
 $p.a4 = (function() {
-  return new $c_s_meta_inputs_Position$Range(this.Fo, this.yV, this.a7());
+  return new $c_s_meta_inputs_Position$Range(this.Fp, this.yV, this.a7());
 });
 $p.n = (function() {
   return $m_s_meta_internal_prettyprinters_TokenToString$().b0(this);
@@ -111724,7 +111714,7 @@ $p.y = (function() {
 $p.E = (function(n) {
   switch (n) {
     case 0: {
-      return this.Fo;
+      return this.Fp;
       break;
     }
     case 1: {
@@ -111760,10 +111750,10 @@ var $d_s_meta_tokens_Token$Hash = new $TypeData().i($c_s_meta_tokens_Token$Hash,
 }));
 /** @constructor */
 function $c_s_meta_tokens_Token$KwAbstract(input, dialect, start) {
-  this.FS = null;
+  this.FT = null;
   this.MJ = null;
   this.yW = 0;
-  this.FS = input;
+  this.FT = input;
   this.MJ = dialect;
   this.yW = start;
   var result$macro$2 = (input !== null);
@@ -111800,7 +111790,7 @@ function $h_s_meta_tokens_Token$KwAbstract() {
 }
 $h_s_meta_tokens_Token$KwAbstract.prototype = $p;
 $p.aN = (function() {
-  return this.FS;
+  return this.FT;
 });
 $p.aT = (function() {
   return this.MJ;
@@ -111809,7 +111799,7 @@ $p.aH = (function() {
   return this.yW;
 });
 $p.a4 = (function() {
-  return new $c_s_meta_inputs_Position$Range(this.FS, this.yW, this.a7());
+  return new $c_s_meta_inputs_Position$Range(this.FT, this.yW, this.a7());
 });
 $p.n = (function() {
   return $m_s_meta_internal_prettyprinters_TokenToString$().b0(this);
@@ -111844,7 +111834,7 @@ $p.y = (function() {
 $p.E = (function(n) {
   switch (n) {
     case 0: {
-      return this.FS;
+      return this.FT;
       break;
     }
     case 1: {
@@ -111880,10 +111870,10 @@ var $d_s_meta_tokens_Token$KwAbstract = new $TypeData().i($c_s_meta_tokens_Token
 }));
 /** @constructor */
 function $c_s_meta_tokens_Token$KwFinal(input, dialect, start) {
-  this.G3 = null;
+  this.G4 = null;
   this.MU = null;
   this.z7 = 0;
-  this.G3 = input;
+  this.G4 = input;
   this.MU = dialect;
   this.z7 = start;
   var result$macro$2 = (input !== null);
@@ -111920,7 +111910,7 @@ function $h_s_meta_tokens_Token$KwFinal() {
 }
 $h_s_meta_tokens_Token$KwFinal.prototype = $p;
 $p.aN = (function() {
-  return this.G3;
+  return this.G4;
 });
 $p.aT = (function() {
   return this.MU;
@@ -111929,7 +111919,7 @@ $p.aH = (function() {
   return this.z7;
 });
 $p.a4 = (function() {
-  return new $c_s_meta_inputs_Position$Range(this.G3, this.z7, this.a7());
+  return new $c_s_meta_inputs_Position$Range(this.G4, this.z7, this.a7());
 });
 $p.n = (function() {
   return $m_s_meta_internal_prettyprinters_TokenToString$().b0(this);
@@ -111964,7 +111954,7 @@ $p.y = (function() {
 $p.E = (function(n) {
   switch (n) {
     case 0: {
-      return this.G3;
+      return this.G4;
       break;
     }
     case 1: {
@@ -112000,10 +111990,10 @@ var $d_s_meta_tokens_Token$KwFinal = new $TypeData().i($c_s_meta_tokens_Token$Kw
 }));
 /** @constructor */
 function $c_s_meta_tokens_Token$KwImplicit(input, dialect, start) {
-  this.G9 = null;
+  this.Ga = null;
   this.N0 = null;
   this.zd = 0;
-  this.G9 = input;
+  this.Ga = input;
   this.N0 = dialect;
   this.zd = start;
   var result$macro$2 = (input !== null);
@@ -112040,7 +112030,7 @@ function $h_s_meta_tokens_Token$KwImplicit() {
 }
 $h_s_meta_tokens_Token$KwImplicit.prototype = $p;
 $p.aN = (function() {
-  return this.G9;
+  return this.Ga;
 });
 $p.aT = (function() {
   return this.N0;
@@ -112049,7 +112039,7 @@ $p.aH = (function() {
   return this.zd;
 });
 $p.a4 = (function() {
-  return new $c_s_meta_inputs_Position$Range(this.G9, this.zd, this.a7());
+  return new $c_s_meta_inputs_Position$Range(this.Ga, this.zd, this.a7());
 });
 $p.n = (function() {
   return $m_s_meta_internal_prettyprinters_TokenToString$().b0(this);
@@ -112084,7 +112074,7 @@ $p.y = (function() {
 $p.E = (function(n) {
   switch (n) {
     case 0: {
-      return this.G9;
+      return this.Ga;
       break;
     }
     case 1: {
@@ -112120,10 +112110,10 @@ var $d_s_meta_tokens_Token$KwImplicit = new $TypeData().i($c_s_meta_tokens_Token
 }));
 /** @constructor */
 function $c_s_meta_tokens_Token$KwLazy(input, dialect, start) {
-  this.Gb = null;
+  this.Gc = null;
   this.N2 = null;
   this.zf = 0;
-  this.Gb = input;
+  this.Gc = input;
   this.N2 = dialect;
   this.zf = start;
   var result$macro$2 = (input !== null);
@@ -112160,7 +112150,7 @@ function $h_s_meta_tokens_Token$KwLazy() {
 }
 $h_s_meta_tokens_Token$KwLazy.prototype = $p;
 $p.aN = (function() {
-  return this.Gb;
+  return this.Gc;
 });
 $p.aT = (function() {
   return this.N2;
@@ -112169,7 +112159,7 @@ $p.aH = (function() {
   return this.zf;
 });
 $p.a4 = (function() {
-  return new $c_s_meta_inputs_Position$Range(this.Gb, this.zf, this.a7());
+  return new $c_s_meta_inputs_Position$Range(this.Gc, this.zf, this.a7());
 });
 $p.n = (function() {
   return $m_s_meta_internal_prettyprinters_TokenToString$().b0(this);
@@ -112204,7 +112194,7 @@ $p.y = (function() {
 $p.E = (function(n) {
   switch (n) {
     case 0: {
-      return this.Gb;
+      return this.Gc;
       break;
     }
     case 1: {
@@ -112240,10 +112230,10 @@ var $d_s_meta_tokens_Token$KwLazy = new $TypeData().i($c_s_meta_tokens_Token$KwL
 }));
 /** @constructor */
 function $c_s_meta_tokens_Token$KwOverride(input, dialect, start) {
-  this.Gh = null;
+  this.Gi = null;
   this.N8 = null;
   this.zl = 0;
-  this.Gh = input;
+  this.Gi = input;
   this.N8 = dialect;
   this.zl = start;
   var result$macro$2 = (input !== null);
@@ -112280,7 +112270,7 @@ function $h_s_meta_tokens_Token$KwOverride() {
 }
 $h_s_meta_tokens_Token$KwOverride.prototype = $p;
 $p.aN = (function() {
-  return this.Gh;
+  return this.Gi;
 });
 $p.aT = (function() {
   return this.N8;
@@ -112289,7 +112279,7 @@ $p.aH = (function() {
   return this.zl;
 });
 $p.a4 = (function() {
-  return new $c_s_meta_inputs_Position$Range(this.Gh, this.zl, this.a7());
+  return new $c_s_meta_inputs_Position$Range(this.Gi, this.zl, this.a7());
 });
 $p.n = (function() {
   return $m_s_meta_internal_prettyprinters_TokenToString$().b0(this);
@@ -112324,7 +112314,7 @@ $p.y = (function() {
 $p.E = (function(n) {
   switch (n) {
     case 0: {
-      return this.Gh;
+      return this.Gi;
       break;
     }
     case 1: {
@@ -112360,10 +112350,10 @@ var $d_s_meta_tokens_Token$KwOverride = new $TypeData().i($c_s_meta_tokens_Token
 }));
 /** @constructor */
 function $c_s_meta_tokens_Token$KwPrivate(input, dialect, start) {
-  this.Gj = null;
+  this.Gk = null;
   this.Na = null;
   this.zn = 0;
-  this.Gj = input;
+  this.Gk = input;
   this.Na = dialect;
   this.zn = start;
   var result$macro$2 = (input !== null);
@@ -112400,7 +112390,7 @@ function $h_s_meta_tokens_Token$KwPrivate() {
 }
 $h_s_meta_tokens_Token$KwPrivate.prototype = $p;
 $p.aN = (function() {
-  return this.Gj;
+  return this.Gk;
 });
 $p.aT = (function() {
   return this.Na;
@@ -112409,7 +112399,7 @@ $p.aH = (function() {
   return this.zn;
 });
 $p.a4 = (function() {
-  return new $c_s_meta_inputs_Position$Range(this.Gj, this.zn, this.a7());
+  return new $c_s_meta_inputs_Position$Range(this.Gk, this.zn, this.a7());
 });
 $p.n = (function() {
   return $m_s_meta_internal_prettyprinters_TokenToString$().b0(this);
@@ -112444,7 +112434,7 @@ $p.y = (function() {
 $p.E = (function(n) {
   switch (n) {
     case 0: {
-      return this.Gj;
+      return this.Gk;
       break;
     }
     case 1: {
@@ -112480,10 +112470,10 @@ var $d_s_meta_tokens_Token$KwPrivate = new $TypeData().i($c_s_meta_tokens_Token$
 }));
 /** @constructor */
 function $c_s_meta_tokens_Token$KwProtected(input, dialect, start) {
-  this.Gk = null;
+  this.Gl = null;
   this.Nb = null;
   this.zo = 0;
-  this.Gk = input;
+  this.Gl = input;
   this.Nb = dialect;
   this.zo = start;
   var result$macro$2 = (input !== null);
@@ -112520,7 +112510,7 @@ function $h_s_meta_tokens_Token$KwProtected() {
 }
 $h_s_meta_tokens_Token$KwProtected.prototype = $p;
 $p.aN = (function() {
-  return this.Gk;
+  return this.Gl;
 });
 $p.aT = (function() {
   return this.Nb;
@@ -112529,7 +112519,7 @@ $p.aH = (function() {
   return this.zo;
 });
 $p.a4 = (function() {
-  return new $c_s_meta_inputs_Position$Range(this.Gk, this.zo, this.a7());
+  return new $c_s_meta_inputs_Position$Range(this.Gl, this.zo, this.a7());
 });
 $p.n = (function() {
   return $m_s_meta_internal_prettyprinters_TokenToString$().b0(this);
@@ -112564,7 +112554,7 @@ $p.y = (function() {
 $p.E = (function(n) {
   switch (n) {
     case 0: {
-      return this.Gk;
+      return this.Gl;
       break;
     }
     case 1: {
@@ -112600,10 +112590,10 @@ var $d_s_meta_tokens_Token$KwProtected = new $TypeData().i($c_s_meta_tokens_Toke
 }));
 /** @constructor */
 function $c_s_meta_tokens_Token$KwSealed(input, dialect, start) {
-  this.Gm = null;
+  this.Gn = null;
   this.Nd = null;
   this.zq = 0;
-  this.Gm = input;
+  this.Gn = input;
   this.Nd = dialect;
   this.zq = start;
   var result$macro$2 = (input !== null);
@@ -112640,7 +112630,7 @@ function $h_s_meta_tokens_Token$KwSealed() {
 }
 $h_s_meta_tokens_Token$KwSealed.prototype = $p;
 $p.aN = (function() {
-  return this.Gm;
+  return this.Gn;
 });
 $p.aT = (function() {
   return this.Nd;
@@ -112649,7 +112639,7 @@ $p.aH = (function() {
   return this.zq;
 });
 $p.a4 = (function() {
-  return new $c_s_meta_inputs_Position$Range(this.Gm, this.zq, this.a7());
+  return new $c_s_meta_inputs_Position$Range(this.Gn, this.zq, this.a7());
 });
 $p.n = (function() {
   return $m_s_meta_internal_prettyprinters_TokenToString$().b0(this);
@@ -112684,7 +112674,7 @@ $p.y = (function() {
 $p.E = (function(n) {
   switch (n) {
     case 0: {
-      return this.Gm;
+      return this.Gn;
       break;
     }
     case 1: {
@@ -112720,14 +112710,14 @@ var $d_s_meta_tokens_Token$KwSealed = new $TypeData().i($c_s_meta_tokens_Token$K
 }));
 /** @constructor */
 function $c_s_meta_tokens_Token$LeftArrow(input, dialect, start, end) {
-  this.GF = null;
+  this.GG = null;
   this.Nt = null;
-  this.GG = 0;
-  this.GE = 0;
-  this.GF = input;
+  this.GH = 0;
+  this.GF = 0;
+  this.GG = input;
   this.Nt = dialect;
-  this.GG = start;
-  this.GE = end;
+  this.GH = start;
+  this.GF = end;
   var result$macro$2 = (input !== null);
   var x1 = (result$macro$2 ? $ct_T2__O__O__(new $c_T2(), true, $m_sci_Nil$()) : $ct_T2__O__O__(new $c_T2(), false, $m_sci_Nil$().d($ct_sjsr_WrappedVarArgs__sjs_js_Array__(new $c_sjsr_WrappedVarArgs(), ["this.input is equal to null"]))));
   matchEnd8: {
@@ -112762,19 +112752,19 @@ function $h_s_meta_tokens_Token$LeftArrow() {
 }
 $h_s_meta_tokens_Token$LeftArrow.prototype = $p;
 $p.aN = (function() {
-  return this.GF;
+  return this.GG;
 });
 $p.aT = (function() {
   return this.Nt;
 });
 $p.aH = (function() {
-  return this.GG;
+  return this.GH;
 });
 $p.a7 = (function() {
-  return this.GE;
+  return this.GF;
 });
 $p.a4 = (function() {
-  return new $c_s_meta_inputs_Position$Range(this.GF, this.GG, this.GE);
+  return new $c_s_meta_inputs_Position$Range(this.GG, this.GH, this.GF);
 });
 $p.n = (function() {
   return $m_s_meta_internal_prettyprinters_TokenToString$().b0(this);
@@ -112806,7 +112796,7 @@ $p.y = (function() {
 $p.E = (function(n) {
   switch (n) {
     case 0: {
-      return this.GF;
+      return this.GG;
       break;
     }
     case 1: {
@@ -112814,11 +112804,11 @@ $p.E = (function(n) {
       break;
     }
     case 2: {
-      return this.GG;
+      return this.GH;
       break;
     }
     case 3: {
-      return this.GE;
+      return this.GF;
       break;
     }
     default: {
@@ -112846,10 +112836,10 @@ var $d_s_meta_tokens_Token$LeftArrow = new $TypeData().i($c_s_meta_tokens_Token$
 }));
 /** @constructor */
 function $c_s_meta_tokens_Token$MacroQuote(input, dialect, start) {
-  this.GK = null;
+  this.GL = null;
   this.Nx = null;
   this.zI = 0;
-  this.GK = input;
+  this.GL = input;
   this.Nx = dialect;
   this.zI = start;
   var result$macro$2 = (input !== null);
@@ -112886,7 +112876,7 @@ function $h_s_meta_tokens_Token$MacroQuote() {
 }
 $h_s_meta_tokens_Token$MacroQuote.prototype = $p;
 $p.aN = (function() {
-  return this.GK;
+  return this.GL;
 });
 $p.aT = (function() {
   return this.Nx;
@@ -112895,7 +112885,7 @@ $p.aH = (function() {
   return this.zI;
 });
 $p.a4 = (function() {
-  return new $c_s_meta_inputs_Position$Range(this.GK, this.zI, this.a7());
+  return new $c_s_meta_inputs_Position$Range(this.GL, this.zI, this.a7());
 });
 $p.n = (function() {
   return $m_s_meta_internal_prettyprinters_TokenToString$().b0(this);
@@ -112930,7 +112920,7 @@ $p.y = (function() {
 $p.E = (function(n) {
   switch (n) {
     case 0: {
-      return this.GK;
+      return this.GL;
       break;
     }
     case 1: {
@@ -112966,10 +112956,10 @@ var $d_s_meta_tokens_Token$MacroQuote = new $TypeData().i($c_s_meta_tokens_Token
 }));
 /** @constructor */
 function $c_s_meta_tokens_Token$MacroSplice(input, dialect, start) {
-  this.GL = null;
+  this.GM = null;
   this.Ny = null;
   this.zJ = 0;
-  this.GL = input;
+  this.GM = input;
   this.Ny = dialect;
   this.zJ = start;
   var result$macro$2 = (input !== null);
@@ -113006,7 +112996,7 @@ function $h_s_meta_tokens_Token$MacroSplice() {
 }
 $h_s_meta_tokens_Token$MacroSplice.prototype = $p;
 $p.aN = (function() {
-  return this.GL;
+  return this.GM;
 });
 $p.aT = (function() {
   return this.Ny;
@@ -113015,7 +113005,7 @@ $p.aH = (function() {
   return this.zJ;
 });
 $p.a4 = (function() {
-  return new $c_s_meta_inputs_Position$Range(this.GL, this.zJ, this.a7());
+  return new $c_s_meta_inputs_Position$Range(this.GM, this.zJ, this.a7());
 });
 $p.n = (function() {
   return $m_s_meta_internal_prettyprinters_TokenToString$().b0(this);
@@ -113050,7 +113040,7 @@ $p.y = (function() {
 $p.E = (function(n) {
   switch (n) {
     case 0: {
-      return this.GL;
+      return this.GM;
       break;
     }
     case 1: {
@@ -113098,14 +113088,14 @@ function $isArrayOf_s_meta_tokens_Token$NumericConstant(obj, depth) {
 }
 /** @constructor */
 function $c_s_meta_tokens_Token$RightArrow(input, dialect, start, end) {
-  this.GN = null;
+  this.GO = null;
   this.Nz = null;
-  this.GO = 0;
-  this.GM = 0;
-  this.GN = input;
+  this.GP = 0;
+  this.GN = 0;
+  this.GO = input;
   this.Nz = dialect;
-  this.GO = start;
-  this.GM = end;
+  this.GP = start;
+  this.GN = end;
   var result$macro$2 = (input !== null);
   var x1 = (result$macro$2 ? $ct_T2__O__O__(new $c_T2(), true, $m_sci_Nil$()) : $ct_T2__O__O__(new $c_T2(), false, $m_sci_Nil$().d($ct_sjsr_WrappedVarArgs__sjs_js_Array__(new $c_sjsr_WrappedVarArgs(), ["this.input is equal to null"]))));
   matchEnd8: {
@@ -113140,19 +113130,19 @@ function $h_s_meta_tokens_Token$RightArrow() {
 }
 $h_s_meta_tokens_Token$RightArrow.prototype = $p;
 $p.aN = (function() {
-  return this.GN;
+  return this.GO;
 });
 $p.aT = (function() {
   return this.Nz;
 });
 $p.aH = (function() {
-  return this.GO;
+  return this.GP;
 });
 $p.a7 = (function() {
-  return this.GM;
+  return this.GN;
 });
 $p.a4 = (function() {
-  return new $c_s_meta_inputs_Position$Range(this.GN, this.GO, this.GM);
+  return new $c_s_meta_inputs_Position$Range(this.GO, this.GP, this.GN);
 });
 $p.n = (function() {
   return $m_s_meta_internal_prettyprinters_TokenToString$().b0(this);
@@ -113184,7 +113174,7 @@ $p.y = (function() {
 $p.E = (function(n) {
   switch (n) {
     case 0: {
-      return this.GN;
+      return this.GO;
       break;
     }
     case 1: {
@@ -113192,11 +113182,11 @@ $p.E = (function(n) {
       break;
     }
     case 2: {
-      return this.GO;
+      return this.GP;
       break;
     }
     case 3: {
-      return this.GM;
+      return this.GN;
       break;
     }
     default: {
@@ -113224,10 +113214,10 @@ var $d_s_meta_tokens_Token$RightArrow = new $TypeData().i($c_s_meta_tokens_Token
 }));
 /** @constructor */
 function $c_s_meta_tokens_Token$Semicolon(input, dialect, start) {
-  this.GS = null;
+  this.GT = null;
   this.ND = null;
   this.zN = 0;
-  this.GS = input;
+  this.GT = input;
   this.ND = dialect;
   this.zN = start;
   var result$macro$2 = (input !== null);
@@ -113264,7 +113254,7 @@ function $h_s_meta_tokens_Token$Semicolon() {
 }
 $h_s_meta_tokens_Token$Semicolon.prototype = $p;
 $p.aN = (function() {
-  return this.GS;
+  return this.GT;
 });
 $p.aT = (function() {
   return this.ND;
@@ -113273,7 +113263,7 @@ $p.aH = (function() {
   return this.zN;
 });
 $p.a4 = (function() {
-  return new $c_s_meta_inputs_Position$Range(this.GS, this.zN, this.a7());
+  return new $c_s_meta_inputs_Position$Range(this.GT, this.zN, this.a7());
 });
 $p.n = (function() {
   return $m_s_meta_internal_prettyprinters_TokenToString$().b0(this);
@@ -113308,7 +113298,7 @@ $p.y = (function() {
 $p.E = (function(n) {
   switch (n) {
     case 0: {
-      return this.GS;
+      return this.GT;
       break;
     }
     case 1: {
@@ -113344,10 +113334,10 @@ var $d_s_meta_tokens_Token$Semicolon = new $TypeData().i($c_s_meta_tokens_Token$
 }));
 /** @constructor */
 function $c_s_meta_tokens_Token$Subtype(input, dialect, start) {
-  this.GU = null;
+  this.GV = null;
   this.NF = null;
   this.zP = 0;
-  this.GU = input;
+  this.GV = input;
   this.NF = dialect;
   this.zP = start;
   var result$macro$2 = (input !== null);
@@ -113384,7 +113374,7 @@ function $h_s_meta_tokens_Token$Subtype() {
 }
 $h_s_meta_tokens_Token$Subtype.prototype = $p;
 $p.aN = (function() {
-  return this.GU;
+  return this.GV;
 });
 $p.aT = (function() {
   return this.NF;
@@ -113393,7 +113383,7 @@ $p.aH = (function() {
   return this.zP;
 });
 $p.a4 = (function() {
-  return new $c_s_meta_inputs_Position$Range(this.GU, this.zP, this.a7());
+  return new $c_s_meta_inputs_Position$Range(this.GV, this.zP, this.a7());
 });
 $p.n = (function() {
   return $m_s_meta_internal_prettyprinters_TokenToString$().b0(this);
@@ -113428,7 +113418,7 @@ $p.y = (function() {
 $p.E = (function(n) {
   switch (n) {
     case 0: {
-      return this.GU;
+      return this.GV;
       break;
     }
     case 1: {
@@ -113464,10 +113454,10 @@ var $d_s_meta_tokens_Token$Subtype = new $TypeData().i($c_s_meta_tokens_Token$Su
 }));
 /** @constructor */
 function $c_s_meta_tokens_Token$Supertype(input, dialect, start) {
-  this.GV = null;
+  this.GW = null;
   this.NG = null;
   this.zQ = 0;
-  this.GV = input;
+  this.GW = input;
   this.NG = dialect;
   this.zQ = start;
   var result$macro$2 = (input !== null);
@@ -113504,7 +113494,7 @@ function $h_s_meta_tokens_Token$Supertype() {
 }
 $h_s_meta_tokens_Token$Supertype.prototype = $p;
 $p.aN = (function() {
-  return this.GV;
+  return this.GW;
 });
 $p.aT = (function() {
   return this.NG;
@@ -113513,7 +113503,7 @@ $p.aH = (function() {
   return this.zQ;
 });
 $p.a4 = (function() {
-  return new $c_s_meta_inputs_Position$Range(this.GV, this.zQ, this.a7());
+  return new $c_s_meta_inputs_Position$Range(this.GW, this.zQ, this.a7());
 });
 $p.n = (function() {
   return $m_s_meta_internal_prettyprinters_TokenToString$().b0(this);
@@ -113548,7 +113538,7 @@ $p.y = (function() {
 $p.E = (function(n) {
   switch (n) {
     case 0: {
-      return this.GV;
+      return this.GW;
       break;
     }
     case 1: {
@@ -113584,10 +113574,10 @@ var $d_s_meta_tokens_Token$Supertype = new $TypeData().i($c_s_meta_tokens_Token$
 }));
 /** @constructor */
 function $c_s_meta_tokens_Token$TypeLambdaArrow(input, dialect, start) {
-  this.GX = null;
+  this.GY = null;
   this.NI = null;
   this.zS = 0;
-  this.GX = input;
+  this.GY = input;
   this.NI = dialect;
   this.zS = start;
   var result$macro$2 = (input !== null);
@@ -113624,7 +113614,7 @@ function $h_s_meta_tokens_Token$TypeLambdaArrow() {
 }
 $h_s_meta_tokens_Token$TypeLambdaArrow.prototype = $p;
 $p.aN = (function() {
-  return this.GX;
+  return this.GY;
 });
 $p.aT = (function() {
   return this.NI;
@@ -113633,7 +113623,7 @@ $p.aH = (function() {
   return this.zS;
 });
 $p.a4 = (function() {
-  return new $c_s_meta_inputs_Position$Range(this.GX, this.zS, this.a7());
+  return new $c_s_meta_inputs_Position$Range(this.GY, this.zS, this.a7());
 });
 $p.n = (function() {
   return $m_s_meta_internal_prettyprinters_TokenToString$().b0(this);
@@ -113668,7 +113658,7 @@ $p.y = (function() {
 $p.E = (function(n) {
   switch (n) {
     case 0: {
-      return this.GX;
+      return this.GY;
       break;
     }
     case 1: {
@@ -113704,10 +113694,10 @@ var $d_s_meta_tokens_Token$TypeLambdaArrow = new $TypeData().i($c_s_meta_tokens_
 }));
 /** @constructor */
 function $c_s_meta_tokens_Token$Underscore(input, dialect, start) {
-  this.GY = null;
+  this.GZ = null;
   this.NJ = null;
   this.zT = 0;
-  this.GY = input;
+  this.GZ = input;
   this.NJ = dialect;
   this.zT = start;
   var result$macro$2 = (input !== null);
@@ -113744,7 +113734,7 @@ function $h_s_meta_tokens_Token$Underscore() {
 }
 $h_s_meta_tokens_Token$Underscore.prototype = $p;
 $p.aN = (function() {
-  return this.GY;
+  return this.GZ;
 });
 $p.aT = (function() {
   return this.NJ;
@@ -113753,7 +113743,7 @@ $p.aH = (function() {
   return this.zT;
 });
 $p.a4 = (function() {
-  return new $c_s_meta_inputs_Position$Range(this.GY, this.zT, this.a7());
+  return new $c_s_meta_inputs_Position$Range(this.GZ, this.zT, this.a7());
 });
 $p.n = (function() {
   return $m_s_meta_internal_prettyprinters_TokenToString$().b0(this);
@@ -113788,7 +113778,7 @@ $p.y = (function() {
 $p.E = (function(n) {
   switch (n) {
     case 0: {
-      return this.GY;
+      return this.GZ;
       break;
     }
     case 1: {
@@ -113824,10 +113814,10 @@ var $d_s_meta_tokens_Token$Underscore = new $TypeData().i($c_s_meta_tokens_Token
 }));
 /** @constructor */
 function $c_s_meta_tokens_Token$Viewbound(input, dialect, start) {
-  this.GZ = null;
+  this.H0 = null;
   this.NL = null;
   this.zU = 0;
-  this.GZ = input;
+  this.H0 = input;
   this.NL = dialect;
   this.zU = start;
   var result$macro$2 = (input !== null);
@@ -113864,7 +113854,7 @@ function $h_s_meta_tokens_Token$Viewbound() {
 }
 $h_s_meta_tokens_Token$Viewbound.prototype = $p;
 $p.aN = (function() {
-  return this.GZ;
+  return this.H0;
 });
 $p.aT = (function() {
   return this.NL;
@@ -113873,7 +113863,7 @@ $p.aH = (function() {
   return this.zU;
 });
 $p.a4 = (function() {
-  return new $c_s_meta_inputs_Position$Range(this.GZ, this.zU, this.a7());
+  return new $c_s_meta_inputs_Position$Range(this.H0, this.zU, this.a7());
 });
 $p.n = (function() {
   return $m_s_meta_internal_prettyprinters_TokenToString$().b0(this);
@@ -113908,7 +113898,7 @@ $p.y = (function() {
 $p.E = (function(n) {
   switch (n) {
     case 0: {
-      return this.GZ;
+      return this.H0;
       break;
     }
     case 1: {
@@ -113956,7 +113946,7 @@ $p.l = (function(that) {
 });
 $p.u = (function() {
   var this$1 = $m_s_util_hashing_MurmurHash3$();
-  return this$1.sL(this, this$1.Hj);
+  return this$1.sL(this, this$1.Hk);
 });
 $p.es = (function() {
   return "Set";
@@ -114308,13 +114298,13 @@ $p.dZ = (function() {
   }
   return this.uk;
 });
-$p.AI = (function() {
+$p.AJ = (function() {
   if ((this.uj === null)) {
     if ((!(this.nk !== null))) {
       throw $ct_jl_IllegalArgumentException__T__(new $c_jl_IllegalArgumentException(), "requirement failed: internal error when initializing DefnExtensionGroupImpl.body");
     }
-    var qual$3 = this.nk.AI();
-    var x$11 = this.nk.AI();
+    var qual$3 = this.nk.AJ();
+    var x$11 = this.nk.AJ();
     var x$14 = qual$3.j();
     this.uj = qual$3.i(x$11, this, null, x$14);
   }
@@ -114330,7 +114320,7 @@ $p.ai = (function() {
   return null;
 });
 $p.ae = (function() {
-  return $m_sci_Nil$().L(this.ba()).L($m_sci_Nil$()).L($f_sc_StrictOptimizedIterableOps__flatten__F1__O(this.dZ(), $m_s_$less$colon$less$().gS)).L($m_sci_Nil$().d($ct_sjsr_WrappedVarArgs__sjs_js_Array__(new $c_sjsr_WrappedVarArgs(), [this.AI()])));
+  return $m_sci_Nil$().L(this.ba()).L($m_sci_Nil$()).L($f_sc_StrictOptimizedIterableOps__flatten__F1__O(this.dZ(), $m_s_$less$colon$less$().gS)).L($m_sci_Nil$().d($ct_sjsr_WrappedVarArgs__sjs_js_Array__(new $c_sjsr_WrappedVarArgs(), [this.AJ()])));
 });
 $p.D = (function() {
   return "Defn.ExtensionGroup";
@@ -114349,7 +114339,7 @@ $p.E = (function(n) {
       break;
     }
     case 2: {
-      return this.AI();
+      return this.AJ();
       break;
     }
     default: {
@@ -114635,11 +114625,11 @@ var $d_s_meta_Import$ImportImpl = new $TypeData().i($c_s_meta_Import$ImportImpl,
 }));
 /** @constructor */
 function $c_s_meta_Importee$Given$ImporteeGivenImpl(privatePrototype, privateParent, privateOrigin, _tpe) {
-  this.Cj = null;
+  this.Ck = null;
   this.TQ = null;
   this.TP = null;
   this.va = null;
-  this.Cj = privatePrototype;
+  this.Ck = privatePrototype;
   this.TQ = privateParent;
   this.TP = privateOrigin;
   this.va = _tpe;
@@ -114667,11 +114657,11 @@ $p.j = (function() {
 });
 $p.aV = (function() {
   if ((this.va === null)) {
-    if ((!(this.Cj !== null))) {
+    if ((!(this.Ck !== null))) {
       throw $ct_jl_IllegalArgumentException__T__(new $c_jl_IllegalArgumentException(), "requirement failed: internal error when initializing ImporteeGivenImpl.tpe");
     }
-    var qual$3 = this.Cj.aV();
-    var x$9 = this.Cj.aV();
+    var qual$3 = this.Ck.aV();
+    var x$9 = this.Ck.aV();
     var x$12 = qual$3.j();
     this.va = qual$3.i(x$9, this, null, x$12);
   }
@@ -114791,11 +114781,11 @@ var $d_s_meta_Importee$GivenAll$ImporteeGivenAllImpl = new $TypeData().i($c_s_me
 }));
 /** @constructor */
 function $c_s_meta_Importee$Name$ImporteeNameImpl(privatePrototype, privateParent, privateOrigin, _name) {
-  this.Ck = null;
+  this.Cl = null;
   this.TU = null;
   this.TT = null;
   this.vb = null;
-  this.Ck = privatePrototype;
+  this.Cl = privatePrototype;
   this.TU = privateParent;
   this.TT = privateOrigin;
   this.vb = _name;
@@ -114823,11 +114813,11 @@ $p.j = (function() {
 });
 $p.b5 = (function() {
   if ((this.vb === null)) {
-    if ((!(this.Ck !== null))) {
+    if ((!(this.Cl !== null))) {
       throw $ct_jl_IllegalArgumentException__T__(new $c_jl_IllegalArgumentException(), "requirement failed: internal error when initializing ImporteeNameImpl.name");
     }
-    var qual$3 = this.Ck.b5();
-    var x$11 = this.Ck.b5();
+    var qual$3 = this.Cl.b5();
+    var x$11 = this.Cl.b5();
     var x$14 = qual$3.j();
     this.vb = qual$3.i(x$11, this, null, x$14);
   }
@@ -114992,11 +114982,11 @@ var $d_s_meta_Importee$Rename$ImporteeRenameImpl = new $TypeData().i($c_s_meta_I
 }));
 /** @constructor */
 function $c_s_meta_Importee$Unimport$ImporteeUnimportImpl(privatePrototype, privateParent, privateOrigin, _name) {
-  this.Cm = null;
+  this.Cn = null;
   this.U0 = null;
   this.TZ = null;
   this.vf = null;
-  this.Cm = privatePrototype;
+  this.Cn = privatePrototype;
   this.U0 = privateParent;
   this.TZ = privateOrigin;
   this.vf = _name;
@@ -115024,11 +115014,11 @@ $p.j = (function() {
 });
 $p.b5 = (function() {
   if ((this.vf === null)) {
-    if ((!(this.Cm !== null))) {
+    if ((!(this.Cn !== null))) {
       throw $ct_jl_IllegalArgumentException__T__(new $c_jl_IllegalArgumentException(), "requirement failed: internal error when initializing ImporteeUnimportImpl.name");
     }
-    var qual$3 = this.Cm.b5();
-    var x$11 = this.Cm.b5();
+    var qual$3 = this.Cn.b5();
+    var x$11 = this.Cn.b5();
     var x$14 = qual$3.j();
     this.vf = qual$3.i(x$11, this, null, x$14);
   }
@@ -115645,11 +115635,11 @@ var $d_s_meta_Term$Annotate$TermAnnotateImpl = new $TypeData().i($c_s_meta_Term$
 }));
 /** @constructor */
 function $c_s_meta_Term$AnonymousFunction$TermAnonymousFunctionImpl(privatePrototype, privateParent, privateOrigin, _body) {
-  this.CE = null;
+  this.CF = null;
   this.Wc = null;
   this.Wb = null;
   this.wa = null;
-  this.CE = privatePrototype;
+  this.CF = privatePrototype;
   this.Wc = privateParent;
   this.Wb = privateOrigin;
   this.wa = _body;
@@ -115677,11 +115667,11 @@ $p.j = (function() {
 });
 $p.aS = (function() {
   if ((this.wa === null)) {
-    if ((!(this.CE !== null))) {
+    if ((!(this.CF !== null))) {
       throw $ct_jl_IllegalArgumentException__T__(new $c_jl_IllegalArgumentException(), "requirement failed: internal error when initializing TermAnonymousFunctionImpl.body");
     }
-    var qual$3 = this.CE.aS();
-    var x$9 = this.CE.aS();
+    var qual$3 = this.CF.aS();
+    var x$9 = this.CF.aS();
     var x$12 = qual$3.j();
     this.wa = qual$3.i(x$9, this, null, x$12);
   }
@@ -116777,11 +116767,11 @@ var $d_s_meta_Term$Do$TermDoImpl = new $TypeData().i($c_s_meta_Term$Do$TermDoImp
 }));
 /** @constructor */
 function $c_s_meta_Term$EndMarker$TermEndMarkerImpl(privatePrototype, privateParent, privateOrigin, _name) {
-  this.CF = null;
+  this.CG = null;
   this.Wy = null;
   this.Wx = null;
   this.ww = null;
-  this.CF = privatePrototype;
+  this.CG = privatePrototype;
   this.Wy = privateParent;
   this.Wx = privateOrigin;
   this.ww = _name;
@@ -116809,11 +116799,11 @@ $p.j = (function() {
 });
 $p.b4 = (function() {
   if ((this.ww === null)) {
-    if ((!(this.CF !== null))) {
+    if ((!(this.CG !== null))) {
       throw $ct_jl_IllegalArgumentException__T__(new $c_jl_IllegalArgumentException(), "requirement failed: internal error when initializing TermEndMarkerImpl.name");
     }
-    var qual$3 = this.CF.b4();
-    var x$9 = this.CF.b4();
+    var qual$3 = this.CG.b4();
+    var x$9 = this.CG.b4();
     var x$12 = qual$3.j();
     this.ww = qual$3.i(x$9, this, null, x$12);
   }
@@ -116865,11 +116855,11 @@ var $d_s_meta_Term$EndMarker$TermEndMarkerImpl = new $TypeData().i($c_s_meta_Ter
 }));
 /** @constructor */
 function $c_s_meta_Term$Eta$TermEtaImpl(privatePrototype, privateParent, privateOrigin, _expr) {
-  this.CG = null;
+  this.CH = null;
   this.WA = null;
   this.Wz = null;
   this.wx = null;
-  this.CG = privatePrototype;
+  this.CH = privatePrototype;
   this.WA = privateParent;
   this.Wz = privateOrigin;
   this.wx = _expr;
@@ -116897,11 +116887,11 @@ $p.j = (function() {
 });
 $p.bd = (function() {
   if ((this.wx === null)) {
-    if ((!(this.CG !== null))) {
+    if ((!(this.CH !== null))) {
       throw $ct_jl_IllegalArgumentException__T__(new $c_jl_IllegalArgumentException(), "requirement failed: internal error when initializing TermEtaImpl.expr");
     }
-    var qual$3 = this.CG.bd();
-    var x$9 = this.CG.bd();
+    var qual$3 = this.CH.bd();
+    var x$9 = this.CH.bd();
     var x$12 = qual$3.j();
     this.wx = qual$3.i(x$9, this, null, x$12);
   }
@@ -117251,7 +117241,7 @@ $p.af = (function() {
 $p.j = (function() {
   return this.WH;
 });
-$p.Bl = (function(_mods) {
+$p.Bm = (function(_mods) {
   var f = ((el$2) => el$2.i(el$2, this, "_mods", el$2.j()));
   if ((_mods === $m_sci_Nil$())) {
     var $x_1 = $m_sci_Nil$();
@@ -117283,13 +117273,13 @@ $p.kt = (function() {
   }
   return this.wE;
 });
-$p.Bp = (function() {
+$p.Bq = (function() {
   if ((this.wG === null)) {
     if ((!(this.l7 !== null))) {
       throw $ct_jl_IllegalArgumentException__T__(new $c_jl_IllegalArgumentException(), "requirement failed: internal error when initializing TermIfImpl.thenp");
     }
-    var qual$4 = this.l7.Bp();
-    var x$13 = this.l7.Bp();
+    var qual$4 = this.l7.Bq();
+    var x$13 = this.l7.Bq();
     var x$16 = qual$4.j();
     this.wG = qual$4.i(x$13, this, null, x$16);
   }
@@ -117309,7 +117299,7 @@ $p.sh = (function() {
 });
 $p.i = (function(prototype, parent, destination, origin) {
   var newAst = new $c_s_meta_Term$If$TermIfImpl(prototype, parent, origin, null, null, null);
-  $m_sci_Nil$().d($ct_sjsr_WrappedVarArgs__sjs_js_Array__(new $c_sjsr_WrappedVarArgs(), [(newAst.Bl(this.qJ), (void 0))]));
+  $m_sci_Nil$().d($ct_sjsr_WrappedVarArgs__sjs_js_Array__(new $c_sjsr_WrappedVarArgs(), [(newAst.Bm(this.qJ), (void 0))]));
   return newAst;
 });
 $p.ah = (function() {
@@ -117319,7 +117309,7 @@ $p.ai = (function() {
   return null;
 });
 $p.ae = (function() {
-  return $m_sci_Nil$().d($ct_sjsr_WrappedVarArgs__sjs_js_Array__(new $c_sjsr_WrappedVarArgs(), [this.kt(), this.Bp(), this.sh()])).L(this.qJ).L($m_sci_Nil$());
+  return $m_sci_Nil$().d($ct_sjsr_WrappedVarArgs__sjs_js_Array__(new $c_sjsr_WrappedVarArgs(), [this.kt(), this.Bq(), this.sh()])).L(this.qJ).L($m_sci_Nil$());
 });
 $p.D = (function() {
   return "Term.If";
@@ -117334,7 +117324,7 @@ $p.E = (function(n) {
       break;
     }
     case 1: {
-      return this.Bp();
+      return this.Bq();
       break;
     }
     case 2: {
@@ -117563,7 +117553,7 @@ $p.af = (function() {
 $p.j = (function() {
   return this.WL;
 });
-$p.Bl = (function(_mods) {
+$p.Bm = (function(_mods) {
   var f = ((el$2) => el$2.i(el$2, this, "_mods", el$2.j()));
   if ((_mods === $m_sci_Nil$())) {
     var $x_1 = $m_sci_Nil$();
@@ -117624,7 +117614,7 @@ $p.fX = (function() {
 });
 $p.i = (function(prototype, parent, destination, origin) {
   var newAst = new $c_s_meta_Term$Match$TermMatchImpl(prototype, parent, origin, null, null);
-  $m_sci_Nil$().d($ct_sjsr_WrappedVarArgs__sjs_js_Array__(new $c_sjsr_WrappedVarArgs(), [(newAst.Bl(this.qK), (void 0))]));
+  $m_sci_Nil$().d($ct_sjsr_WrappedVarArgs__sjs_js_Array__(new $c_sjsr_WrappedVarArgs(), [(newAst.Bm(this.qK), (void 0))]));
   return newAst;
 });
 $p.ah = (function() {
@@ -117685,11 +117675,11 @@ var $d_s_meta_Term$Match$TermMatchImpl = new $TypeData().i($c_s_meta_Term$Match$
 }));
 /** @constructor */
 function $c_s_meta_Term$New$TermNewImpl(privatePrototype, privateParent, privateOrigin, _init) {
-  this.CJ = null;
+  this.CK = null;
   this.WS = null;
   this.WR = null;
   this.wN = null;
-  this.CJ = privatePrototype;
+  this.CK = privatePrototype;
   this.WS = privateParent;
   this.WR = privateOrigin;
   this.wN = _init;
@@ -117717,11 +117707,11 @@ $p.j = (function() {
 });
 $p.fw = (function() {
   if ((this.wN === null)) {
-    if ((!(this.CJ !== null))) {
+    if ((!(this.CK !== null))) {
       throw $ct_jl_IllegalArgumentException__T__(new $c_jl_IllegalArgumentException(), "requirement failed: internal error when initializing TermNewImpl.init");
     }
-    var qual$3 = this.CJ.fw();
-    var x$9 = this.CJ.fw();
+    var qual$3 = this.CK.fw();
+    var x$9 = this.CK.fw();
     var x$12 = qual$3.j();
     this.wN = qual$3.i(x$9, this, null, x$12);
   }
@@ -117776,11 +117766,11 @@ var $d_s_meta_Term$New$TermNewImpl = new $TypeData().i($c_s_meta_Term$New$TermNe
 }));
 /** @constructor */
 function $c_s_meta_Term$NewAnonymous$TermNewAnonymousImpl(privatePrototype, privateParent, privateOrigin, _templ) {
-  this.CK = null;
+  this.CL = null;
   this.WU = null;
   this.WT = null;
   this.wO = null;
-  this.CK = privatePrototype;
+  this.CL = privatePrototype;
   this.WU = privateParent;
   this.WT = privateOrigin;
   this.wO = _templ;
@@ -117808,11 +117798,11 @@ $p.j = (function() {
 });
 $p.d2 = (function() {
   if ((this.wO === null)) {
-    if ((!(this.CK !== null))) {
+    if ((!(this.CL !== null))) {
       throw $ct_jl_IllegalArgumentException__T__(new $c_jl_IllegalArgumentException(), "requirement failed: internal error when initializing TermNewAnonymousImpl.templ");
     }
-    var qual$3 = this.CK.d2();
-    var x$9 = this.CK.d2();
+    var qual$3 = this.CL.d2();
+    var x$9 = this.CL.d2();
     var x$12 = qual$3.j();
     this.wO = qual$3.i(x$9, this, null, x$12);
   }
@@ -118163,11 +118153,11 @@ var $d_s_meta_Term$PolyFunction$TermPolyFunctionImpl = new $TypeData().i($c_s_me
 }));
 /** @constructor */
 function $c_s_meta_Term$QuotedMacroExpr$TermQuotedMacroExprImpl(privatePrototype, privateParent, privateOrigin, _body) {
-  this.CN = null;
+  this.CO = null;
   this.X8 = null;
   this.X7 = null;
   this.wY = null;
-  this.CN = privatePrototype;
+  this.CO = privatePrototype;
   this.X8 = privateParent;
   this.X7 = privateOrigin;
   this.wY = _body;
@@ -118195,11 +118185,11 @@ $p.j = (function() {
 });
 $p.aS = (function() {
   if ((this.wY === null)) {
-    if ((!(this.CN !== null))) {
+    if ((!(this.CO !== null))) {
       throw $ct_jl_IllegalArgumentException__T__(new $c_jl_IllegalArgumentException(), "requirement failed: internal error when initializing TermQuotedMacroExprImpl.body");
     }
-    var qual$3 = this.CN.aS();
-    var x$9 = this.CN.aS();
+    var qual$3 = this.CO.aS();
+    var x$9 = this.CO.aS();
     var x$12 = qual$3.j();
     this.wY = qual$3.i(x$9, this, null, x$12);
   }
@@ -118254,11 +118244,11 @@ var $d_s_meta_Term$QuotedMacroExpr$TermQuotedMacroExprImpl = new $TypeData().i($
 }));
 /** @constructor */
 function $c_s_meta_Term$QuotedMacroType$TermQuotedMacroTypeImpl(privatePrototype, privateParent, privateOrigin, _tpe) {
-  this.CO = null;
+  this.CP = null;
   this.Xa = null;
   this.X9 = null;
   this.wZ = null;
-  this.CO = privatePrototype;
+  this.CP = privatePrototype;
   this.Xa = privateParent;
   this.X9 = privateOrigin;
   this.wZ = _tpe;
@@ -118286,11 +118276,11 @@ $p.j = (function() {
 });
 $p.aV = (function() {
   if ((this.wZ === null)) {
-    if ((!(this.CO !== null))) {
+    if ((!(this.CP !== null))) {
       throw $ct_jl_IllegalArgumentException__T__(new $c_jl_IllegalArgumentException(), "requirement failed: internal error when initializing TermQuotedMacroTypeImpl.tpe");
     }
-    var qual$3 = this.CO.aV();
-    var x$9 = this.CO.aV();
+    var qual$3 = this.CP.aV();
+    var x$9 = this.CP.aV();
     var x$12 = qual$3.j();
     this.wZ = qual$3.i(x$9, this, null, x$12);
   }
@@ -118361,11 +118351,11 @@ var $d_s_meta_Term$Ref = new $TypeData().i(1, "scala.meta.Term$Ref", ({
 }));
 /** @constructor */
 function $c_s_meta_Term$Repeated$TermRepeatedImpl(privatePrototype, privateParent, privateOrigin, _expr) {
-  this.CQ = null;
+  this.CR = null;
   this.Xe = null;
   this.Xd = null;
   this.x1 = null;
-  this.CQ = privatePrototype;
+  this.CR = privatePrototype;
   this.Xe = privateParent;
   this.Xd = privateOrigin;
   this.x1 = _expr;
@@ -118393,11 +118383,11 @@ $p.j = (function() {
 });
 $p.bd = (function() {
   if ((this.x1 === null)) {
-    if ((!(this.CQ !== null))) {
+    if ((!(this.CR !== null))) {
       throw $ct_jl_IllegalArgumentException__T__(new $c_jl_IllegalArgumentException(), "requirement failed: internal error when initializing TermRepeatedImpl.expr");
     }
-    var qual$3 = this.CQ.bd();
-    var x$9 = this.CQ.bd();
+    var qual$3 = this.CR.bd();
+    var x$9 = this.CR.bd();
     var x$12 = qual$3.j();
     this.x1 = qual$3.i(x$9, this, null, x$12);
   }
@@ -118470,11 +118460,11 @@ var $d_s_meta_Term$Repeated$TermRepeatedImpl = new $TypeData().i($c_s_meta_Term$
 }));
 /** @constructor */
 function $c_s_meta_Term$Return$TermReturnImpl(privatePrototype, privateParent, privateOrigin, _expr) {
-  this.CR = null;
+  this.CS = null;
   this.Xg = null;
   this.Xf = null;
   this.x2 = null;
-  this.CR = privatePrototype;
+  this.CS = privatePrototype;
   this.Xg = privateParent;
   this.Xf = privateOrigin;
   this.x2 = _expr;
@@ -118502,11 +118492,11 @@ $p.j = (function() {
 });
 $p.bd = (function() {
   if ((this.x2 === null)) {
-    if ((!(this.CR !== null))) {
+    if ((!(this.CS !== null))) {
       throw $ct_jl_IllegalArgumentException__T__(new $c_jl_IllegalArgumentException(), "requirement failed: internal error when initializing TermReturnImpl.expr");
     }
-    var qual$3 = this.CR.bd();
-    var x$9 = this.CR.bd();
+    var qual$3 = this.CS.bd();
+    var x$9 = this.CS.bd();
     var x$12 = qual$3.j();
     this.x2 = qual$3.i(x$9, this, null, x$12);
   }
@@ -118558,11 +118548,11 @@ var $d_s_meta_Term$Return$TermReturnImpl = new $TypeData().i($c_s_meta_Term$Retu
 }));
 /** @constructor */
 function $c_s_meta_Term$SplicedMacroExpr$TermSplicedMacroExprImpl(privatePrototype, privateParent, privateOrigin, _body) {
-  this.CS = null;
+  this.CT = null;
   this.Xk = null;
   this.Xj = null;
   this.x5 = null;
-  this.CS = privatePrototype;
+  this.CT = privatePrototype;
   this.Xk = privateParent;
   this.Xj = privateOrigin;
   this.x5 = _body;
@@ -118590,11 +118580,11 @@ $p.j = (function() {
 });
 $p.aS = (function() {
   if ((this.x5 === null)) {
-    if ((!(this.CS !== null))) {
+    if ((!(this.CT !== null))) {
       throw $ct_jl_IllegalArgumentException__T__(new $c_jl_IllegalArgumentException(), "requirement failed: internal error when initializing TermSplicedMacroExprImpl.body");
     }
-    var qual$3 = this.CS.aS();
-    var x$9 = this.CS.aS();
+    var qual$3 = this.CT.aS();
+    var x$9 = this.CT.aS();
     var x$12 = qual$3.j();
     this.x5 = qual$3.i(x$9, this, null, x$12);
   }
@@ -118649,11 +118639,11 @@ var $d_s_meta_Term$SplicedMacroExpr$TermSplicedMacroExprImpl = new $TypeData().i
 }));
 /** @constructor */
 function $c_s_meta_Term$SplicedMacroPat$TermSplicedMacroPatImpl(privatePrototype, privateParent, privateOrigin, _pat) {
-  this.CT = null;
+  this.CU = null;
   this.Xm = null;
   this.Xl = null;
   this.x6 = null;
-  this.CT = privatePrototype;
+  this.CU = privatePrototype;
   this.Xm = privateParent;
   this.Xl = privateOrigin;
   this.x6 = _pat;
@@ -118681,11 +118671,11 @@ $p.j = (function() {
 });
 $p.e0 = (function() {
   if ((this.x6 === null)) {
-    if ((!(this.CT !== null))) {
+    if ((!(this.CU !== null))) {
       throw $ct_jl_IllegalArgumentException__T__(new $c_jl_IllegalArgumentException(), "requirement failed: internal error when initializing TermSplicedMacroPatImpl.pat");
     }
-    var qual$3 = this.CT.e0();
-    var x$9 = this.CT.e0();
+    var qual$3 = this.CU.e0();
+    var x$9 = this.CU.e0();
     var x$12 = qual$3.j();
     this.x6 = qual$3.i(x$9, this, null, x$12);
   }
@@ -118740,11 +118730,11 @@ var $d_s_meta_Term$SplicedMacroPat$TermSplicedMacroPatImpl = new $TypeData().i($
 }));
 /** @constructor */
 function $c_s_meta_Term$Throw$TermThrowImpl(privatePrototype, privateParent, privateOrigin, _expr) {
-  this.CV = null;
+  this.CW = null;
   this.Xs = null;
   this.Xr = null;
   this.xa = null;
-  this.CV = privatePrototype;
+  this.CW = privatePrototype;
   this.Xs = privateParent;
   this.Xr = privateOrigin;
   this.xa = _expr;
@@ -118772,11 +118762,11 @@ $p.j = (function() {
 });
 $p.bd = (function() {
   if ((this.xa === null)) {
-    if ((!(this.CV !== null))) {
+    if ((!(this.CW !== null))) {
       throw $ct_jl_IllegalArgumentException__T__(new $c_jl_IllegalArgumentException(), "requirement failed: internal error when initializing TermThrowImpl.expr");
     }
-    var qual$3 = this.CV.bd();
-    var x$9 = this.CV.bd();
+    var qual$3 = this.CW.bd();
+    var x$9 = this.CW.bd();
     var x$12 = qual$3.j();
     this.xa = qual$3.i(x$9, this, null, x$12);
   }
@@ -118874,12 +118864,12 @@ $p.bd = (function() {
   }
   return this.xc;
 });
-$p.AJ = (function() {
+$p.AK = (function() {
   if ((this.xb === null)) {
     if ((!(this.nt !== null))) {
       throw $ct_jl_IllegalArgumentException__T__(new $c_jl_IllegalArgumentException(), "requirement failed: internal error when initializing TermTryImpl.catchp");
     }
-    var this$3 = this.nt.AJ();
+    var this$3 = this.nt.AK();
     var f = ((el$2) => el$2.i(el$2, this, null, el$2.j()));
     if ((this$3 === $m_sci_Nil$())) {
       var $x_1 = $m_sci_Nil$();
@@ -118927,7 +118917,7 @@ $p.ai = (function() {
   return null;
 });
 $p.ae = (function() {
-  return $m_sci_Nil$().d($ct_sjsr_WrappedVarArgs__sjs_js_Array__(new $c_sjsr_WrappedVarArgs(), [this.bd()])).L(this.AJ()).L($m_sci_Nil$()).L(this.mn().bl()).L($m_sci_Nil$());
+  return $m_sci_Nil$().d($ct_sjsr_WrappedVarArgs__sjs_js_Array__(new $c_sjsr_WrappedVarArgs(), [this.bd()])).L(this.AK()).L($m_sci_Nil$()).L(this.mn().bl()).L($m_sci_Nil$());
 });
 $p.D = (function() {
   return "Term.Try";
@@ -118942,7 +118932,7 @@ $p.E = (function(n) {
       break;
     }
     case 1: {
-      return this.AJ();
+      return this.AK();
       break;
     }
     case 2: {
@@ -119021,13 +119011,13 @@ $p.bd = (function() {
   }
   return this.xf;
 });
-$p.AK = (function() {
+$p.AL = (function() {
   if ((this.xe === null)) {
     if ((!(this.m4 !== null))) {
       throw $ct_jl_IllegalArgumentException__T__(new $c_jl_IllegalArgumentException(), "requirement failed: internal error when initializing TermTryWithHandlerImpl.catchp");
     }
-    var qual$4 = this.m4.AK();
-    var x$13 = this.m4.AK();
+    var qual$4 = this.m4.AL();
+    var x$13 = this.m4.AL();
     var x$16 = qual$4.j();
     this.xe = qual$4.i(x$13, this, null, x$16);
   }
@@ -119059,7 +119049,7 @@ $p.ai = (function() {
   return null;
 });
 $p.ae = (function() {
-  return $m_sci_Nil$().d($ct_sjsr_WrappedVarArgs__sjs_js_Array__(new $c_sjsr_WrappedVarArgs(), [this.bd(), this.AK()])).L(this.mn().bl()).L($m_sci_Nil$());
+  return $m_sci_Nil$().d($ct_sjsr_WrappedVarArgs__sjs_js_Array__(new $c_sjsr_WrappedVarArgs(), [this.bd(), this.AL()])).L(this.mn().bl()).L($m_sci_Nil$());
 });
 $p.D = (function() {
   return "Term.TryWithHandler";
@@ -119074,7 +119064,7 @@ $p.E = (function(n) {
       break;
     }
     case 1: {
-      return this.AK();
+      return this.AL();
       break;
     }
     case 2: {
@@ -119494,14 +119484,14 @@ $p.j = (function() {
   return this.XJ;
 });
 $p.gm = (function() {
-  return $m_s_meta_Type$Bounds$().HE($m_s_None$(), $m_s_None$());
+  return $m_s_meta_Type$Bounds$().HF($m_s_None$(), $m_s_None$());
 });
-$p.Bv = (function() {
+$p.Bw = (function() {
   if ((this.xq === null)) {
     if ((!(this.KR !== null))) {
       throw $ct_jl_IllegalArgumentException__T__(new $c_jl_IllegalArgumentException(), "requirement failed: internal error when initializing TypeAnonymousParamImpl.variant");
     }
-    var this$2 = this.KR.Bv();
+    var this$2 = this.KR.Bw();
     if (this$2.g()) {
       var $x_1 = $m_s_None$();
     } else {
@@ -119522,7 +119512,7 @@ $p.ai = (function() {
   return null;
 });
 $p.ae = (function() {
-  return $m_sci_Nil$().L(this.Bv().bl()).L($m_sci_Nil$());
+  return $m_sci_Nil$().L(this.Bw().bl()).L($m_sci_Nil$());
 });
 $p.D = (function() {
   return "Type.AnonymousParam";
@@ -119532,7 +119522,7 @@ $p.y = (function() {
 });
 $p.E = (function(n) {
   if ((n === 0)) {
-    return this.Bv();
+    return this.Bw();
   } else {
     throw $ct_jl_IndexOutOfBoundsException__T__(new $c_jl_IndexOutOfBoundsException(), ("" + n));
   }
@@ -119814,11 +119804,11 @@ var $d_s_meta_Type$Function$TypeFunctionImpl = new $TypeData().i($c_s_meta_Type$
 }));
 /** @constructor */
 function $c_s_meta_Type$Placeholder$Impl$TypePlaceholderImplImpl(privatePrototype, privateParent, privateOrigin, _bounds) {
-  this.D2 = null;
+  this.D3 = null;
   this.Yf = null;
   this.Ye = null;
   this.xT = null;
-  this.D2 = privatePrototype;
+  this.D3 = privatePrototype;
   this.Yf = privateParent;
   this.Ye = privateOrigin;
   this.xT = _bounds;
@@ -119846,11 +119836,11 @@ $p.j = (function() {
 });
 $p.gm = (function() {
   if ((this.xT === null)) {
-    if ((!(this.D2 !== null))) {
+    if ((!(this.D3 !== null))) {
       throw $ct_jl_IllegalArgumentException__T__(new $c_jl_IllegalArgumentException(), "requirement failed: internal error when initializing TypePlaceholderImplImpl.bounds");
     }
-    var qual$3 = this.D2.gm();
-    var x$9 = this.D2.gm();
+    var qual$3 = this.D3.gm();
+    var x$9 = this.D3.gm();
     var x$12 = qual$3.kh;
     this.xT = qual$3.i(x$9, this, null, x$12);
   }
@@ -119953,11 +119943,11 @@ function $isArrayOf_s_meta_Type$Var(obj, depth) {
 }
 /** @constructor */
 function $c_s_meta_Type$Wildcard$TypeWildcardImpl(privatePrototype, privateParent, privateOrigin, _bounds) {
-  this.D7 = null;
+  this.D8 = null;
   this.YB = null;
   this.YA = null;
   this.ya = null;
-  this.D7 = privatePrototype;
+  this.D8 = privatePrototype;
   this.YB = privateParent;
   this.YA = privateOrigin;
   this.ya = _bounds;
@@ -119985,11 +119975,11 @@ $p.j = (function() {
 });
 $p.gm = (function() {
   if ((this.ya === null)) {
-    if ((!(this.D7 !== null))) {
+    if ((!(this.D8 !== null))) {
       throw $ct_jl_IllegalArgumentException__T__(new $c_jl_IllegalArgumentException(), "requirement failed: internal error when initializing TypeWildcardImpl.bounds");
     }
-    var qual$3 = this.D7.gm();
-    var x$9 = this.D7.gm();
+    var qual$3 = this.D8.gm();
+    var x$9 = this.D8.gm();
     var x$12 = qual$3.kh;
     this.ya = qual$3.i(x$9, this, null, x$12);
   }
@@ -120041,10 +120031,10 @@ var $d_s_meta_Type$Wildcard$TypeWildcardImpl = new $TypeData().i($c_s_meta_Type$
 }));
 /** @constructor */
 function $c_s_meta_tokens_Token$CR(input, dialect, start) {
-  this.EL = null;
+  this.EM = null;
   this.Mi = null;
   this.yN = 0;
-  this.EL = input;
+  this.EM = input;
   this.Mi = dialect;
   this.yN = start;
   var result$macro$2 = (input !== null);
@@ -120081,7 +120071,7 @@ function $h_s_meta_tokens_Token$CR() {
 }
 $h_s_meta_tokens_Token$CR.prototype = $p;
 $p.aN = (function() {
-  return this.EL;
+  return this.EM;
 });
 $p.aT = (function() {
   return this.Mi;
@@ -120090,7 +120080,7 @@ $p.aH = (function() {
   return this.yN;
 });
 $p.a4 = (function() {
-  return new $c_s_meta_inputs_Position$Range(this.EL, this.yN, this.a7());
+  return new $c_s_meta_inputs_Position$Range(this.EM, this.yN, this.a7());
 });
 $p.n = (function() {
   return $m_s_meta_internal_prettyprinters_TokenToString$().b0(this);
@@ -120125,7 +120115,7 @@ $p.y = (function() {
 $p.E = (function(n) {
   switch (n) {
     case 0: {
-      return this.EL;
+      return this.EM;
       break;
     }
     case 1: {
@@ -120162,16 +120152,16 @@ var $d_s_meta_tokens_Token$CR = new $TypeData().i($c_s_meta_tokens_Token$CR, "sc
 }));
 /** @constructor */
 function $c_s_meta_tokens_Token$Constant$Double(input, dialect, start, end, value) {
-  this.EW = null;
+  this.EX = null;
   this.Mn = null;
-  this.EX = 0;
-  this.EV = 0;
-  this.EY = null;
-  this.EW = input;
+  this.EY = 0;
+  this.EW = 0;
+  this.EZ = null;
+  this.EX = input;
   this.Mn = dialect;
-  this.EX = start;
-  this.EV = end;
-  this.EY = value;
+  this.EY = start;
+  this.EW = end;
+  this.EZ = value;
   var result$macro$2 = (input !== null);
   var x1 = (result$macro$2 ? $ct_T2__O__O__(new $c_T2(), true, $m_sci_Nil$()) : $ct_T2__O__O__(new $c_T2(), false, $m_sci_Nil$().d($ct_sjsr_WrappedVarArgs__sjs_js_Array__(new $c_sjsr_WrappedVarArgs(), ["this.input is equal to null"]))));
   matchEnd8: {
@@ -120219,19 +120209,19 @@ function $h_s_meta_tokens_Token$Constant$Double() {
 }
 $h_s_meta_tokens_Token$Constant$Double.prototype = $p;
 $p.aN = (function() {
-  return this.EW;
+  return this.EX;
 });
 $p.aT = (function() {
   return this.Mn;
 });
 $p.aH = (function() {
-  return this.EX;
+  return this.EY;
 });
 $p.a7 = (function() {
-  return this.EV;
+  return this.EW;
 });
 $p.a4 = (function() {
-  return new $c_s_meta_inputs_Position$Range(this.EW, this.EX, this.EV);
+  return new $c_s_meta_inputs_Position$Range(this.EX, this.EY, this.EW);
 });
 $p.n = (function() {
   return $m_s_meta_internal_prettyprinters_TokenToString$().b0(this);
@@ -120263,7 +120253,7 @@ $p.y = (function() {
 $p.E = (function(n) {
   switch (n) {
     case 0: {
-      return this.EW;
+      return this.EX;
       break;
     }
     case 1: {
@@ -120271,15 +120261,15 @@ $p.E = (function(n) {
       break;
     }
     case 2: {
-      return this.EX;
+      return this.EY;
       break;
     }
     case 3: {
-      return this.EV;
+      return this.EW;
       break;
     }
     case 4: {
-      return this.EY;
+      return this.EZ;
       break;
     }
     default: {
@@ -120308,16 +120298,16 @@ var $d_s_meta_tokens_Token$Constant$Double = new $TypeData().i($c_s_meta_tokens_
 }));
 /** @constructor */
 function $c_s_meta_tokens_Token$Constant$Float(input, dialect, start, end, value) {
-  this.F0 = null;
+  this.F1 = null;
   this.Mo = null;
-  this.F1 = 0;
-  this.EZ = 0;
-  this.F2 = null;
-  this.F0 = input;
+  this.F2 = 0;
+  this.F0 = 0;
+  this.F3 = null;
+  this.F1 = input;
   this.Mo = dialect;
-  this.F1 = start;
-  this.EZ = end;
-  this.F2 = value;
+  this.F2 = start;
+  this.F0 = end;
+  this.F3 = value;
   var result$macro$2 = (input !== null);
   var x1 = (result$macro$2 ? $ct_T2__O__O__(new $c_T2(), true, $m_sci_Nil$()) : $ct_T2__O__O__(new $c_T2(), false, $m_sci_Nil$().d($ct_sjsr_WrappedVarArgs__sjs_js_Array__(new $c_sjsr_WrappedVarArgs(), ["this.input is equal to null"]))));
   matchEnd8: {
@@ -120365,19 +120355,19 @@ function $h_s_meta_tokens_Token$Constant$Float() {
 }
 $h_s_meta_tokens_Token$Constant$Float.prototype = $p;
 $p.aN = (function() {
-  return this.F0;
+  return this.F1;
 });
 $p.aT = (function() {
   return this.Mo;
 });
 $p.aH = (function() {
-  return this.F1;
+  return this.F2;
 });
 $p.a7 = (function() {
-  return this.EZ;
+  return this.F0;
 });
 $p.a4 = (function() {
-  return new $c_s_meta_inputs_Position$Range(this.F0, this.F1, this.EZ);
+  return new $c_s_meta_inputs_Position$Range(this.F1, this.F2, this.F0);
 });
 $p.n = (function() {
   return $m_s_meta_internal_prettyprinters_TokenToString$().b0(this);
@@ -120409,7 +120399,7 @@ $p.y = (function() {
 $p.E = (function(n) {
   switch (n) {
     case 0: {
-      return this.F0;
+      return this.F1;
       break;
     }
     case 1: {
@@ -120417,15 +120407,15 @@ $p.E = (function(n) {
       break;
     }
     case 2: {
-      return this.F1;
+      return this.F2;
       break;
     }
     case 3: {
-      return this.EZ;
+      return this.F0;
       break;
     }
     case 4: {
-      return this.F2;
+      return this.F3;
       break;
     }
     default: {
@@ -120454,16 +120444,16 @@ var $d_s_meta_tokens_Token$Constant$Float = new $TypeData().i($c_s_meta_tokens_T
 }));
 /** @constructor */
 function $c_s_meta_tokens_Token$Constant$Int(input, dialect, start, end, value) {
-  this.F4 = null;
+  this.F5 = null;
   this.Mp = null;
-  this.F5 = 0;
-  this.F3 = 0;
-  this.F6 = null;
-  this.F4 = input;
+  this.F6 = 0;
+  this.F4 = 0;
+  this.F7 = null;
+  this.F5 = input;
   this.Mp = dialect;
-  this.F5 = start;
-  this.F3 = end;
-  this.F6 = value;
+  this.F6 = start;
+  this.F4 = end;
+  this.F7 = value;
   var result$macro$2 = (input !== null);
   var x1 = (result$macro$2 ? $ct_T2__O__O__(new $c_T2(), true, $m_sci_Nil$()) : $ct_T2__O__O__(new $c_T2(), false, $m_sci_Nil$().d($ct_sjsr_WrappedVarArgs__sjs_js_Array__(new $c_sjsr_WrappedVarArgs(), ["this.input is equal to null"]))));
   matchEnd8: {
@@ -120511,19 +120501,19 @@ function $h_s_meta_tokens_Token$Constant$Int() {
 }
 $h_s_meta_tokens_Token$Constant$Int.prototype = $p;
 $p.aN = (function() {
-  return this.F4;
+  return this.F5;
 });
 $p.aT = (function() {
   return this.Mp;
 });
 $p.aH = (function() {
-  return this.F5;
+  return this.F6;
 });
 $p.a7 = (function() {
-  return this.F3;
+  return this.F4;
 });
 $p.a4 = (function() {
-  return new $c_s_meta_inputs_Position$Range(this.F4, this.F5, this.F3);
+  return new $c_s_meta_inputs_Position$Range(this.F5, this.F6, this.F4);
 });
 $p.n = (function() {
   return $m_s_meta_internal_prettyprinters_TokenToString$().b0(this);
@@ -120555,7 +120545,7 @@ $p.y = (function() {
 $p.E = (function(n) {
   switch (n) {
     case 0: {
-      return this.F4;
+      return this.F5;
       break;
     }
     case 1: {
@@ -120563,15 +120553,15 @@ $p.E = (function(n) {
       break;
     }
     case 2: {
-      return this.F5;
+      return this.F6;
       break;
     }
     case 3: {
-      return this.F3;
+      return this.F4;
       break;
     }
     case 4: {
-      return this.F6;
+      return this.F7;
       break;
     }
     default: {
@@ -120600,16 +120590,16 @@ var $d_s_meta_tokens_Token$Constant$Int = new $TypeData().i($c_s_meta_tokens_Tok
 }));
 /** @constructor */
 function $c_s_meta_tokens_Token$Constant$Long(input, dialect, start, end, value) {
-  this.F8 = null;
+  this.F9 = null;
   this.Mq = null;
-  this.F9 = 0;
-  this.F7 = 0;
-  this.Fa = null;
-  this.F8 = input;
+  this.Fa = 0;
+  this.F8 = 0;
+  this.Fb = null;
+  this.F9 = input;
   this.Mq = dialect;
-  this.F9 = start;
-  this.F7 = end;
-  this.Fa = value;
+  this.Fa = start;
+  this.F8 = end;
+  this.Fb = value;
   var result$macro$2 = (input !== null);
   var x1 = (result$macro$2 ? $ct_T2__O__O__(new $c_T2(), true, $m_sci_Nil$()) : $ct_T2__O__O__(new $c_T2(), false, $m_sci_Nil$().d($ct_sjsr_WrappedVarArgs__sjs_js_Array__(new $c_sjsr_WrappedVarArgs(), ["this.input is equal to null"]))));
   matchEnd8: {
@@ -120657,19 +120647,19 @@ function $h_s_meta_tokens_Token$Constant$Long() {
 }
 $h_s_meta_tokens_Token$Constant$Long.prototype = $p;
 $p.aN = (function() {
-  return this.F8;
+  return this.F9;
 });
 $p.aT = (function() {
   return this.Mq;
 });
 $p.aH = (function() {
-  return this.F9;
+  return this.Fa;
 });
 $p.a7 = (function() {
-  return this.F7;
+  return this.F8;
 });
 $p.a4 = (function() {
-  return new $c_s_meta_inputs_Position$Range(this.F8, this.F9, this.F7);
+  return new $c_s_meta_inputs_Position$Range(this.F9, this.Fa, this.F8);
 });
 $p.n = (function() {
   return $m_s_meta_internal_prettyprinters_TokenToString$().b0(this);
@@ -120701,7 +120691,7 @@ $p.y = (function() {
 $p.E = (function(n) {
   switch (n) {
     case 0: {
-      return this.F8;
+      return this.F9;
       break;
     }
     case 1: {
@@ -120709,15 +120699,15 @@ $p.E = (function(n) {
       break;
     }
     case 2: {
-      return this.F9;
+      return this.Fa;
       break;
     }
     case 3: {
-      return this.F7;
+      return this.F8;
       break;
     }
     case 4: {
-      return this.Fa;
+      return this.Fb;
       break;
     }
     default: {
@@ -120752,14 +120742,14 @@ function $isArrayOf_s_meta_tokens_Token$EOL(obj, depth) {
 }
 /** @constructor */
 function $c_s_meta_tokens_Token$LFLF(input, dialect, start, end) {
-  this.GC = null;
+  this.GD = null;
   this.Ns = null;
-  this.GD = 0;
-  this.GB = 0;
-  this.GC = input;
+  this.GE = 0;
+  this.GC = 0;
+  this.GD = input;
   this.Ns = dialect;
-  this.GD = start;
-  this.GB = end;
+  this.GE = start;
+  this.GC = end;
   var result$macro$2 = (input !== null);
   var x1 = (result$macro$2 ? $ct_T2__O__O__(new $c_T2(), true, $m_sci_Nil$()) : $ct_T2__O__O__(new $c_T2(), false, $m_sci_Nil$().d($ct_sjsr_WrappedVarArgs__sjs_js_Array__(new $c_sjsr_WrappedVarArgs(), ["this.input is equal to null"]))));
   matchEnd8: {
@@ -120794,19 +120784,19 @@ function $h_s_meta_tokens_Token$LFLF() {
 }
 $h_s_meta_tokens_Token$LFLF.prototype = $p;
 $p.aN = (function() {
-  return this.GC;
+  return this.GD;
 });
 $p.aT = (function() {
   return this.Ns;
 });
 $p.aH = (function() {
-  return this.GD;
+  return this.GE;
 });
 $p.a7 = (function() {
-  return this.GB;
+  return this.GC;
 });
 $p.a4 = (function() {
-  return new $c_s_meta_inputs_Position$Range(this.GC, this.GD, this.GB);
+  return new $c_s_meta_inputs_Position$Range(this.GD, this.GE, this.GC);
 });
 $p.n = (function() {
   return $m_s_meta_internal_prettyprinters_TokenToString$().b0(this);
@@ -120838,7 +120828,7 @@ $p.y = (function() {
 $p.E = (function(n) {
   switch (n) {
     case 0: {
-      return this.GC;
+      return this.GD;
       break;
     }
     case 1: {
@@ -120846,11 +120836,11 @@ $p.E = (function(n) {
       break;
     }
     case 2: {
-      return this.GD;
+      return this.GE;
       break;
     }
     case 3: {
-      return this.GB;
+      return this.GC;
       break;
     }
     default: {
@@ -120879,10 +120869,10 @@ var $d_s_meta_tokens_Token$LFLF = new $TypeData().i($c_s_meta_tokens_Token$LFLF,
 }));
 /** @constructor */
 function $c_s_meta_tokens_Token$LeftBrace(input, dialect, start) {
-  this.GH = null;
+  this.GI = null;
   this.Nu = null;
   this.zF = 0;
-  this.GH = input;
+  this.GI = input;
   this.Nu = dialect;
   this.zF = start;
   var result$macro$2 = (input !== null);
@@ -120919,7 +120909,7 @@ function $h_s_meta_tokens_Token$LeftBrace() {
 }
 $h_s_meta_tokens_Token$LeftBrace.prototype = $p;
 $p.aN = (function() {
-  return this.GH;
+  return this.GI;
 });
 $p.aT = (function() {
   return this.Nu;
@@ -120928,7 +120918,7 @@ $p.aH = (function() {
   return this.zF;
 });
 $p.a4 = (function() {
-  return new $c_s_meta_inputs_Position$Range(this.GH, this.zF, this.a7());
+  return new $c_s_meta_inputs_Position$Range(this.GI, this.zF, this.a7());
 });
 $p.n = (function() {
   return $m_s_meta_internal_prettyprinters_TokenToString$().b0(this);
@@ -120963,7 +120953,7 @@ $p.y = (function() {
 $p.E = (function(n) {
   switch (n) {
     case 0: {
-      return this.GH;
+      return this.GI;
       break;
     }
     case 1: {
@@ -121000,10 +120990,10 @@ var $d_s_meta_tokens_Token$LeftBrace = new $TypeData().i($c_s_meta_tokens_Token$
 }));
 /** @constructor */
 function $c_s_meta_tokens_Token$LeftBracket(input, dialect, start) {
-  this.GI = null;
+  this.GJ = null;
   this.Nv = null;
   this.zG = 0;
-  this.GI = input;
+  this.GJ = input;
   this.Nv = dialect;
   this.zG = start;
   var result$macro$2 = (input !== null);
@@ -121040,7 +121030,7 @@ function $h_s_meta_tokens_Token$LeftBracket() {
 }
 $h_s_meta_tokens_Token$LeftBracket.prototype = $p;
 $p.aN = (function() {
-  return this.GI;
+  return this.GJ;
 });
 $p.aT = (function() {
   return this.Nv;
@@ -121049,7 +121039,7 @@ $p.aH = (function() {
   return this.zG;
 });
 $p.a4 = (function() {
-  return new $c_s_meta_inputs_Position$Range(this.GI, this.zG, this.a7());
+  return new $c_s_meta_inputs_Position$Range(this.GJ, this.zG, this.a7());
 });
 $p.n = (function() {
   return $m_s_meta_internal_prettyprinters_TokenToString$().b0(this);
@@ -121084,7 +121074,7 @@ $p.y = (function() {
 $p.E = (function(n) {
   switch (n) {
     case 0: {
-      return this.GI;
+      return this.GJ;
       break;
     }
     case 1: {
@@ -121121,10 +121111,10 @@ var $d_s_meta_tokens_Token$LeftBracket = new $TypeData().i($c_s_meta_tokens_Toke
 }));
 /** @constructor */
 function $c_s_meta_tokens_Token$LeftParen(input, dialect, start) {
-  this.GJ = null;
+  this.GK = null;
   this.Nw = null;
   this.zH = 0;
-  this.GJ = input;
+  this.GK = input;
   this.Nw = dialect;
   this.zH = start;
   var result$macro$2 = (input !== null);
@@ -121161,7 +121151,7 @@ function $h_s_meta_tokens_Token$LeftParen() {
 }
 $h_s_meta_tokens_Token$LeftParen.prototype = $p;
 $p.aN = (function() {
-  return this.GJ;
+  return this.GK;
 });
 $p.aT = (function() {
   return this.Nw;
@@ -121170,7 +121160,7 @@ $p.aH = (function() {
   return this.zH;
 });
 $p.a4 = (function() {
-  return new $c_s_meta_inputs_Position$Range(this.GJ, this.zH, this.a7());
+  return new $c_s_meta_inputs_Position$Range(this.GK, this.zH, this.a7());
 });
 $p.n = (function() {
   return $m_s_meta_internal_prettyprinters_TokenToString$().b0(this);
@@ -121205,7 +121195,7 @@ $p.y = (function() {
 $p.E = (function(n) {
   switch (n) {
     case 0: {
-      return this.GJ;
+      return this.GK;
       break;
     }
     case 1: {
@@ -121242,10 +121232,10 @@ var $d_s_meta_tokens_Token$LeftParen = new $TypeData().i($c_s_meta_tokens_Token$
 }));
 /** @constructor */
 function $c_s_meta_tokens_Token$RightBrace(input, dialect, start) {
-  this.GP = null;
+  this.GQ = null;
   this.NA = null;
   this.zK = 0;
-  this.GP = input;
+  this.GQ = input;
   this.NA = dialect;
   this.zK = start;
   var result$macro$2 = (input !== null);
@@ -121282,7 +121272,7 @@ function $h_s_meta_tokens_Token$RightBrace() {
 }
 $h_s_meta_tokens_Token$RightBrace.prototype = $p;
 $p.aN = (function() {
-  return this.GP;
+  return this.GQ;
 });
 $p.aT = (function() {
   return this.NA;
@@ -121291,7 +121281,7 @@ $p.aH = (function() {
   return this.zK;
 });
 $p.a4 = (function() {
-  return new $c_s_meta_inputs_Position$Range(this.GP, this.zK, this.a7());
+  return new $c_s_meta_inputs_Position$Range(this.GQ, this.zK, this.a7());
 });
 $p.n = (function() {
   return $m_s_meta_internal_prettyprinters_TokenToString$().b0(this);
@@ -121326,7 +121316,7 @@ $p.y = (function() {
 $p.E = (function(n) {
   switch (n) {
     case 0: {
-      return this.GP;
+      return this.GQ;
       break;
     }
     case 1: {
@@ -121363,10 +121353,10 @@ var $d_s_meta_tokens_Token$RightBrace = new $TypeData().i($c_s_meta_tokens_Token
 }));
 /** @constructor */
 function $c_s_meta_tokens_Token$RightBracket(input, dialect, start) {
-  this.GQ = null;
+  this.GR = null;
   this.NB = null;
   this.zL = 0;
-  this.GQ = input;
+  this.GR = input;
   this.NB = dialect;
   this.zL = start;
   var result$macro$2 = (input !== null);
@@ -121403,7 +121393,7 @@ function $h_s_meta_tokens_Token$RightBracket() {
 }
 $h_s_meta_tokens_Token$RightBracket.prototype = $p;
 $p.aN = (function() {
-  return this.GQ;
+  return this.GR;
 });
 $p.aT = (function() {
   return this.NB;
@@ -121412,7 +121402,7 @@ $p.aH = (function() {
   return this.zL;
 });
 $p.a4 = (function() {
-  return new $c_s_meta_inputs_Position$Range(this.GQ, this.zL, this.a7());
+  return new $c_s_meta_inputs_Position$Range(this.GR, this.zL, this.a7());
 });
 $p.n = (function() {
   return $m_s_meta_internal_prettyprinters_TokenToString$().b0(this);
@@ -121447,7 +121437,7 @@ $p.y = (function() {
 $p.E = (function(n) {
   switch (n) {
     case 0: {
-      return this.GQ;
+      return this.GR;
       break;
     }
     case 1: {
@@ -121484,10 +121474,10 @@ var $d_s_meta_tokens_Token$RightBracket = new $TypeData().i($c_s_meta_tokens_Tok
 }));
 /** @constructor */
 function $c_s_meta_tokens_Token$RightParen(input, dialect, start) {
-  this.GR = null;
+  this.GS = null;
   this.NC = null;
   this.zM = 0;
-  this.GR = input;
+  this.GS = input;
   this.NC = dialect;
   this.zM = start;
   var result$macro$2 = (input !== null);
@@ -121524,7 +121514,7 @@ function $h_s_meta_tokens_Token$RightParen() {
 }
 $h_s_meta_tokens_Token$RightParen.prototype = $p;
 $p.aN = (function() {
-  return this.GR;
+  return this.GS;
 });
 $p.aT = (function() {
   return this.NC;
@@ -121533,7 +121523,7 @@ $p.aH = (function() {
   return this.zM;
 });
 $p.a4 = (function() {
-  return new $c_s_meta_inputs_Position$Range(this.GR, this.zM, this.a7());
+  return new $c_s_meta_inputs_Position$Range(this.GS, this.zM, this.a7());
 });
 $p.n = (function() {
   return $m_s_meta_internal_prettyprinters_TokenToString$().b0(this);
@@ -121568,7 +121558,7 @@ $p.y = (function() {
 $p.E = (function(n) {
   switch (n) {
     case 0: {
-      return this.GR;
+      return this.GS;
       break;
     }
     case 1: {
@@ -121605,10 +121595,10 @@ var $d_s_meta_tokens_Token$RightParen = new $TypeData().i($c_s_meta_tokens_Token
 }));
 /** @constructor */
 function $c_s_meta_tokens_Token$Space(input, dialect, start) {
-  this.GT = null;
+  this.GU = null;
   this.NE = null;
   this.zO = 0;
-  this.GT = input;
+  this.GU = input;
   this.NE = dialect;
   this.zO = start;
   var result$macro$2 = (input !== null);
@@ -121645,7 +121635,7 @@ function $h_s_meta_tokens_Token$Space() {
 }
 $h_s_meta_tokens_Token$Space.prototype = $p;
 $p.aN = (function() {
-  return this.GT;
+  return this.GU;
 });
 $p.aT = (function() {
   return this.NE;
@@ -121654,7 +121644,7 @@ $p.aH = (function() {
   return this.zO;
 });
 $p.a4 = (function() {
-  return new $c_s_meta_inputs_Position$Range(this.GT, this.zO, this.a7());
+  return new $c_s_meta_inputs_Position$Range(this.GU, this.zO, this.a7());
 });
 $p.n = (function() {
   return $m_s_meta_internal_prettyprinters_TokenToString$().b0(this);
@@ -121689,7 +121679,7 @@ $p.y = (function() {
 $p.E = (function(n) {
   switch (n) {
     case 0: {
-      return this.GT;
+      return this.GU;
       break;
     }
     case 1: {
@@ -121726,10 +121716,10 @@ var $d_s_meta_tokens_Token$Space = new $TypeData().i($c_s_meta_tokens_Token$Spac
 }));
 /** @constructor */
 function $c_s_meta_tokens_Token$Tab(input, dialect, start) {
-  this.GW = null;
+  this.GX = null;
   this.NH = null;
   this.zR = 0;
-  this.GW = input;
+  this.GX = input;
   this.NH = dialect;
   this.zR = start;
   var result$macro$2 = (input !== null);
@@ -121766,7 +121756,7 @@ function $h_s_meta_tokens_Token$Tab() {
 }
 $h_s_meta_tokens_Token$Tab.prototype = $p;
 $p.aN = (function() {
-  return this.GW;
+  return this.GX;
 });
 $p.aT = (function() {
   return this.NH;
@@ -121775,7 +121765,7 @@ $p.aH = (function() {
   return this.zR;
 });
 $p.a4 = (function() {
-  return new $c_s_meta_inputs_Position$Range(this.GW, this.zR, this.a7());
+  return new $c_s_meta_inputs_Position$Range(this.GX, this.zR, this.a7());
 });
 $p.n = (function() {
   return $m_s_meta_internal_prettyprinters_TokenToString$().b0(this);
@@ -121810,7 +121800,7 @@ $p.y = (function() {
 $p.E = (function(n) {
   switch (n) {
     case 0: {
-      return this.GW;
+      return this.GX;
       break;
     }
     case 1: {
@@ -123350,12 +123340,12 @@ var $d_s_meta_Defn$Var$DefnVarImpl = new $TypeData().i($c_s_meta_Defn$Var$DefnVa
 }));
 /** @constructor */
 function $c_s_meta_Enumerator$Quasi$EnumeratorQuasiImpl(privatePrototype, privateParent, privateOrigin, _rank, _tree) {
-  this.Ci = null;
+  this.Cj = null;
   this.TI = null;
   this.TH = null;
   this.l4 = 0;
   this.v5 = null;
-  this.Ci = privatePrototype;
+  this.Cj = privatePrototype;
   this.TI = privateParent;
   this.TH = privateOrigin;
   this.l4 = _rank;
@@ -123390,11 +123380,11 @@ $p.cQ = (function() {
 });
 $p.Y = (function() {
   if ((this.v5 === null)) {
-    if ((!(this.Ci !== null))) {
+    if ((!(this.Cj !== null))) {
       throw $ct_jl_IllegalArgumentException__T__(new $c_jl_IllegalArgumentException(), "requirement failed: internal error when initializing EnumeratorQuasiImpl.tree");
     }
-    var qual$1 = this.Ci.Y();
-    var x$1 = this.Ci.Y();
+    var qual$1 = this.Cj.Y();
+    var x$1 = this.Cj.Y();
     var x$4 = qual$1.j();
     this.v5 = qual$1.i(x$1, this, null, x$4);
   }
@@ -123503,12 +123493,12 @@ var $d_s_meta_Enumerator$Quasi$EnumeratorQuasiImpl = new $TypeData().i($c_s_meta
 }));
 /** @constructor */
 function $c_s_meta_Importer$Quasi$ImporterQuasiImpl(privatePrototype, privateParent, privateOrigin, _rank, _tree) {
-  this.Cn = null;
+  this.Co = null;
   this.U6 = null;
   this.U5 = null;
   this.jt = 0;
   this.vi = null;
-  this.Cn = privatePrototype;
+  this.Co = privatePrototype;
   this.U6 = privateParent;
   this.U5 = privateOrigin;
   this.jt = _rank;
@@ -123549,11 +123539,11 @@ $p.abj = (function() {
 });
 $p.Y = (function() {
   if ((this.vi === null)) {
-    if ((!(this.Cn !== null))) {
+    if ((!(this.Co !== null))) {
       throw $ct_jl_IllegalArgumentException__T__(new $c_jl_IllegalArgumentException(), "requirement failed: internal error when initializing ImporterQuasiImpl.tree");
     }
-    var qual$1 = this.Cn.Y();
-    var x$4 = this.Cn.Y();
+    var qual$1 = this.Co.Y();
+    var x$4 = this.Co.Y();
     var x$7 = qual$1.j();
     this.vi = qual$1.i(x$4, this, null, x$7);
   }
@@ -123688,12 +123678,12 @@ var $d_s_meta_Lit = new $TypeData().i(1, "scala.meta.Lit", ({
 }));
 /** @constructor */
 function $c_s_meta_Mod$Quasi$ModQuasiImpl(privatePrototype, privateParent, privateOrigin, _rank, _tree) {
-  this.Ct = null;
+  this.Cu = null;
   this.V4 = null;
   this.V3 = null;
   this.nl = 0;
   this.vt = null;
-  this.Ct = privatePrototype;
+  this.Cu = privatePrototype;
   this.V4 = privateParent;
   this.V3 = privateOrigin;
   this.nl = _rank;
@@ -123728,11 +123718,11 @@ $p.cQ = (function() {
 });
 $p.Y = (function() {
   if ((this.vt === null)) {
-    if ((!(this.Ct !== null))) {
+    if ((!(this.Cu !== null))) {
       throw $ct_jl_IllegalArgumentException__T__(new $c_jl_IllegalArgumentException(), "requirement failed: internal error when initializing ModQuasiImpl.tree");
     }
-    var qual$1 = this.Ct.Y();
-    var x$1 = this.Ct.Y();
+    var qual$1 = this.Cu.Y();
+    var x$1 = this.Cu.Y();
     var x$4 = qual$1.j();
     this.vt = qual$1.i(x$1, this, null, x$4);
   }
@@ -123841,12 +123831,12 @@ var $d_s_meta_Mod$Quasi$ModQuasiImpl = new $TypeData().i($c_s_meta_Mod$Quasi$Mod
 }));
 /** @constructor */
 function $c_s_meta_Pat$Quasi$PatQuasiImpl(privatePrototype, privateParent, privateOrigin, _rank, _tree) {
-  this.Cx = null;
+  this.Cy = null;
   this.VA = null;
   this.Vz = null;
   this.nn = 0;
   this.vJ = null;
-  this.Cx = privatePrototype;
+  this.Cy = privatePrototype;
   this.VA = privateParent;
   this.Vz = privateOrigin;
   this.nn = _rank;
@@ -123881,11 +123871,11 @@ $p.cQ = (function() {
 });
 $p.Y = (function() {
   if ((this.vJ === null)) {
-    if ((!(this.Cx !== null))) {
+    if ((!(this.Cy !== null))) {
       throw $ct_jl_IllegalArgumentException__T__(new $c_jl_IllegalArgumentException(), "requirement failed: internal error when initializing PatQuasiImpl.tree");
     }
-    var qual$1 = this.Cx.Y();
-    var x$1 = this.Cx.Y();
+    var qual$1 = this.Cy.Y();
+    var x$1 = this.Cy.Y();
     var x$4 = qual$1.j();
     this.vJ = qual$1.i(x$1, this, null, x$4);
   }
@@ -123994,11 +123984,11 @@ var $d_s_meta_Pat$Quasi$PatQuasiImpl = new $TypeData().i($c_s_meta_Pat$Quasi$Pat
 }));
 /** @constructor */
 function $c_s_meta_Pat$Var$PatVarImpl(privatePrototype, privateParent, privateOrigin, _name) {
-  this.Cz = null;
+  this.CA = null;
   this.VK = null;
   this.VJ = null;
   this.vO = null;
-  this.Cz = privatePrototype;
+  this.CA = privatePrototype;
   this.VK = privateParent;
   this.VJ = privateOrigin;
   this.vO = _name;
@@ -124026,11 +124016,11 @@ $p.j = (function() {
 });
 $p.b4 = (function() {
   if ((this.vO === null)) {
-    if ((!(this.Cz !== null))) {
+    if ((!(this.CA !== null))) {
       throw $ct_jl_IllegalArgumentException__T__(new $c_jl_IllegalArgumentException(), "requirement failed: internal error when initializing PatVarImpl.name");
     }
-    var qual$3 = this.Cz.b4();
-    var x$9 = this.Cz.b4();
+    var qual$3 = this.CA.b4();
+    var x$9 = this.CA.b4();
     var x$12 = qual$3.j();
     this.vO = qual$3.i(x$9, this, null, x$12);
   }
@@ -124236,12 +124226,12 @@ var $d_s_meta_Pkg$PkgImpl = new $TypeData().i($c_s_meta_Pkg$PkgImpl, "scala.meta
 }));
 /** @constructor */
 function $c_s_meta_Ref$Quasi$RefQuasiImpl(privatePrototype, privateParent, privateOrigin, _rank, _tree) {
-  this.CA = null;
+  this.CB = null;
   this.VU = null;
   this.VT = null;
   this.no = 0;
   this.vX = null;
-  this.CA = privatePrototype;
+  this.CB = privatePrototype;
   this.VU = privateParent;
   this.VT = privateOrigin;
   this.no = _rank;
@@ -124276,11 +124266,11 @@ $p.cQ = (function() {
 });
 $p.Y = (function() {
   if ((this.vX === null)) {
-    if ((!(this.CA !== null))) {
+    if ((!(this.CB !== null))) {
       throw $ct_jl_IllegalArgumentException__T__(new $c_jl_IllegalArgumentException(), "requirement failed: internal error when initializing RefQuasiImpl.tree");
     }
-    var qual$1 = this.CA.Y();
-    var x$1 = this.CA.Y();
+    var qual$1 = this.CB.Y();
+    var x$1 = this.CB.Y();
     var x$4 = qual$1.j();
     this.vX = qual$1.i(x$1, this, null, x$4);
   }
@@ -124389,12 +124379,12 @@ var $d_s_meta_Ref$Quasi$RefQuasiImpl = new $TypeData().i($c_s_meta_Ref$Quasi$Ref
 }));
 /** @constructor */
 function $c_s_meta_Stat$Quasi$StatQuasiImpl(privatePrototype, privateParent, privateOrigin, _rank, _tree) {
-  this.CC = null;
+  this.CD = null;
   this.W2 = null;
   this.W1 = null;
   this.np = 0;
   this.w2 = null;
-  this.CC = privatePrototype;
+  this.CD = privatePrototype;
   this.W2 = privateParent;
   this.W1 = privateOrigin;
   this.np = _rank;
@@ -124429,11 +124419,11 @@ $p.cQ = (function() {
 });
 $p.Y = (function() {
   if ((this.w2 === null)) {
-    if ((!(this.CC !== null))) {
+    if ((!(this.CD !== null))) {
       throw $ct_jl_IllegalArgumentException__T__(new $c_jl_IllegalArgumentException(), "requirement failed: internal error when initializing StatQuasiImpl.tree");
     }
-    var qual$1 = this.CC.Y();
-    var x$1 = this.CC.Y();
+    var qual$1 = this.CD.Y();
+    var x$1 = this.CD.Y();
     var x$4 = qual$1.j();
     this.w2 = qual$1.i(x$1, this, null, x$4);
   }
@@ -124542,12 +124532,12 @@ var $d_s_meta_Stat$Quasi$StatQuasiImpl = new $TypeData().i($c_s_meta_Stat$Quasi$
 }));
 /** @constructor */
 function $c_s_meta_Template$Quasi$TemplateQuasiImpl(privatePrototype, privateParent, privateOrigin, _rank, _tree) {
-  this.CD = null;
+  this.CE = null;
   this.W4 = null;
   this.W3 = null;
   this.hu = 0;
   this.w3 = null;
-  this.CD = privatePrototype;
+  this.CE = privatePrototype;
   this.W4 = privateParent;
   this.W3 = privateOrigin;
   this.hu = _rank;
@@ -124600,11 +124590,11 @@ $p.adx = (function(_derives) {
 });
 $p.Y = (function() {
   if ((this.w3 === null)) {
-    if ((!(this.CD !== null))) {
+    if ((!(this.CE !== null))) {
       throw $ct_jl_IllegalArgumentException__T__(new $c_jl_IllegalArgumentException(), "requirement failed: internal error when initializing TemplateQuasiImpl.tree");
     }
-    var qual$1 = this.CD.Y();
-    var x$1 = this.CD.Y();
+    var qual$1 = this.CE.Y();
+    var x$1 = this.CE.Y();
     var x$4 = qual$1.j();
     this.w3 = qual$1.i(x$1, this, null, x$4);
   }
@@ -125153,12 +125143,12 @@ var $d_s_meta_Type$Project$TypeProjectImpl = new $TypeData().i($c_s_meta_Type$Pr
 }));
 /** @constructor */
 function $c_s_meta_Type$Quasi$TypeQuasiImpl(privatePrototype, privateParent, privateOrigin, _rank, _tree) {
-  this.D3 = null;
+  this.D4 = null;
   this.Yl = null;
   this.Yk = null;
   this.nu = 0;
   this.xY = null;
-  this.D3 = privatePrototype;
+  this.D4 = privatePrototype;
   this.Yl = privateParent;
   this.Yk = privateOrigin;
   this.nu = _rank;
@@ -125193,11 +125183,11 @@ $p.cQ = (function() {
 });
 $p.Y = (function() {
   if ((this.xY === null)) {
-    if ((!(this.D3 !== null))) {
+    if ((!(this.D4 !== null))) {
       throw $ct_jl_IllegalArgumentException__T__(new $c_jl_IllegalArgumentException(), "requirement failed: internal error when initializing TypeQuasiImpl.tree");
     }
-    var qual$1 = this.D3.Y();
-    var x$1 = this.D3.Y();
+    var qual$1 = this.D4.Y();
+    var x$1 = this.D4.Y();
     var x$4 = qual$1.j();
     this.xY = qual$1.i(x$1, this, null, x$4);
   }
@@ -125338,13 +125328,13 @@ $p.af = (function() {
 $p.j = (function() {
   return this.Yq;
 });
-$p.Bf = (function() {
+$p.Bg = (function() {
   if ((this.y4 === null)) {
     if ((!(this.oQ !== null))) {
       throw $ct_jl_IllegalArgumentException__T__(new $c_jl_IllegalArgumentException(), "requirement failed: internal error when initializing TypeSelectImpl.qual");
     }
-    var qual$3 = this.oQ.Bf();
-    var x$13 = this.oQ.Bf();
+    var qual$3 = this.oQ.Bg();
+    var x$13 = this.oQ.Bg();
     var x$16 = qual$3.j();
     this.y4 = qual$3.i(x$13, this, null, x$16);
   }
@@ -125372,7 +125362,7 @@ $p.ai = (function() {
   return null;
 });
 $p.ae = (function() {
-  return $m_sci_Nil$().d($ct_sjsr_WrappedVarArgs__sjs_js_Array__(new $c_sjsr_WrappedVarArgs(), [this.Bf(), this.ci()]));
+  return $m_sci_Nil$().d($ct_sjsr_WrappedVarArgs__sjs_js_Array__(new $c_sjsr_WrappedVarArgs(), [this.Bg(), this.ci()]));
 });
 $p.D = (function() {
   return "Type.Select";
@@ -125383,7 +125373,7 @@ $p.y = (function() {
 $p.E = (function(n) {
   switch (n) {
     case 0: {
-      return this.Bf();
+      return this.Bg();
       break;
     }
     case 1: {
@@ -125417,11 +125407,11 @@ var $d_s_meta_Type$Select$TypeSelectImpl = new $TypeData().i($c_s_meta_Type$Sele
 }));
 /** @constructor */
 function $c_s_meta_Type$Singleton$TypeSingletonImpl(privatePrototype, privateParent, privateOrigin, _ref) {
-  this.D5 = null;
+  this.D6 = null;
   this.Yt = null;
   this.Ys = null;
   this.y5 = null;
-  this.D5 = privatePrototype;
+  this.D6 = privatePrototype;
   this.Yt = privateParent;
   this.Ys = privateOrigin;
   this.y5 = _ref;
@@ -125449,11 +125439,11 @@ $p.j = (function() {
 });
 $p.gg = (function() {
   if ((this.y5 === null)) {
-    if ((!(this.D5 !== null))) {
+    if ((!(this.D6 !== null))) {
       throw $ct_jl_IllegalArgumentException__T__(new $c_jl_IllegalArgumentException(), "requirement failed: internal error when initializing TypeSingletonImpl.ref");
     }
-    var qual$3 = this.D5.gg();
-    var x$11 = this.D5.gg();
+    var qual$3 = this.D6.gg();
+    var x$11 = this.D6.gg();
     var x$14 = qual$3.j();
     this.y5 = qual$3.i(x$11, this, null, x$14);
   }
@@ -125553,13 +125543,13 @@ $p.ci = (function() {
   }
   return this.y7;
 });
-$p.Br = (function() {
+$p.Bs = (function() {
   if ((this.y8 === null)) {
     if ((!(this.oR !== null))) {
       throw $ct_jl_IllegalArgumentException__T__(new $c_jl_IllegalArgumentException(), "requirement failed: internal error when initializing TypeTypedParamImpl.typ");
     }
-    var qual$4 = this.oR.Br();
-    var x$13 = this.oR.Br();
+    var qual$4 = this.oR.Bs();
+    var x$13 = this.oR.Bs();
     var x$16 = qual$4.j();
     this.y8 = qual$4.i(x$13, this, null, x$16);
   }
@@ -125575,7 +125565,7 @@ $p.ai = (function() {
   return null;
 });
 $p.ae = (function() {
-  return $m_sci_Nil$().d($ct_sjsr_WrappedVarArgs__sjs_js_Array__(new $c_sjsr_WrappedVarArgs(), [this.ci(), this.Br()]));
+  return $m_sci_Nil$().d($ct_sjsr_WrappedVarArgs__sjs_js_Array__(new $c_sjsr_WrappedVarArgs(), [this.ci(), this.Bs()]));
 });
 $p.D = (function() {
   return "Type.TypedParam";
@@ -125590,7 +125580,7 @@ $p.E = (function(n) {
       break;
     }
     case 1: {
-      return this.Br();
+      return this.Bs();
       break;
     }
     default: {
@@ -125620,11 +125610,11 @@ var $d_s_meta_Type$TypedParam$TypeTypedParamImpl = new $TypeData().i($c_s_meta_T
 }));
 /** @constructor */
 function $c_s_meta_Type$Var$TypeVarImpl(privatePrototype, privateParent, privateOrigin, _name) {
-  this.D6 = null;
+  this.D7 = null;
   this.Yz = null;
   this.Yy = null;
   this.y9 = null;
-  this.D6 = privatePrototype;
+  this.D7 = privatePrototype;
   this.Yz = privateParent;
   this.Yy = privateOrigin;
   this.y9 = _name;
@@ -125652,11 +125642,11 @@ $p.j = (function() {
 });
 $p.ci = (function() {
   if ((this.y9 === null)) {
-    if ((!(this.D6 !== null))) {
+    if ((!(this.D7 !== null))) {
       throw $ct_jl_IllegalArgumentException__T__(new $c_jl_IllegalArgumentException(), "requirement failed: internal error when initializing TypeVarImpl.name");
     }
-    var qual$3 = this.D6.ci();
-    var x$9 = this.D6.ci();
+    var qual$3 = this.D7.ci();
+    var x$9 = this.D7.ci();
     var x$12 = qual$3.j();
     this.y9 = qual$3.i(x$9, this, null, x$12);
   }
@@ -125727,10 +125717,10 @@ var $d_s_meta_Type$Var$TypeVarImpl = new $TypeData().i($c_s_meta_Type$Var$TypeVa
 }));
 /** @constructor */
 function $c_s_meta_tokens_Token$FF(input, dialect, start) {
-  this.Fn = null;
+  this.Fo = null;
   this.My = null;
   this.yU = 0;
-  this.Fn = input;
+  this.Fo = input;
   this.My = dialect;
   this.yU = start;
   var result$macro$2 = (input !== null);
@@ -125767,7 +125757,7 @@ function $h_s_meta_tokens_Token$FF() {
 }
 $h_s_meta_tokens_Token$FF.prototype = $p;
 $p.aN = (function() {
-  return this.Fn;
+  return this.Fo;
 });
 $p.aT = (function() {
   return this.My;
@@ -125776,7 +125766,7 @@ $p.aH = (function() {
   return this.yU;
 });
 $p.a4 = (function() {
-  return new $c_s_meta_inputs_Position$Range(this.Fn, this.yU, this.a7());
+  return new $c_s_meta_inputs_Position$Range(this.Fo, this.yU, this.a7());
 });
 $p.n = (function() {
   return $m_s_meta_internal_prettyprinters_TokenToString$().b0(this);
@@ -125811,7 +125801,7 @@ $p.y = (function() {
 $p.E = (function(n) {
   switch (n) {
     case 0: {
-      return this.Fn;
+      return this.Fo;
       break;
     }
     case 1: {
@@ -125849,10 +125839,10 @@ var $d_s_meta_tokens_Token$FF = new $TypeData().i($c_s_meta_tokens_Token$FF, "sc
 }));
 /** @constructor */
 function $c_s_meta_tokens_Token$LF(input, dialect, start) {
-  this.GA = null;
+  this.GB = null;
   this.Nr = null;
   this.zE = 0;
-  this.GA = input;
+  this.GB = input;
   this.Nr = dialect;
   this.zE = start;
   var result$macro$2 = (input !== null);
@@ -125889,7 +125879,7 @@ function $h_s_meta_tokens_Token$LF() {
 }
 $h_s_meta_tokens_Token$LF.prototype = $p;
 $p.aN = (function() {
-  return this.GA;
+  return this.GB;
 });
 $p.aT = (function() {
   return this.Nr;
@@ -125898,7 +125888,7 @@ $p.aH = (function() {
   return this.zE;
 });
 $p.a4 = (function() {
-  return new $c_s_meta_inputs_Position$Range(this.GA, this.zE, this.a7());
+  return new $c_s_meta_inputs_Position$Range(this.GB, this.zE, this.a7());
 });
 $p.n = (function() {
   return $m_s_meta_internal_prettyprinters_TokenToString$().b0(this);
@@ -125933,7 +125923,7 @@ $p.y = (function() {
 $p.E = (function(n) {
   switch (n) {
     case 0: {
-      return this.GA;
+      return this.GB;
       break;
     }
     case 1: {
@@ -126031,7 +126021,7 @@ $p.h6 = (function(coll) {
 });
 function $ct_sc_SeqView$Drop__sc_SeqOps__I__($thiz, underlying, n) {
   $thiz.q2 = underlying;
-  $thiz.BZ = n;
+  $thiz.C0 = n;
   $ct_sc_View$Drop__sc_IterableOps__I__($thiz, underlying, n);
   return $thiz;
 }
@@ -126041,7 +126031,7 @@ function $c_sc_SeqView$Drop() {
   this.ta = 0;
   this.oi = 0;
   this.q2 = null;
-  this.BZ = 0;
+  this.C0 = 0;
 }
 $p = $c_sc_SeqView$Drop.prototype = new $h_sc_View$Drop();
 $p.constructor = $c_sc_SeqView$Drop;
@@ -126081,7 +126071,7 @@ $p.b2 = (function(i) {
   return this.q2.b2(((i + this.oi) | 0));
 });
 $p.h4 = (function(n) {
-  return $ct_sc_SeqView$Drop__sc_SeqOps__I__(new $c_sc_SeqView$Drop(), this.q2, ((this.BZ + n) | 0));
+  return $ct_sc_SeqView$Drop__sc_SeqOps__I__(new $c_sc_SeqView$Drop(), this.q2, ((this.C0 + n) | 0));
 });
 $p.fZ = (function(ord) {
   return $ct_sc_SeqView$Sorted__sc_SeqOps__s_math_Ordering__(new $c_sc_SeqView$Sorted(), this, ord);
@@ -126111,7 +126101,7 @@ var $d_sc_SeqView$Drop = new $TypeData().i($c_sc_SeqView$Drop, "scala.collection
   z: 1
 }));
 function $ct_sc_SeqView$DropRight__sc_SeqOps__I__($thiz, underlying, n) {
-  $thiz.C0 = underlying;
+  $thiz.C1 = underlying;
   $ct_sc_View$DropRight__sc_IterableOps__I__($thiz, underlying, n);
   var x = ((underlying.aa() - ((n > 0) ? n : 0)) | 0);
   $thiz.q3 = ((x > 0) ? x : 0);
@@ -126122,7 +126112,7 @@ function $c_sc_SeqView$DropRight() {
   this.q6 = null;
   this.tb = 0;
   this.tc = 0;
-  this.C0 = null;
+  this.C1 = null;
   this.q3 = 0;
 }
 $p = $c_sc_SeqView$DropRight.prototype = new $h_sc_View$DropRight();
@@ -126162,7 +126152,7 @@ $p.aa = (function() {
   return this.q3;
 });
 $p.b2 = (function(i) {
-  return this.C0.b2(i);
+  return this.C1.b2(i);
 });
 $p.fZ = (function(ord) {
   return $ct_sc_SeqView$Sorted__sc_SeqOps__s_math_Ordering__(new $c_sc_SeqView$Sorted(), this, ord);
@@ -126237,7 +126227,7 @@ var $d_sc_SeqView$Id = new $TypeData().i($c_sc_SeqView$Id, "scala.collection.Seq
 }));
 function $ct_sc_SeqView$Map__sc_SeqOps__F1__($thiz, underlying, f) {
   $thiz.t6 = underlying;
-  $thiz.C1 = f;
+  $thiz.C2 = f;
   $ct_sc_View$Map__sc_IterableOps__F1__($thiz, underlying, f);
   return $thiz;
 }
@@ -126246,7 +126236,7 @@ function $c_sc_SeqView$Map() {
   this.oj = null;
   this.te = null;
   this.t6 = null;
-  this.C1 = null;
+  this.C2 = null;
 }
 $p = $c_sc_SeqView$Map.prototype = new $h_sc_View$Map();
 $p.constructor = $c_sc_SeqView$Map;
@@ -126282,7 +126272,7 @@ $p.g = (function() {
   return $f_sc_SeqOps__isEmpty__Z(this);
 });
 $p.b2 = (function(idx) {
-  return this.C1.M(this.t6.b2(idx));
+  return this.C2.M(this.t6.b2(idx));
 });
 $p.aa = (function() {
   return this.t6.aa();
@@ -126316,7 +126306,7 @@ var $d_sc_SeqView$Map = new $TypeData().i($c_sc_SeqView$Map, "scala.collection.S
 }));
 function $ct_sc_SeqView$Prepended__O__sc_SeqOps__($thiz, elem, underlying) {
   $thiz.K5 = elem;
-  $thiz.C2 = underlying;
+  $thiz.C3 = underlying;
   $ct_sc_View$Prepended__O__sc_IterableOps__($thiz, elem, underlying);
   return $thiz;
 }
@@ -126325,7 +126315,7 @@ function $c_sc_SeqView$Prepended() {
   this.Kd = null;
   this.Ke = null;
   this.K5 = null;
-  this.C2 = null;
+  this.C3 = null;
 }
 $p = $c_sc_SeqView$Prepended.prototype = new $h_sc_View$Prepended();
 $p.constructor = $c_sc_SeqView$Prepended;
@@ -126343,10 +126333,10 @@ $p.g = (function() {
   return $f_sc_SeqOps__isEmpty__Z(this);
 });
 $p.b2 = (function(idx) {
-  return ((idx === 0) ? this.K5 : this.C2.b2(((idx - 1) | 0)));
+  return ((idx === 0) ? this.K5 : this.C3.b2(((idx - 1) | 0)));
 });
 $p.aa = (function() {
-  return ((1 + this.C2.aa()) | 0);
+  return ((1 + this.C3.aa()) | 0);
 });
 $p.fZ = (function(ord) {
   return $ct_sc_SeqView$Sorted__sc_SeqOps__s_math_Ordering__(new $c_sc_SeqView$Sorted(), this, ord);
@@ -127342,11 +127332,11 @@ var $d_s_meta_Term$Super$TermSuperImpl = new $TypeData().i($c_s_meta_Term$Super$
 }));
 /** @constructor */
 function $c_s_meta_Term$This$TermThisImpl(privatePrototype, privateParent, privateOrigin, _qual) {
-  this.CU = null;
+  this.CV = null;
   this.Xq = null;
   this.Xp = null;
   this.x9 = null;
-  this.CU = privatePrototype;
+  this.CV = privatePrototype;
   this.Xq = privateParent;
   this.Xp = privateOrigin;
   this.x9 = _qual;
@@ -127374,11 +127364,11 @@ $p.j = (function() {
 });
 $p.nZ = (function() {
   if ((this.x9 === null)) {
-    if ((!(this.CU !== null))) {
+    if ((!(this.CV !== null))) {
       throw $ct_jl_IllegalArgumentException__T__(new $c_jl_IllegalArgumentException(), "requirement failed: internal error when initializing TermThisImpl.qual");
     }
-    var qual$3 = this.CU.nZ();
-    var x$9 = this.CU.nZ();
+    var qual$3 = this.CV.nZ();
+    var x$9 = this.CV.nZ();
     var x$12 = qual$3.j();
     this.x9 = qual$3.i(x$9, this, null, x$12);
   }
@@ -127437,10 +127427,10 @@ var $d_s_meta_Term$This$TermThisImpl = new $TypeData().i($c_s_meta_Term$This$Ter
 function $c_s_meta_Type$Name$TypeNameImpl(privatePrototype, privateParent, privateOrigin, _value) {
   this.Y7 = null;
   this.Y6 = null;
-  this.D0 = null;
+  this.D1 = null;
   this.Y7 = privateParent;
   this.Y6 = privateOrigin;
-  this.D0 = _value;
+  this.D1 = _value;
 }
 $p = $c_s_meta_Type$Name$TypeNameImpl.prototype = new $h_O();
 $p.constructor = $c_s_meta_Type$Name$TypeNameImpl;
@@ -127464,10 +127454,10 @@ $p.j = (function() {
   return this.Y6;
 });
 $p.aW = (function() {
-  return this.D0;
+  return this.D1;
 });
 $p.i = (function(prototype, parent, destination, origin) {
-  return new $c_s_meta_Type$Name$TypeNameImpl(prototype, parent, origin, this.D0);
+  return new $c_s_meta_Type$Name$TypeNameImpl(prototype, parent, origin, this.D1);
 });
 $p.ah = (function() {
   return this;
@@ -127486,7 +127476,7 @@ $p.y = (function() {
 });
 $p.E = (function(n) {
   if ((n === 0)) {
-    return this.D0;
+    return this.D1;
   } else {
     throw $ct_jl_IndexOutOfBoundsException__T__(new $c_jl_IndexOutOfBoundsException(), ("" + n));
   }
@@ -127564,10 +127554,10 @@ $p.jG = (function(g) {
   return $f_F1__compose__F1__F1(this, g);
 });
 $p.lo = (function() {
-  return $m_sc_MapView$().BX;
+  return $m_sc_MapView$().BY;
 });
 $p.a31 = (function() {
-  return $m_sc_MapView$().BX;
+  return $m_sc_MapView$().BY;
 });
 $p.e5 = (function(pred) {
   return this.a3c(pred);
@@ -127580,12 +127570,12 @@ function $isArrayOf_sci_Map(obj, depth) {
 }
 /** @constructor */
 function $c_s_meta_Case$Quasi$CaseQuasiImpl(privatePrototype, privateParent, privateOrigin, _rank, _tree) {
-  this.Cg = null;
+  this.Ch = null;
   this.SV = null;
   this.SU = null;
   this.iJ = 0;
   this.tv = null;
-  this.Cg = privatePrototype;
+  this.Ch = privatePrototype;
   this.SV = privateParent;
   this.SU = privateOrigin;
   this.iJ = _rank;
@@ -127629,11 +127619,11 @@ $p.a9j = (function() {
 });
 $p.Y = (function() {
   if ((this.tv === null)) {
-    if ((!(this.Cg !== null))) {
+    if ((!(this.Ch !== null))) {
       throw $ct_jl_IllegalArgumentException__T__(new $c_jl_IllegalArgumentException(), "requirement failed: internal error when initializing CaseQuasiImpl.tree");
     }
-    var qual$1 = this.Cg.Y();
-    var x$1 = this.Cg.Y();
+    var qual$1 = this.Ch.Y();
+    var x$1 = this.Ch.Y();
     var x$4 = qual$1.j();
     this.tv = qual$1.i(x$1, this, null, x$4);
   }
@@ -127726,7 +127716,7 @@ $p.bh = (function(ev) {
 $p.aS = (function() {
   this.a9j();
 });
-$p.AN = (function() {
+$p.AO = (function() {
   this.a9v();
 });
 $p.e0 = (function() {
@@ -129878,7 +129868,7 @@ function $c_s_meta_Defn$Type$DefnTypeImpl(privatePrototype, privateParent, priva
   this.uQ = _name;
   this.uR = _tparams;
   this.uO = _body;
-  this.qq = $m_s_meta_Type$Bounds$().HE($m_s_None$(), $m_s_None$());
+  this.qq = $m_s_meta_Type$Bounds$().HF($m_s_None$(), $m_s_None$());
 }
 $p = $c_s_meta_Defn$Type$DefnTypeImpl.prototype = new $h_O();
 $p.constructor = $c_s_meta_Defn$Type$DefnTypeImpl;
@@ -130053,12 +130043,12 @@ var $d_s_meta_Defn$Type$DefnTypeImpl = new $TypeData().i($c_s_meta_Defn$Type$Def
 }));
 /** @constructor */
 function $c_s_meta_Importee$Quasi$ImporteeQuasiImpl(privatePrototype, privateParent, privateOrigin, _rank, _tree) {
-  this.Cl = null;
+  this.Cm = null;
   this.TW = null;
   this.TV = null;
   this.l5 = 0;
   this.vc = null;
-  this.Cl = privatePrototype;
+  this.Cm = privatePrototype;
   this.TW = privateParent;
   this.TV = privateOrigin;
   this.l5 = _rank;
@@ -130093,11 +130083,11 @@ $p.cQ = (function() {
 });
 $p.Y = (function() {
   if ((this.vc === null)) {
-    if ((!(this.Cl !== null))) {
+    if ((!(this.Cm !== null))) {
       throw $ct_jl_IllegalArgumentException__T__(new $c_jl_IllegalArgumentException(), "requirement failed: internal error when initializing ImporteeQuasiImpl.tree");
     }
-    var qual$1 = this.Cl.Y();
-    var x$1 = this.Cl.Y();
+    var qual$1 = this.Cm.Y();
+    var x$1 = this.Cm.Y();
     var x$4 = qual$1.j();
     this.vc = qual$1.i(x$1, this, null, x$4);
   }
@@ -130208,12 +130198,12 @@ var $d_s_meta_Importee$Quasi$ImporteeQuasiImpl = new $TypeData().i($c_s_meta_Imp
 }));
 /** @constructor */
 function $c_s_meta_Init$Quasi$InitQuasiImpl(privatePrototype, privateParent, privateOrigin, _rank, _tree) {
-  this.Co = null;
+  this.Cp = null;
   this.Ua = null;
   this.U9 = null;
   this.iP = 0;
   this.vm = null;
-  this.Co = privatePrototype;
+  this.Cp = privatePrototype;
   this.Ua = privateParent;
   this.U9 = privateOrigin;
   this.iP = _rank;
@@ -130257,11 +130247,11 @@ $p.a9c = (function() {
 });
 $p.Y = (function() {
   if ((this.vm === null)) {
-    if ((!(this.Co !== null))) {
+    if ((!(this.Cp !== null))) {
       throw $ct_jl_IllegalArgumentException__T__(new $c_jl_IllegalArgumentException(), "requirement failed: internal error when initializing InitQuasiImpl.tree");
     }
-    var qual$1 = this.Co.Y();
-    var x$2 = this.Co.Y();
+    var qual$1 = this.Cp.Y();
+    var x$2 = this.Cp.Y();
     var x$5 = qual$1.j();
     this.vm = qual$1.i(x$2, this, null, x$5);
   }
@@ -130642,7 +130632,7 @@ function $c_s_meta_Lit$Float$LitFloatImpl(privatePrototype, privateParent, priva
   this.Uj = privateParent;
   this.Ui = privateOrigin;
   this.qu = _format;
-  this.Uk = $m_jl_Float$().B4(this.qu);
+  this.Uk = $m_jl_Float$().B5(this.qu);
 }
 $p = $c_s_meta_Lit$Float$LitFloatImpl.prototype = new $h_O();
 $p.constructor = $c_s_meta_Lit$Float$LitFloatImpl;
@@ -131205,12 +131195,12 @@ var $d_s_meta_Lit$Unit$LitUnitImpl = new $TypeData().i($c_s_meta_Lit$Unit$LitUni
 }));
 /** @constructor */
 function $c_s_meta_Mod$Annot$Quasi$ModAnnotQuasiImpl(privatePrototype, privateParent, privateOrigin, _rank, _tree) {
-  this.Cq = null;
+  this.Cr = null;
   this.UC = null;
   this.UB = null;
   this.ke = 0;
   this.vq = null;
-  this.Cq = privatePrototype;
+  this.Cr = privatePrototype;
   this.UC = privateParent;
   this.UB = privateOrigin;
   this.ke = _rank;
@@ -131248,11 +131238,11 @@ $p.Pu = (function() {
 });
 $p.Y = (function() {
   if ((this.vq === null)) {
-    if ((!(this.Cq !== null))) {
+    if ((!(this.Cr !== null))) {
       throw $ct_jl_IllegalArgumentException__T__(new $c_jl_IllegalArgumentException(), "requirement failed: internal error when initializing ModAnnotQuasiImpl.tree");
     }
-    var qual$1 = this.Cq.Y();
-    var x$1 = this.Cq.Y();
+    var qual$1 = this.Cr.Y();
+    var x$1 = this.Cr.Y();
     var x$4 = qual$1.j();
     this.vq = qual$1.i(x$1, this, null, x$4);
   }
@@ -131366,12 +131356,12 @@ var $d_s_meta_Mod$Annot$Quasi$ModAnnotQuasiImpl = new $TypeData().i($c_s_meta_Mo
 }));
 /** @constructor */
 function $c_s_meta_Name$Quasi$NameQuasiImpl(privatePrototype, privateParent, privateOrigin, _rank, _tree) {
-  this.Cu = null;
+  this.Cv = null;
   this.Vk = null;
   this.Vj = null;
   this.m1 = 0;
   this.vu = null;
-  this.Cu = privatePrototype;
+  this.Cv = privatePrototype;
   this.Vk = privateParent;
   this.Vj = privateOrigin;
   this.m1 = _rank;
@@ -131404,16 +131394,16 @@ $p.cR = (function() {
 $p.cQ = (function() {
   return $m_s_meta_internal_trees_package$().gl($d_s_meta_Name.l(), this.m1);
 });
-$p.Bu = (function() {
+$p.Bv = (function() {
   throw $ct_jl_UnsupportedOperationException__T__(new $c_jl_UnsupportedOperationException(), ((this.m1 === 0) ? "unsupported unquoting position" : "unsupported splicing position"));
 });
 $p.Y = (function() {
   if ((this.vu === null)) {
-    if ((!(this.Cu !== null))) {
+    if ((!(this.Cv !== null))) {
       throw $ct_jl_IllegalArgumentException__T__(new $c_jl_IllegalArgumentException(), "requirement failed: internal error when initializing NameQuasiImpl.tree");
     }
-    var qual$1 = this.Cu.Y();
-    var x$1 = this.Cu.Y();
+    var qual$1 = this.Cv.Y();
+    var x$1 = this.Cv.Y();
     var x$4 = qual$1.j();
     this.vu = qual$1.i(x$1, this, null, x$4);
   }
@@ -131504,7 +131494,7 @@ $p.bh = (function(ev) {
   return new $c_s_meta_internal_trees_InternalTreeXtensions$XtensionOriginTree($x_2, $x_1).bE($f_s_meta_internal_trees_InternalTree__origin__s_meta_internal_trees_Origin(this));
 });
 $p.aW = (function() {
-  this.Bu();
+  this.Bv();
 });
 function $isArrayOf_s_meta_Name$Quasi$NameQuasiImpl(obj, depth) {
   return (!(!(((obj && obj.$classData) && (obj.$classData.D === depth)) && obj.$classData.B.n.hB)));
@@ -131527,12 +131517,12 @@ var $d_s_meta_Name$Quasi$NameQuasiImpl = new $TypeData().i($c_s_meta_Name$Quasi$
 }));
 /** @constructor */
 function $c_s_meta_Self$Quasi$SelfQuasiImpl(privatePrototype, privateParent, privateOrigin, _rank, _tree) {
-  this.CB = null;
+  this.CC = null;
   this.VW = null;
   this.VV = null;
   this.ju = 0;
   this.vY = null;
-  this.CB = privatePrototype;
+  this.CC = privatePrototype;
   this.VW = privateParent;
   this.VV = privateOrigin;
   this.ju = _rank;
@@ -131573,11 +131563,11 @@ $p.P2 = (function() {
 });
 $p.Y = (function() {
   if ((this.vY === null)) {
-    if ((!(this.CB !== null))) {
+    if ((!(this.CC !== null))) {
       throw $ct_jl_IllegalArgumentException__T__(new $c_jl_IllegalArgumentException(), "requirement failed: internal error when initializing SelfQuasiImpl.tree");
     }
-    var qual$1 = this.CB.Y();
-    var x$1 = this.CB.Y();
+    var qual$1 = this.CC.Y();
+    var x$1 = this.CC.Y();
     var x$4 = qual$1.j();
     this.vY = qual$1.i(x$1, this, null, x$4);
   }
@@ -131811,12 +131801,12 @@ var $d_s_meta_Term$Name = new $TypeData().i(1, "scala.meta.Term$Name", ({
 }));
 /** @constructor */
 function $c_s_meta_Term$Param$Quasi$TermParamQuasiImpl(privatePrototype, privateParent, privateOrigin, _rank, _tree) {
-  this.CL = null;
+  this.CM = null;
   this.WW = null;
   this.WV = null;
   this.ic = 0;
   this.wP = null;
-  this.CL = privatePrototype;
+  this.CM = privatePrototype;
   this.WW = privateParent;
   this.WV = privateOrigin;
   this.ic = _rank;
@@ -131863,11 +131853,11 @@ $p.a9U = (function() {
 });
 $p.Y = (function() {
   if ((this.wP === null)) {
-    if ((!(this.CL !== null))) {
+    if ((!(this.CM !== null))) {
       throw $ct_jl_IllegalArgumentException__T__(new $c_jl_IllegalArgumentException(), "requirement failed: internal error when initializing TermParamQuasiImpl.tree");
     }
-    var qual$1 = this.CL.Y();
-    var x$1 = this.CL.Y();
+    var qual$1 = this.CM.Y();
+    var x$1 = this.CM.Y();
     var x$4 = qual$1.j();
     this.wP = qual$1.i(x$1, this, null, x$4);
   }
@@ -131990,12 +131980,12 @@ var $d_s_meta_Term$Param$Quasi$TermParamQuasiImpl = new $TypeData().i($c_s_meta_
 }));
 /** @constructor */
 function $c_s_meta_Term$Quasi$TermQuasiImpl(privatePrototype, privateParent, privateOrigin, _rank, _tree) {
-  this.CM = null;
+  this.CN = null;
   this.X6 = null;
   this.X5 = null;
   this.nr = 0;
   this.wX = null;
-  this.CM = privatePrototype;
+  this.CN = privatePrototype;
   this.X6 = privateParent;
   this.X5 = privateOrigin;
   this.nr = _rank;
@@ -132030,11 +132020,11 @@ $p.cQ = (function() {
 });
 $p.Y = (function() {
   if ((this.wX === null)) {
-    if ((!(this.CM !== null))) {
+    if ((!(this.CN !== null))) {
       throw $ct_jl_IllegalArgumentException__T__(new $c_jl_IllegalArgumentException(), "requirement failed: internal error when initializing TermQuasiImpl.tree");
     }
-    var qual$1 = this.CM.Y();
-    var x$1 = this.CM.Y();
+    var qual$1 = this.CN.Y();
+    var x$1 = this.CN.Y();
     var x$4 = qual$1.j();
     this.wX = qual$1.i(x$1, this, null, x$4);
   }
@@ -132261,12 +132251,12 @@ var $d_s_meta_Term$Select$TermSelectImpl = new $TypeData().i($c_s_meta_Term$Sele
 }));
 /** @constructor */
 function $c_s_meta_Type$Param$Quasi$TypeParamQuasiImpl(privatePrototype, privateParent, privateOrigin, _rank, _tree) {
-  this.D1 = null;
+  this.D2 = null;
   this.Y9 = null;
   this.Y8 = null;
   this.hv = 0;
   this.xM = null;
-  this.D1 = privatePrototype;
+  this.D2 = privatePrototype;
   this.Y9 = privateParent;
   this.Y8 = privateOrigin;
   this.hv = _rank;
@@ -132319,11 +132309,11 @@ $p.a9n = (function() {
 });
 $p.Y = (function() {
   if ((this.xM === null)) {
-    if ((!(this.D1 !== null))) {
+    if ((!(this.D2 !== null))) {
       throw $ct_jl_IllegalArgumentException__T__(new $c_jl_IllegalArgumentException(), "requirement failed: internal error when initializing TypeParamQuasiImpl.tree");
     }
-    var qual$1 = this.D1.Y();
-    var x$1 = this.D1.Y();
+    var qual$1 = this.D2.Y();
+    var x$1 = this.D2.Y();
     var x$4 = qual$1.j();
     this.xM = qual$1.i(x$1, this, null, x$4);
   }
@@ -132413,7 +132403,7 @@ $p.bh = (function(ev) {
   }
   return new $c_s_meta_internal_trees_InternalTreeXtensions$XtensionOriginTree($x_2, $x_1).bE($f_s_meta_internal_trees_InternalTree__origin__s_meta_internal_trees_Origin(this));
 });
-$p.AL = (function() {
+$p.AM = (function() {
   this.a9n();
 });
 $p.sQ = (function() {
@@ -132563,10 +132553,10 @@ var $d_sc_MapView$$anon$1 = new $TypeData().i($c_sc_MapView$$anon$1, "scala.coll
 }));
 /** @constructor */
 function $c_sc_MapView$Filter(underlying, isFlipped, p) {
-  this.BY = null;
+  this.BZ = null;
   this.K2 = false;
   this.K3 = null;
-  this.BY = underlying;
+  this.BZ = underlying;
   this.K2 = isFlipped;
   this.K3 = p;
 }
@@ -132577,10 +132567,10 @@ function $h_sc_MapView$Filter() {
 }
 $h_sc_MapView$Filter.prototype = $p;
 $p.a1 = (function() {
-  return new $c_sc_Iterator$$anon$6(this.BY.a1(), this.K3, this.K2);
+  return new $c_sc_Iterator$$anon$6(this.BZ.a1(), this.K3, this.K2);
 });
 $p.f3 = (function(key) {
-  var x1 = this.BY.f3(key);
+  var x1 = this.BZ.f3(key);
   if ((x1 instanceof $c_s_Some)) {
     var v = x1.a9;
     if (((!(!this.K3.M($ct_T2__O__O__(new $c_T2(), key, v)))) !== this.K2)) {
@@ -132590,7 +132580,7 @@ $p.f3 = (function(key) {
   return $m_s_None$();
 });
 $p.aP = (function() {
-  return ((this.BY.aP() === 0) ? 0 : (-1));
+  return ((this.BZ.aP() === 0) ? 0 : (-1));
 });
 $p.g = (function() {
   return (!this.a1().ak());
@@ -132712,10 +132702,10 @@ $p.dJ = (function() {
 function $c_s_meta_Term$Name$TermNameImpl(privatePrototype, privateParent, privateOrigin, _value) {
   this.WQ = null;
   this.WP = null;
-  this.CI = null;
+  this.CJ = null;
   this.WQ = privateParent;
   this.WP = privateOrigin;
-  this.CI = _value;
+  this.CJ = _value;
 }
 $p = $c_s_meta_Term$Name$TermNameImpl.prototype = new $h_O();
 $p.constructor = $c_s_meta_Term$Name$TermNameImpl;
@@ -132739,10 +132729,10 @@ $p.j = (function() {
   return this.WP;
 });
 $p.aW = (function() {
-  return this.CI;
+  return this.CJ;
 });
 $p.i = (function(prototype, parent, destination, origin) {
-  return new $c_s_meta_Term$Name$TermNameImpl(prototype, parent, origin, this.CI);
+  return new $c_s_meta_Term$Name$TermNameImpl(prototype, parent, origin, this.CJ);
 });
 $p.ah = (function() {
   return this;
@@ -132761,7 +132751,7 @@ $p.y = (function() {
 });
 $p.E = (function(n) {
   if ((n === 0)) {
-    return this.CI;
+    return this.CJ;
   } else {
     throw $ct_jl_IndexOutOfBoundsException__T__(new $c_jl_IndexOutOfBoundsException(), ("" + n));
   }
@@ -132802,7 +132792,7 @@ function $c_sc_IndexedSeqView$Drop() {
   this.ta = 0;
   this.oi = 0;
   this.q2 = null;
-  this.BZ = 0;
+  this.C0 = 0;
 }
 $p = $c_sc_IndexedSeqView$Drop.prototype = new $h_sc_SeqView$Drop();
 $p.constructor = $c_sc_IndexedSeqView$Drop;
@@ -132895,7 +132885,7 @@ function $c_sc_IndexedSeqView$DropRight() {
   this.q6 = null;
   this.tb = 0;
   this.tc = 0;
-  this.C0 = null;
+  this.C1 = null;
   this.q3 = 0;
 }
 $p = $c_sc_IndexedSeqView$DropRight.prototype = new $h_sc_SeqView$DropRight();
@@ -133064,7 +133054,7 @@ function $c_sc_IndexedSeqView$Map() {
   this.oj = null;
   this.te = null;
   this.t6 = null;
-  this.C1 = null;
+  this.C2 = null;
 }
 $p = $c_sc_IndexedSeqView$Map.prototype = new $h_sc_SeqView$Map();
 $p.constructor = $c_sc_IndexedSeqView$Map;
@@ -133153,7 +133143,7 @@ function $c_sc_IndexedSeqView$Prepended(elem, underlying) {
   this.Kd = null;
   this.Ke = null;
   this.K5 = null;
-  this.C2 = null;
+  this.C3 = null;
   $ct_sc_SeqView$Prepended__O__sc_SeqOps__(this, elem, underlying);
 }
 $p = $c_sc_IndexedSeqView$Prepended.prototype = new $h_sc_SeqView$Prepended();
@@ -133815,7 +133805,7 @@ $p.a1 = (function() {
 $p.d5 = (function(f) {
   f.M(this.n5);
 });
-$p.fP = (function(p) {
+$p.fK = (function(p) {
   return (!(!p.M(this.n5)));
 });
 $p.j0 = (function(p) {
@@ -133915,7 +133905,7 @@ $p.d5 = (function(f) {
   f.M(this.lO);
   f.M(this.lP);
 });
-$p.fP = (function(p) {
+$p.fK = (function(p) {
   return ((!(!p.M(this.lO))) || (!(!p.M(this.lP))));
 });
 $p.j0 = (function(p) {
@@ -134051,7 +134041,7 @@ $p.d5 = (function(f) {
   f.M(this.kS);
   f.M(this.kT);
 });
-$p.fP = (function(p) {
+$p.fK = (function(p) {
   return (((!(!p.M(this.lQ))) || (!(!p.M(this.kS)))) || (!(!p.M(this.kT))));
 });
 $p.j0 = (function(p) {
@@ -134209,7 +134199,7 @@ $p.d5 = (function(f) {
   f.M(this.jn);
   f.M(this.jo);
 });
-$p.fP = (function(p) {
+$p.fK = (function(p) {
   return ((((!(!p.M(this.kU))) || (!(!p.M(this.k6)))) || (!(!p.M(this.jn)))) || (!(!p.M(this.jo))));
 });
 $p.j0 = (function(p) {
@@ -134323,7 +134313,7 @@ function $c_scm_CheckedIndexedSeqView$Drop(underlying, n, mutationCount) {
   this.ta = 0;
   this.oi = 0;
   this.q2 = null;
-  this.BZ = 0;
+  this.C0 = 0;
   this.i4 = null;
   this.i4 = mutationCount;
   $ct_sc_IndexedSeqView$Drop__sc_IndexedSeqOps__I__(this, underlying, n);
@@ -134398,7 +134388,7 @@ function $c_scm_CheckedIndexedSeqView$DropRight(underlying, n, mutationCount) {
   this.q6 = null;
   this.tb = 0;
   this.tc = 0;
-  this.C0 = null;
+  this.C1 = null;
   this.q3 = 0;
   this.i5 = null;
   this.i5 = mutationCount;
@@ -134474,7 +134464,7 @@ function $c_scm_CheckedIndexedSeqView$Map(underlying, f, mutationCount) {
   this.oj = null;
   this.te = null;
   this.t6 = null;
-  this.C1 = null;
+  this.C2 = null;
   this.i6 = null;
   this.i6 = mutationCount;
   $ct_sc_IndexedSeqView$Map__sc_IndexedSeqOps__F1__(this, underlying, f);
@@ -134546,12 +134536,12 @@ var $d_scm_CheckedIndexedSeqView$Map = new $TypeData().i($c_scm_CheckedIndexedSe
 }));
 /** @constructor */
 function $c_s_meta_Term$Ref$Quasi$TermRefQuasiImpl(privatePrototype, privateParent, privateOrigin, _rank, _tree) {
-  this.CP = null;
+  this.CQ = null;
   this.Xc = null;
   this.Xb = null;
   this.ns = 0;
   this.x0 = null;
-  this.CP = privatePrototype;
+  this.CQ = privatePrototype;
   this.Xc = privateParent;
   this.Xb = privateOrigin;
   this.ns = _rank;
@@ -134586,11 +134576,11 @@ $p.cQ = (function() {
 });
 $p.Y = (function() {
   if ((this.x0 === null)) {
-    if ((!(this.CP !== null))) {
+    if ((!(this.CQ !== null))) {
       throw $ct_jl_IllegalArgumentException__T__(new $c_jl_IllegalArgumentException(), "requirement failed: internal error when initializing TermRefQuasiImpl.tree");
     }
-    var qual$1 = this.CP.Y();
-    var x$1 = this.CP.Y();
+    var qual$1 = this.CQ.Y();
+    var x$1 = this.CQ.Y();
     var x$4 = qual$1.j();
     this.x0 = qual$1.i(x$1, this, null, x$4);
   }
@@ -134844,7 +134834,7 @@ $p.pL = (function(key, value) {
 $p.d5 = (function(f) {
   f.M($ct_T2__O__O__(new $c_T2(), this.i1, this.k3));
 });
-$p.fP = (function(p) {
+$p.fK = (function(p) {
   return (!(!p.M($ct_T2__O__O__(new $c_T2(), this.i1, this.k3))));
 });
 $p.j0 = (function(p) {
@@ -134964,7 +134954,7 @@ $p.d5 = (function(f) {
   f.M($ct_T2__O__O__(new $c_T2(), this.ho, this.iB));
   f.M($ct_T2__O__O__(new $c_T2(), this.hp, this.iC));
 });
-$p.fP = (function(p) {
+$p.fK = (function(p) {
   return ((!(!p.M($ct_T2__O__O__(new $c_T2(), this.ho, this.iB)))) || (!(!p.M($ct_T2__O__O__(new $c_T2(), this.hp, this.iC)))));
 });
 $p.j0 = (function(p) {
@@ -135127,7 +135117,7 @@ $p.d5 = (function(f) {
   f.M($ct_T2__O__O__(new $c_T2(), this.gU, this.hL));
   f.M($ct_T2__O__O__(new $c_T2(), this.gV, this.hM));
 });
-$p.fP = (function(p) {
+$p.fK = (function(p) {
   return (((!(!p.M($ct_T2__O__O__(new $c_T2(), this.he, this.i2)))) || (!(!p.M($ct_T2__O__O__(new $c_T2(), this.gU, this.hL))))) || (!(!p.M($ct_T2__O__O__(new $c_T2(), this.gV, this.hM)))));
 });
 $p.j0 = (function(p) {
@@ -135320,7 +135310,7 @@ $p.d5 = (function(f) {
   f.M($ct_T2__O__O__(new $c_T2(), this.g3, this.gW));
   f.M($ct_T2__O__O__(new $c_T2(), this.g4, this.gX));
 });
-$p.fP = (function(p) {
+$p.fK = (function(p) {
   return ((((!(!p.M($ct_T2__O__O__(new $c_T2(), this.gA, this.hq)))) || (!(!p.M($ct_T2__O__O__(new $c_T2(), this.gi, this.hf))))) || (!(!p.M($ct_T2__O__O__(new $c_T2(), this.g3, this.gW))))) || (!(!p.M($ct_T2__O__O__(new $c_T2(), this.g4, this.gX)))));
 });
 $p.j0 = (function(p) {
@@ -135467,12 +135457,12 @@ function $isArrayOf_scm_Map(obj, depth) {
 }
 /** @constructor */
 function $c_s_meta_Type$Name$Quasi$TypeNameQuasiImpl(privatePrototype, privateParent, privateOrigin, _rank, _tree) {
-  this.CZ = null;
+  this.D0 = null;
   this.Y5 = null;
   this.Y4 = null;
   this.ki = 0;
   this.xL = null;
-  this.CZ = privatePrototype;
+  this.D0 = privatePrototype;
   this.Y5 = privateParent;
   this.Y4 = privateOrigin;
   this.ki = _rank;
@@ -135505,16 +135495,16 @@ $p.cR = (function() {
 $p.cQ = (function() {
   return $m_s_meta_internal_trees_package$().gl($d_s_meta_Type$Name.l(), this.ki);
 });
-$p.Bu = (function() {
+$p.Bv = (function() {
   throw $ct_jl_UnsupportedOperationException__T__(new $c_jl_UnsupportedOperationException(), ((this.ki === 0) ? "unsupported unquoting position" : "unsupported splicing position"));
 });
 $p.Y = (function() {
   if ((this.xL === null)) {
-    if ((!(this.CZ !== null))) {
+    if ((!(this.D0 !== null))) {
       throw $ct_jl_IllegalArgumentException__T__(new $c_jl_IllegalArgumentException(), "requirement failed: internal error when initializing TypeNameQuasiImpl.tree");
     }
-    var qual$1 = this.CZ.Y();
-    var x$4 = this.CZ.Y();
+    var qual$1 = this.D0.Y();
+    var x$4 = this.D0.Y();
     var x$7 = qual$1.j();
     this.xL = qual$1.i(x$4, this, null, x$7);
   }
@@ -135605,7 +135595,7 @@ $p.bh = (function(ev) {
   return new $c_s_meta_internal_trees_InternalTreeXtensions$XtensionOriginTree($x_2, $x_1).bE($f_s_meta_internal_trees_InternalTree__origin__s_meta_internal_trees_Origin(this));
 });
 $p.aW = (function() {
-  this.Bu();
+  this.Bv();
 });
 function $isArrayOf_s_meta_Type$Name$Quasi$TypeNameQuasiImpl(obj, depth) {
   return (!(!(((obj && obj.$classData) && (obj.$classData.D === depth)) && obj.$classData.B.n.ii)));
@@ -135676,7 +135666,7 @@ $p.a1 = (function() {
 $p.d0 = (function(element) {
   var elementUnimprovedHash = $m_sr_Statics$().U(element);
   var elementHash = $m_sc_Hashing$().di(elementUnimprovedHash);
-  return this.eS.AO(element, elementUnimprovedHash, elementHash, 0);
+  return this.eS.AP(element, elementUnimprovedHash, elementHash, 0);
 });
 $p.sn = (function(element) {
   var elementUnimprovedHash = $m_sr_Statics$().U(element);
@@ -135780,7 +135770,7 @@ $p.gc = (function() {
 });
 $p.u = (function() {
   var it = new $c_sci_SetHashIterator(this.eS);
-  return $m_s_util_hashing_MurmurHash3$().sL(it, $m_s_util_hashing_MurmurHash3$().Hj);
+  return $m_s_util_hashing_MurmurHash3$().sL(it, $m_s_util_hashing_MurmurHash3$().Hk);
 });
 $p.aax = (function(pred, isFlipped) {
   var newRootNode = this.eS.a3e(pred, isFlipped);
@@ -135946,7 +135936,7 @@ $p.eo = (function(f) {
 $p.d5 = (function(f) {
   $f_sc_IterableOnceOps__foreach__F1__V(this, f);
 });
-$p.fP = (function(p) {
+$p.fK = (function(p) {
   return $f_sc_IterableOnceOps__exists__F1__Z(this, p);
 });
 $p.si = (function(z, op) {
@@ -136239,7 +136229,7 @@ $p.PB = (function(x) {
 $p.b2 = (function(n) {
   return $f_sc_LinearSeqOps__apply__I__O(this, n);
 });
-$p.fP = (function(p) {
+$p.fK = (function(p) {
   return $f_sc_LinearSeqOps__exists__F1__Z(this, p);
 });
 $p.mB = (function(that) {
@@ -136706,7 +136696,7 @@ $p.s = (function() {
 $p.d5 = (function(f) {
   $f_sc_IterableOnceOps__foreach__F1__V(this, f);
 });
-$p.fP = (function(p) {
+$p.fK = (function(p) {
   return $f_sc_IterableOnceOps__exists__F1__Z(this, p);
 });
 $p.si = (function(z, op) {
@@ -136865,7 +136855,7 @@ $p.l = (function(that) {
 });
 $p.u = (function() {
   if (this.g()) {
-    return $m_s_util_hashing_MurmurHash3$().Hi;
+    return $m_s_util_hashing_MurmurHash3$().Hj;
   } else {
     var hashIterator = new $c_sci_MapKeyValueTupleHashIterator(this.g1);
     return $m_s_util_hashing_MurmurHash3$().sL(hashIterator, $m_s_util_hashing_MurmurHash3$().m9);
@@ -136924,12 +136914,12 @@ function $c_sci_TreeSeqMap(ordering, mapping, ordinal, orderedBy) {
   this.kW = null;
   this.qj = 0;
   this.k7 = null;
-  this.C9 = 0;
+  this.Ca = 0;
   this.ov = ordering;
   this.kW = mapping;
   this.qj = ordinal;
   this.k7 = orderedBy;
-  this.C9 = mapping.bq();
+  this.Ca = mapping.bq();
 }
 $p = $c_sci_TreeSeqMap.prototype = new $h_sci_AbstractMap();
 $p.constructor = $c_sci_TreeSeqMap;
@@ -136962,13 +136952,13 @@ $p.pC = (function() {
   return $m_sci_TreeSeqMap$();
 });
 $p.bq = (function() {
-  return this.C9;
+  return this.Ca;
 });
 $p.aP = (function() {
-  return this.C9;
+  return this.Ca;
 });
 $p.g = (function() {
-  return (this.C9 === 0);
+  return (this.Ca === 0);
 });
 $p.QL = (function(key, value) {
   var rc10 = false;
@@ -137008,7 +136998,7 @@ $p.QL = (function(key, value) {
       $m_sci_TreeSeqMap$();
       var ord = this.qj;
       var o1 = ((ord === 2147483647) ? (-2147483648) : ((1 + ord) | 0));
-      return new $c_sci_TreeSeqMap(this.ov.AT(o$2).An(o1, key), this.kW.iu(key, $ct_T2__O__O__(new $c_T2(), o1, value)), o1, this.k7);
+      return new $c_sci_TreeSeqMap(this.ov.AU(o$2).An(o1, key), this.kW.iu(key, $ct_T2__O__O__(new $c_T2(), o1, value)), o1, this.k7);
     }
   }
   if (($m_s_None$() === x1)) {
@@ -137064,7 +137054,7 @@ $p.a9u = (function(suffix) {
             var x$4 = $m_sci_TreeSeqMap$OrderBy$Modification$();
             if (((x$3 !== null) && (x$3 === x$4))) {
               mng = mng.iu(k, $ct_T2__O__O__(new $c_T2(), ord$1, v2));
-              ong = ong.AT(o).An(ord$1, k);
+              ong = ong.AU(o).An(ord$1, k);
               $m_sci_TreeSeqMap$();
               var ord$2 = ord$1;
               ord$1 = ((ord$2 === 2147483647) ? (-2147483648) : ((1 + ord$2) | 0));
@@ -137411,7 +137401,7 @@ $p.gc = (function() {
 $p.u = (function() {
   var setIterator = new $c_scm_HashSet$$anon$1(this);
   var hashIterator = ((!setIterator.ak()) ? setIterator : new $c_scm_HashSet$$anon$3(this));
-  return $m_s_util_hashing_MurmurHash3$().sL(hashIterator, $m_s_util_hashing_MurmurHash3$().Hj);
+  return $m_s_util_hashing_MurmurHash3$().sL(hashIterator, $m_s_util_hashing_MurmurHash3$().Hk);
 });
 $p.ch = (function(elem) {
   this.h3(elem);
@@ -137451,12 +137441,12 @@ var $d_scm_HashSet = new $TypeData().i($c_scm_HashSet, "scala.collection.mutable
 }));
 /** @constructor */
 function $c_s_meta_Term$Name$Quasi$TermNameQuasiImpl(privatePrototype, privateParent, privateOrigin, _rank, _tree) {
-  this.CH = null;
+  this.CI = null;
   this.WO = null;
   this.WN = null;
   this.kg = 0;
   this.wM = null;
-  this.CH = privatePrototype;
+  this.CI = privatePrototype;
   this.WO = privateParent;
   this.WN = privateOrigin;
   this.kg = _rank;
@@ -137489,16 +137479,16 @@ $p.cR = (function() {
 $p.cQ = (function() {
   return $m_s_meta_internal_trees_package$().gl($d_s_meta_Term$Name.l(), this.kg);
 });
-$p.Bu = (function() {
+$p.Bv = (function() {
   throw $ct_jl_UnsupportedOperationException__T__(new $c_jl_UnsupportedOperationException(), ((this.kg === 0) ? "unsupported unquoting position" : "unsupported splicing position"));
 });
 $p.Y = (function() {
   if ((this.wM === null)) {
-    if ((!(this.CH !== null))) {
+    if ((!(this.CI !== null))) {
       throw $ct_jl_IllegalArgumentException__T__(new $c_jl_IllegalArgumentException(), "requirement failed: internal error when initializing TermNameQuasiImpl.tree");
     }
-    var qual$1 = this.CH.Y();
-    var x$4 = this.CH.Y();
+    var qual$1 = this.CI.Y();
+    var x$4 = this.CI.Y();
     var x$7 = qual$1.j();
     this.wM = qual$1.i(x$4, this, null, x$7);
   }
@@ -137589,7 +137579,7 @@ $p.bh = (function(ev) {
   return new $c_s_meta_internal_trees_InternalTreeXtensions$XtensionOriginTree($x_2, $x_1).bE($f_s_meta_internal_trees_InternalTree__origin__s_meta_internal_trees_Origin(this));
 });
 $p.aW = (function() {
-  this.Bu();
+  this.Bv();
 });
 function $isArrayOf_s_meta_Term$Name$Quasi$TermNameQuasiImpl(obj, depth) {
   return (!(!(((obj && obj.$classData) && (obj.$classData.D === depth)) && obj.$classData.B.n.hV)));
@@ -138122,7 +138112,7 @@ $p.aP = (function() {
   return this.aa();
 });
 $p.il = (function() {
-  return $m_sci_ArraySeq$().C8;
+  return $m_sci_ArraySeq$().C9;
 });
 $p.ace = (function(f) {
   var a = new $ac_O(this.aa());
@@ -138156,7 +138146,7 @@ $p.afg = (function(that) {
     }
     return $m_sci_ArraySeq$().ly(elements);
   } else {
-    var b = $m_sci_ArraySeq$().C8.d1();
+    var b = $m_sci_ArraySeq$().C9.d1();
     var it1 = this.a1();
     var it2 = that.a1();
     while ((it1.ak() && it2.ak())) {
@@ -138172,7 +138162,7 @@ $p.aa4 = (function(n) {
   return ((n <= 0) ? this : $m_sci_ArraySeq$().ly($m_sc_ArrayOps$().aa8(this.gP(), n)));
 });
 $p.adF = (function(from, until) {
-  return (((from <= 0) && ($m_jl_reflect_Array$().ep(this.gP()) <= until)) ? this : $m_sci_ArraySeq$().ly($m_sc_ArrayOps$().Bm(this.gP(), from, until)));
+  return (((from <= 0) && ($m_jl_reflect_Array$().ep(this.gP()) <= until)) ? this : $m_sci_ArraySeq$().ly($m_sc_ArrayOps$().Bn(this.gP(), from, until)));
 });
 $p.si = (function(z, f) {
   var array = this.gP();
@@ -138256,7 +138246,7 @@ $p.bw = (function(f) {
   return this.ace(f);
 });
 $p.dJ = (function() {
-  return $m_sci_ArraySeq$().C8;
+  return $m_sci_ArraySeq$().C9;
 });
 function $isArrayOf_sci_ArraySeq(obj, depth) {
   return (!(!(((obj && obj.$classData) && (obj.$classData.D === depth)) && obj.$classData.B.n.aC)));
@@ -138714,7 +138704,7 @@ $p.fy = (function(elem) {
     return $c_sci_ArraySeq.prototype.fy.call(this, elem);
   }
 });
-$p.AD = (function(i) {
+$p.AE = (function(i) {
   return this.jX.a[i];
 });
 $p.fY = (function(elem) {
@@ -138724,10 +138714,10 @@ $p.fZ = (function(ord) {
   return this.gw(ord);
 });
 $p.M = (function(v1) {
-  return this.AD((v1 | 0));
+  return this.AE((v1 | 0));
 });
 $p.b2 = (function(i) {
-  return this.AD(i);
+  return this.AE(i);
 });
 $p.eM = (function() {
   return $m_s_reflect_ManifestFactory$BooleanManifest$();
@@ -139024,17 +139014,17 @@ $p.fy = (function(elem) {
     return $c_sci_ArraySeq.prototype.fy.call(this, elem);
   }
 });
-$p.Az = (function(i) {
+$p.AA = (function(i) {
   return this.lJ.a[i];
 });
 $p.fY = (function(elem) {
   return this.fy(elem);
 });
 $p.M = (function(v1) {
-  return this.Az((v1 | 0));
+  return this.AA((v1 | 0));
 });
 $p.b2 = (function(i) {
-  return this.Az(i);
+  return this.AA(i);
 });
 $p.eM = (function() {
   return $m_s_reflect_ManifestFactory$DoubleManifest$();
@@ -139126,17 +139116,17 @@ $p.fy = (function(elem) {
     return $c_sci_ArraySeq.prototype.fy.call(this, elem);
   }
 });
-$p.AA = (function(i) {
+$p.AB = (function(i) {
   return this.lK.a[i];
 });
 $p.fY = (function(elem) {
   return this.fy(elem);
 });
 $p.M = (function(v1) {
-  return this.AA((v1 | 0));
+  return this.AB((v1 | 0));
 });
 $p.b2 = (function(i) {
-  return this.AA(i);
+  return this.AB(i);
 });
 $p.eM = (function() {
   return $m_s_reflect_ManifestFactory$FloatManifest$();
@@ -139329,7 +139319,7 @@ $p.fy = (function(elem) {
     return $c_sci_ArraySeq.prototype.fy.call(this, elem);
   }
 });
-$p.AB = (function(i) {
+$p.AC = (function(i) {
   var $x_1 = this.k0.a;
   var $x_2 = (i << 1);
   return $bL($x_1[$x_2], $x_1[(($x_2 + 1) | 0)]);
@@ -139341,10 +139331,10 @@ $p.fZ = (function(ord) {
   return this.gw(ord);
 });
 $p.M = (function(v1) {
-  return this.AB((v1 | 0));
+  return this.AC((v1 | 0));
 });
 $p.b2 = (function(i) {
-  return this.AB(i);
+  return this.AC(i);
 });
 $p.eM = (function() {
   return $m_s_reflect_ManifestFactory$LongManifest$();
@@ -139396,7 +139386,7 @@ function $h_sci_ArraySeq$ofRef() {
 }
 $h_sci_ArraySeq$ofRef.prototype = $p;
 $p.eM = (function() {
-  return $m_s_reflect_ClassTag$().HD($objectGetClass(this.jk).O.Q());
+  return $m_s_reflect_ClassTag$().HE($objectGetClass(this.jk).O.Q());
 });
 $p.aa = (function() {
   return this.jk.a.length;
@@ -139593,13 +139583,13 @@ $p.l = (function(that) {
 $p.a1 = (function() {
   return new $c_sc_ArrayOps$ArrayIterator$mcV$sp(this.ok);
 });
-$p.AC = (function(i) {
+$p.AD = (function(i) {
 });
 $p.M = (function(v1) {
-  this.AC((v1 | 0));
+  this.AD((v1 | 0));
 });
 $p.b2 = (function(i) {
-  this.AC(i);
+  this.AD(i);
 });
 $p.eM = (function() {
   return $m_s_reflect_ManifestFactory$UnitManifest$();
@@ -139938,7 +139928,7 @@ $p.j0 = (function(p) {
   }
   return true;
 });
-$p.fP = (function(p) {
+$p.fK = (function(p) {
   var these = this;
   while ((!these.g())) {
     if ((!(!p.M(these.q())))) {
@@ -140089,14 +140079,14 @@ $p.l = (function(that) {
 $p.a1 = (function() {
   return new $c_sc_ArrayOps$ArrayIterator$mcZ$sp(this.n9);
 });
-$p.AD = (function(index) {
+$p.AE = (function(index) {
   return this.n9.a[index];
 });
 $p.M = (function(v1) {
-  return this.AD((v1 | 0));
+  return this.AE((v1 | 0));
 });
 $p.b2 = (function(i) {
-  return this.AD(i);
+  return this.AE(i);
 });
 $p.eM = (function() {
   return $m_s_reflect_ManifestFactory$BooleanManifest$();
@@ -140346,14 +140336,14 @@ $p.l = (function(that) {
 $p.a1 = (function() {
   return new $c_sc_ArrayOps$ArrayIterator$mcD$sp(this.jp);
 });
-$p.Az = (function(index) {
+$p.AA = (function(index) {
   return this.jp.a[index];
 });
 $p.M = (function(v1) {
-  return this.Az((v1 | 0));
+  return this.AA((v1 | 0));
 });
 $p.b2 = (function(i) {
-  return this.Az(i);
+  return this.AA(i);
 });
 $p.eM = (function() {
   return $m_s_reflect_ManifestFactory$DoubleManifest$();
@@ -140432,14 +140422,14 @@ $p.l = (function(that) {
 $p.a1 = (function() {
   return new $c_sc_ArrayOps$ArrayIterator$mcF$sp(this.jq);
 });
-$p.AA = (function(index) {
+$p.AB = (function(index) {
   return this.jq.a[index];
 });
 $p.M = (function(v1) {
-  return this.AA((v1 | 0));
+  return this.AB((v1 | 0));
 });
 $p.b2 = (function(i) {
-  return this.AA(i);
+  return this.AB(i);
 });
 $p.eM = (function() {
   return $m_s_reflect_ManifestFactory$FloatManifest$();
@@ -140574,16 +140564,16 @@ $p.l = (function(that) {
 $p.a1 = (function() {
   return new $c_sc_ArrayOps$ArrayIterator$mcJ$sp(this.nc);
 });
-$p.AB = (function(index) {
+$p.AC = (function(index) {
   var $x_1 = this.nc.a;
   var $x_2 = (index << 1);
   return $bL($x_1[$x_2], $x_1[(($x_2 + 1) | 0)]);
 });
 $p.M = (function(v1) {
-  return this.AB((v1 | 0));
+  return this.AC((v1 | 0));
 });
 $p.b2 = (function(i) {
-  return this.AB(i);
+  return this.AC(i);
 });
 $p.eM = (function() {
   return $m_s_reflect_ManifestFactory$LongManifest$();
@@ -140635,7 +140625,7 @@ function $h_scm_ArraySeq$ofRef() {
 }
 $h_scm_ArraySeq$ofRef.prototype = $p;
 $p.eM = (function() {
-  return $m_s_reflect_ClassTag$().HD($objectGetClass(this.lT).O.Q());
+  return $m_s_reflect_ClassTag$().HE($objectGetClass(this.lT).O.Q());
 });
 $p.aa = (function() {
   return this.lT.a.length;
@@ -140786,13 +140776,13 @@ $p.l = (function(that) {
 $p.a1 = (function() {
   return new $c_sc_ArrayOps$ArrayIterator$mcV$sp(this.ox);
 });
-$p.AC = (function(index) {
+$p.AD = (function(index) {
 });
 $p.M = (function(v1) {
-  this.AC((v1 | 0));
+  this.AD((v1 | 0));
 });
 $p.b2 = (function(i) {
-  this.AC(i);
+  this.AD(i);
 });
 $p.eM = (function() {
   return $m_s_reflect_ManifestFactory$UnitManifest$();
@@ -141002,7 +140992,7 @@ $p.d0 = (function(key) {
   var originalHash = $m_sr_Statics$().U(key);
   var hash = (originalHash ^ ((originalHash >>> 16) | 0));
   var x1 = this.cP.a[(hash & ((this.cP.a.length - 1) | 0))];
-  return (((x1 === null) ? null : x1.AU(key, hash)) !== null);
+  return (((x1 === null) ? null : x1.AV(key, hash)) !== null);
 });
 $p.eP = (function(size) {
   var target = $p_scm_HashMap__tableSizeFor__I__I(this, $doubleToInt((((1 + size) | 0) / this.Kx)));
@@ -141118,14 +141108,14 @@ $p.f3 = (function(key) {
   var originalHash = $m_sr_Statics$().U(key);
   var hash = (originalHash ^ ((originalHash >>> 16) | 0));
   var x1 = this.cP.a[(hash & ((this.cP.a.length - 1) | 0))];
-  var x1$1 = ((x1 === null) ? null : x1.AU(key, hash));
+  var x1$1 = ((x1 === null) ? null : x1.AV(key, hash));
   return ((x1$1 === null) ? $m_s_None$() : new $c_s_Some(x1$1.gE));
 });
 $p.M = (function(key) {
   var originalHash = $m_sr_Statics$().U(key);
   var hash = (originalHash ^ ((originalHash >>> 16) | 0));
   var x1 = this.cP.a[(hash & ((this.cP.a.length - 1) | 0))];
-  var x1$1 = ((x1 === null) ? null : x1.AU(key, hash));
+  var x1$1 = ((x1 === null) ? null : x1.AV(key, hash));
   return ((x1$1 === null) ? $f_sc_MapOps__default__O__O(this, key) : x1$1.gE);
 });
 $p.hV = (function(key, default$1) {
@@ -141135,7 +141125,7 @@ $p.hV = (function(key, default$1) {
     var originalHash = $m_sr_Statics$().U(key);
     var hash = (originalHash ^ ((originalHash >>> 16) | 0));
     var x1 = this.cP.a[(hash & ((this.cP.a.length - 1) | 0))];
-    var nd = ((x1 === null) ? null : x1.AU(key, hash));
+    var nd = ((x1 === null) ? null : x1.AV(key, hash));
     return ((nd === null) ? default$1.db() : nd.gE);
   }
 });
@@ -141147,7 +141137,7 @@ $p.a3y = (function(key, defaultValue) {
     var hash = (originalHash ^ ((originalHash >>> 16) | 0));
     var idx = (hash & ((this.cP.a.length - 1) | 0));
     var x1 = this.cP.a[idx];
-    var nd = ((x1 === null) ? null : x1.AU(key, hash));
+    var nd = ((x1 === null) ? null : x1.AV(key, hash));
     if ((nd !== null)) {
       return nd.gE;
     } else {
@@ -141212,7 +141202,7 @@ $p.es = (function() {
 });
 $p.u = (function() {
   if (this.g()) {
-    return $m_s_util_hashing_MurmurHash3$().Hi;
+    return $m_s_util_hashing_MurmurHash3$().Hj;
   } else {
     var tupleHashIterator = new $c_scm_HashMap$$anon$5(this);
     return $m_s_util_hashing_MurmurHash3$().sL(tupleHashIterator, $m_s_util_hashing_MurmurHash3$().m9);
@@ -142752,7 +142742,7 @@ $p.li = (function(elem) {
     var $x_7 = this.ev;
     var $x_6 = this.dL;
     var $x_5 = this.ev;
-    var $x_4 = $m_sci_VectorStatics$().Cc;
+    var $x_4 = $m_sci_VectorStatics$().Cd;
     var x = $m_sci_VectorStatics$().dc(this.dU, $m_sci_VectorStatics$().dc(this.dT, $m_sci_VectorStatics$().dc(this.dS, this.aE)));
     var a$4 = new ($d_O.r().r().r().r().r().C)(1);
     a$4.a[0] = x;
@@ -142818,7 +142808,7 @@ $p.j7 = (function(elem) {
     var x = $m_sci_VectorStatics$().cN($m_sci_VectorStatics$().cN($m_sci_VectorStatics$().cN(this.aq, this.eB), this.eC), this.eD);
     var a$5 = new ($d_O.r().r().r().r().r().C)(1);
     a$5.a[0] = x;
-    return new $c_sci_Vector6(a$4, 1, $x_3, 1, $x_2, 1, $x_1, 1, a$5, ((1 + this.ev) | 0), $m_sci_VectorStatics$().Cc, this.dL, this.dU, this.dT, this.dS, this.aE, ((1 + this.aF) | 0));
+    return new $c_sci_Vector6(a$4, 1, $x_3, 1, $x_2, 1, $x_1, 1, a$5, ((1 + this.ev) | 0), $m_sci_VectorStatics$().Cd, this.dL, this.dU, this.dT, this.dS, this.aE, ((1 + this.aF) | 0));
   }
 });
 $p.ky = (function(f) {
@@ -143703,25 +143693,25 @@ function $p_scm_ListBuffer__copyElems__V($thiz) {
   var buf = new $c_scm_ListBuffer().j9($thiz);
   $thiz.jr = buf.jr;
   $thiz.kb = buf.kb;
-  $thiz.Cd = false;
+  $thiz.Ce = false;
 }
 function $p_scm_ListBuffer__ensureUnaliased__V($thiz) {
-  $thiz.Ce = ((1 + $thiz.Ce) | 0);
-  if ($thiz.Cd) {
+  $thiz.Cf = ((1 + $thiz.Cf) | 0);
+  if ($thiz.Ce) {
     $p_scm_ListBuffer__copyElems__V($thiz);
   }
 }
 /** @constructor */
 function $c_scm_ListBuffer() {
-  this.Ce = 0;
+  this.Cf = 0;
   this.jr = null;
   this.kb = null;
-  this.Cd = false;
+  this.Ce = false;
   this.i8 = 0;
-  this.Ce = 0;
+  this.Cf = 0;
   this.jr = $m_sci_Nil$();
   this.kb = null;
-  this.Cd = false;
+  this.Ce = false;
   this.i8 = 0;
 }
 $p = $c_scm_ListBuffer.prototype = new $h_scm_AbstractBuffer();
@@ -143751,7 +143741,7 @@ $p.cV = (function(n) {
   return $f_sc_StrictOptimizedIterableOps__dropRight__I__O(this, n);
 });
 $p.a1 = (function() {
-  return new $c_scm_MutationTracker$CheckedIterator(this.jr.a1(), new $c_sr_AbstractFunction0_$$Lambda$07eded5776954a9c145e92c329afd52873ad179c((() => this.Ce)));
+  return new $c_scm_MutationTracker$CheckedIterator(this.jr.a1(), new $c_sr_AbstractFunction0_$$Lambda$07eded5776954a9c145e92c329afd52873ad179c((() => this.Cf)));
 });
 $p.il = (function() {
   return $m_scm_ListBuffer$();
@@ -143769,7 +143759,7 @@ $p.g = (function() {
   return (this.i8 === 0);
 });
 $p.bl = (function() {
-  this.Cd = (!this.g());
+  this.Ce = (!this.g());
   return this.jr;
 });
 $p.b8 = (function(elem) {

@@ -1,4 +1,4 @@
 export default {
-  "gitHash" : "1d1bc46adf3068d60427777be2d11f30061ff466",
+  "gitHash" : "95e76fc40ba927ef940a5c8dfba79bf26f7422ea",
   "scalametaVersion" : "4.6.0"
 }
