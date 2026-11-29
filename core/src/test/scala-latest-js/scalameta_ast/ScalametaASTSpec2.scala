@@ -47,7 +47,6 @@ class ScalametaASTSpec2 extends AnyFreeSpec {
            |    Nil
            |  )
            |)""".stripMargin
-      println(result.result)
       assert(result.result == expect)
     }
 
