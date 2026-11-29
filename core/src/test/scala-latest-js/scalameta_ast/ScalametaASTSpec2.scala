@@ -11,6 +11,38 @@ class ScalametaASTSpec2 extends AnyFreeSpec {
   "ScalametaAST" - {
     val main = new ScalametaAST
 
+    "package object" in {
+      val result = main.convert(
+        src = "package object A",
+        outputType = "raw",
+        packageName = None,
+        wildcardImport = false,
+        ruleNameOption = None,
+        dialect = None,
+        patch = None,
+        removeNewFields = false,
+        initialExtractor = false,
+        explanation = true,
+        pathFilter = false,
+        scalafmtConfig = "",
+      )
+      val expect =
+        """|Pkg.Object(
+           |  Nil,
+           |  Term.Name("A"),
+           |  Template.After_4_9_9(
+           |    None,
+           |    Nil,
+           |    Template.Body(
+           |      None,
+           |      Nil
+           |    ),
+           |    Nil
+           |  )
+           |)""".stripMargin
+      assert(result.result == expect)
+    }
+
     "dialectOverride" in {
       val result = main.convert(
         src = "type A = B^ => C",
