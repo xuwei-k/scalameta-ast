@@ -101,7 +101,7 @@ class ScalametaAST {
           t.pos -> e
         }
       case t @ Term.Name(x1) =>
-        if (Set("Template", "Pkg").apply(x1) && str.splitAt(t.pos.end)._2.startsWith(".Body")) {
+        if (Set("Template", "Pkg").apply(x1) && Seq(".Body", ".Object").exists(str.splitAt(t.pos.end)._2.startsWith)) {
           Nil
         } else {
           AfterExtractor.values.collect { case AfterExtractor.E1(`x1`, e) =>
