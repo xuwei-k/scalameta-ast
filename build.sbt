@@ -41,7 +41,7 @@ lazy val dialectGenTask = {
   }.taskValue
 }
 
-val scalafix = "ch.epfl.scala" %% "scalafix-core" % "0.14.7"
+val scalafix = "ch.epfl.scala" %% "scalafix-core" % "0.14.10"
 
 lazy val `scalameta-ast` = projectMatrix
   .in(file("core"))
@@ -108,8 +108,7 @@ lazy val `scalameta-ast` = projectMatrix
         Seq(f)
       },
       commonLatest,
-      libraryDependencies += "org.ekrich" %% "sconfig" % "1.12.4",
-      libraryDependencies += ("com.github.xuwei-k" %% "scalafmt-core" % "3.11.1-fork-1").withSources(),
+      libraryDependencies += ("org.scalameta" %% "scalafmt-core" % "3.11.5").withSources(),
     )
   )
 
@@ -239,7 +238,8 @@ def cp(
   c: MetaCross,
   d: Def.Initialize[File],
   k: TaskKey[Attributed[Report]],
-  originalOutputDir: TaskKey[File]
+  originalOutputDir: TaskKey[File],
+  replace: Boolean
 ): Def.Initialize[Task[Unit]] = Def.taskDyn {
   val Seq(p) = `scalameta-ast`.finder(c, VirtualAxis.js).get
   Def.task {
@@ -247,9 +247,23 @@ def cp(
     val Seq(m) = v.data.publicModules.toSeq
     val src = (p / Compile / originalOutputDir).value
     val f = src / m.moduleFileName
+    val originalContent = IO.read(f)
+    val replaced = if (replace) {
+      val result = Seq(
+        "import * as $i_fs from \"fs\";",
+        "import * as $i_path from \"path\";"
+      ).foldLeft(originalContent) { (a, b) =>
+        a.replace(b, " ".repeat(b.length))
+      }
+      assert(originalContent != result)
+      assert(originalContent.length == result.length)
+      result
+    } else {
+      originalContent
+    }
     val srcMap = src / m.sourceMapName.getOrElse(sys.error("source map not found"))
     IO.write(d.value / "build_info.js", (p / genBuildInfo).value)
-    IO.copyFile(f, d.value / m.moduleFileName)
+    IO.write(d.value / m.moduleFileName, replaced)
     IO.copyFile(srcMap, d.value / srcMap.getName)
   }
 }
@@ -262,12 +276,12 @@ lazy val scalametaAstRoot = rootProject.autoAggregate.settings(
   cleanFiles += scalafixCompatOutJSDir.value,
   cleanFiles += latestOutJSDir.value,
   TaskKey[Unit]("copyFilesFast") := Def.uncached {
-    cp(metaScalafixCompat, scalafixCompatOutJSDir, fastLinkJS, fastLinkJSOutput).value
-    cp(metaLatest, latestOutJSDir, fastLinkJS, fastLinkJSOutput).value
+    cp(metaScalafixCompat, scalafixCompatOutJSDir, fastLinkJS, fastLinkJSOutput, false).value
+    cp(metaLatest, latestOutJSDir, fastLinkJS, fastLinkJSOutput, true).value
   },
   copyFilesFull := {
-    cp(metaScalafixCompat, scalafixCompatOutJSDir, fullLinkJS, fullLinkJSOutput).value
-    cp(metaLatest, latestOutJSDir, fullLinkJS, fullLinkJSOutput).value
+    cp(metaScalafixCompat, scalafixCompatOutJSDir, fullLinkJS, fullLinkJSOutput, false).value
+    cp(metaLatest, latestOutJSDir, fullLinkJS, fullLinkJSOutput, true).value
   },
   publish := {},
   publishLocal := {}
